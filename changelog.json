@@ -3509,5 +3509,75 @@
    }
   ],
   "summary": "2 status change(s), 0 gate change(s), 5 notable move(s)."
+ },
+ {
+  "date": "2026-12-01",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "Stage 0 of 4 — every ingredient, no event: the buffer is gone and a drain day is near",
+    "new": "Stage 0 of 4 — the buffer is gone; no drain day near, no event",
+    "reading": ""
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "SOFR against the Fed's rate",
+    "old": 5.0,
+    "new": 8.0,
+    "reading": "SOFR 3.98% on 2026-11-27, +8 bp against the rate on reserves (3.90%); ceiling 4.00%. Worst spread in the last five sessions +8 bp."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The Fed's repo window",
+    "old": 22.8,
+    "new": 8.2,
+    "reading": "Fed overnight repo lending $8.2 billion on 2026-11-30; peak in the last ten sessions $22.8 billion."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The drain calendar",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Next drain: Tuesday Dec 15 (mid-month coupon settlement and corporate tax date), 14 days away. Upcoming: Dec 15 (mid-month coupon settlement and corporate tax date); Dec 31 (quarter-end); Jan 15 (mid-month coupon settlem"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "The average stock is already falling",
+    "old": 40.6,
+    "new": 42.6,
+    "reading": "S&P 500 7,345 vs 200-day 7,357 (9 closes below). 43% of 500 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +4.4%. "
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "The arithmetic",
+    "old": -1.17,
+    "new": -1.08,
+    "reading": "Nominal GDP growth 6.0% over the year to 2026-07-01; 10-year yield 4.94%; federal interest running at $1,329 billion a year."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Markets smell it",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "Taiwan dollar +0.8% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -12.9%. Prediction markets: Will China invade Taiwan by end of 2026? 1%; Will China blockade Taiwan by December 31, 2026?? 1%; Will China inva"
+   }
+  ],
+  "summary": "2 status change(s), 1 gate change(s), 4 notable move(s)."
  }
 ]
