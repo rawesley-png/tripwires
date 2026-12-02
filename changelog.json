@@ -3579,5 +3579,75 @@
    }
   ],
   "summary": "2 status change(s), 1 gate change(s), 4 notable move(s)."
+ },
+ {
+  "date": "2026-12-02",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "Stage 0 of 4 — the buffer is gone; no drain day near, no event",
+    "new": "Stage 1 of 4 — a spike: overnight rates have jumped",
+    "reading": ""
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "SOFR against the Fed's rate",
+    "old": "GREEN",
+    "new": "RED",
+    "reading": "SOFR 4.03% on 2026-11-30, +13 bp against the rate on reserves (3.90%); ceiling 4.00%. Worst spread in the last five sessions +13 bp."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The Fed's repo window",
+    "old": 8.2,
+    "new": 22.4,
+    "reading": "Fed overnight repo lending $22.4 billion on 2026-12-01; peak in the last ten sessions $22.8 billion."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "Treasury market function",
+    "old": 94.0,
+    "new": 91.0,
+    "reading": "MOVE index 91."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "One of the three bear-market conditions is present, 2 on watch",
+    "new": "No condition present; 3 on watch",
+    "reading": ""
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "High-yield spread 3.60% (+0.36 pts in 60 days); VIX 22.0."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Outside shock",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "0 red, 5 on watch, of five."
+   }
+  ],
+  "summary": "3 status change(s), 2 gate change(s), 2 notable move(s)."
  }
 ]
