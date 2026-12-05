@@ -25,6 +25,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 CONFIG_FILE = os.path.join(HERE, "balance_config.json")
 STATE_FILE = os.path.join(HERE, "docs", "balance.json")
 HISTORY_FILE = os.path.join(HERE, "docs", "balance_history.json")
+OVERRIDES_FILE = os.path.join(HERE, "balance_overrides.json")   # hand-entered evidence for tiles the web check cannot source
 READINGS = ("overall", "sc_peace", "sc_war")
 READING_NAMES = {"overall": "Overall", "sc_peace": "Supply chains — peace", "sc_war": "Supply chains — war"}
 
@@ -498,7 +499,7 @@ def run_judgments(E, cfg, st, today, log, force=False):
     queue = []
     for ind in cfg["indicators"]:
         r = st["indicators"][ind["id"]]
-        if ind["kind"] == "judgment" and (force or due(r, ind["cadence_days"], today)):
+        if ind["kind"] == "judgment" and r.get("basis") != "manual" and (force or due(r, ind["cadence_days"], today)):
             queue.append((r.get("checked") or "", "ind", ind["id"]))
     for a in cfg["actors"]:
         r = st["actors"][a["id"]]
@@ -508,7 +509,7 @@ def run_judgments(E, cfg, st, today, log, force=False):
             queue.append((r.get("arms_checked") or "", "arms", a["id"]))
     for b in cfg["blows"]:
         r = st["blows"][b["id"]]
-        if b.get("kind") != "mirror" and (force or due(r, 30, today)):
+        if b.get("kind") != "mirror" and r.get("basis") != "manual" and (force or due(r, 30, today)):
             queue.append((r.get("checked") or "", "blow", b["id"]))
     if not queue:
         return 0
@@ -751,6 +752,42 @@ def substitution(hist, today, st):
 
 
 # ----------------------------------------------------------------------------- main entry
+def apply_overrides(cfg, st, today, log):
+    """balance_overrides.json: {"indicators": {id: {value|display, score?, asof, source_url, evidence}}, "blows": {id: {status, reading, asof, source_url, evidence}}}.
+    A manual entry counts as sourced. It is applied every run until removed, so the cadence clock runs from its asof date."""
+    ov = load_json(OVERRIDES_FILE, None) or {}
+    by = {i["id"]: i for i in cfg["indicators"]}
+    done = []
+    for id, o in (ov.get("indicators") or {}).items():
+        ind, rec = by.get(id), st["indicators"].get(id)
+        if not ind or not rec or not isinstance(o, dict) or not o.get("asof"):
+            continue
+        value = to_num(o.get("value")) if o.get("value") is not None else rec.get("value")
+        computed = score_from_value(ind, value) if value is not None else None
+        score = computed if computed is not None else to_num(o.get("score"))
+        if not is_num(score):
+            continue
+        lo, hi = score_range(ind)
+        rec.update({"value": value, "display": o.get("display") or (str(o.get("value")) if o.get("value") is not None else rec.get("display")),
+                    "score": round(max(lo, min(hi, float(score))), 2), "asof": o["asof"], "checked": o["asof"], "evidence_asof": o["asof"],
+                    "source_url": o.get("source_url", ""), "evidence": "Manual entry: " + str(o.get("evidence", "")).strip(),
+                    "basis": "manual", "stale": False, "seed": False, "note": "hand-entered evidence from balance_overrides.json"})
+        done.append(id)
+    blows = {b["id"]: b for b in cfg["blows"]}
+    for id, o in (ov.get("blows") or {}).items():
+        b, rec = blows.get(id), st["blows"].get(id)
+        if not b or not rec or not isinstance(o, dict) or not o.get("asof") or b.get("kind") == "mirror":
+            continue
+        status = str(o.get("status", rec.get("status", "GREEN"))).upper()
+        rec.update({"status": status if status in ("GREEN", "AMBER", "RED") else rec.get("status"), "reading": o.get("reading", rec.get("reading", "")),
+                    "evidence": "Manual entry: " + str(o.get("evidence", "")).strip(), "source_url": o.get("source_url", ""),
+                    "asof": o["asof"], "checked": o["asof"], "basis": "manual", "seed": False})
+        done.append(id)
+    if done:
+        log.append(("note", "Manual evidence applied", f"Hand-entered evidence used for: {', '.join(done)} (balance_overrides.json).", ""))
+    return done
+
+
 def run(E, boards):
     cfg = load_json(CONFIG_FILE, None)
     if not cfg:
@@ -779,6 +816,7 @@ def run(E, boards):
         st["blows"]["b3"].update({"status": b3, "reading": f"Mirror of the Fiscal board: political pressure {fs.get('s3', '?').title()}, stated ceiling {fs.get('s4', '?').title()}.",
                                   "asof": today, "checked": today, "seed": False})
     do_mirrors()
+    apply_overrides(cfg, st, today, log)
 
     if fresh:
         cur, bsc, _ = compute(cfg, st, today)

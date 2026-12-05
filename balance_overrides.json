@@ -1,0 +1,5 @@
+{
+ "_how": "Hand-entered evidence for tiles the web check cannot source. Each entry needs asof (YYYY-MM-DD), source_url and evidence; value is scored with the tile's anchors (or give score). Remove an entry to let the automatic checks take over again.",
+ "indicators": {},
+ "blows": {}
+}

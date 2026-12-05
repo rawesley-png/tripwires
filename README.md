@@ -161,3 +161,18 @@ run makes zero to three extra Claude calls (eight items each) for due judgment t
 
 **Tests.** `python3 -m unittest tests/test_balance.py -v` runs acceptance tests 2–7 and 11 against the committed boards
 and live keyless feeds, with no Claude calls.
+
+## Balance
+
+### Hand-entered evidence
+
+Some tiles can't be sourced automatically — a figure that only exists in a Chinese-language monthly, a dataset behind a form, or a number you have from a filing. Put it in `balance_overrides.json`:
+
+```json
+{"indicators": {"t3": {"value": 11, "display": "11 days of LNG safety stock", "asof": "2026-11-30",
+                       "source_url": "https://www.moeaea.gov.tw/", "evidence": "Energy Administration monthly statistics, November 2026."}},
+ "blows": {"b8": {"status": "GREEN", "reading": "No ex-China magnet plant at 10,000 t/yr funded.", "asof": "2026-12-01",
+                  "source_url": "https://mpmaterials.com/", "evidence": "MP Materials Q3 2026 results."}}}
+```
+
+A manual entry is scored with the tile's anchors, counts as sourced (no Unverified badge), is applied every run until you remove it, and the Claude check skips that tile while the entry is in place. `balance_overrides.example.json` shows the shape.
