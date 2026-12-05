@@ -216,7 +216,7 @@
     return `<div class="track" role="img" aria-label="Reading ${sgn(v)} on a scale from −10 China to +10 US">
       <div class="line"></div><div class="zero"></div>
       <div class="band" style="left:${pos(b[0])}%;width:calc(${pos(b[1]) - pos(b[0])}% + 4px)"></div>
-      ${(ghosts || []).map(g => `<div class="ghost" style="left:${pos(g.value)}%" title="${esc(g.label)}: ${sgn(g.value)} — ${esc(g.note || "judgment seed")}, not a measurement"><span>${esc(g.label)}</span><i></i></div>`).join("")}
+      ${(ghosts || []).map(g => `<div class="ghost" style="left:${pos(g.value)}%" title="${esc(g.label)}: ${sgn(g.value)} — ${esc(g.note || "judgment seed — coarse scale, not comparable to the live reading")}"><span>${esc(g.label)}</span><i></i></div>`).join("")}
       <div class="mk" style="left:${pos(v)}%"></div></div>
       <div class="ends"><span>−10 China</span><span>0</span><span>US +10</span></div>`;
   }
@@ -274,7 +274,7 @@
       <p class="sub" style="margin-top:6px"><b>Fixed parameters.</b> ${esc(kv(meth.params))}</p>
       <p class="sub" style="margin-top:6px"><b>Decisive-blow moves (estimates).</b> ${esc(meth.blow_move_note || "")}</p>
       <div class="mwrap"><table class="mtable"><tr><th>blow</th><th>estimated move</th></tr>${(meth.blows || []).map(x => `<tr><td>${esc(x.id)} ${esc(x.name)}</td><td>${esc(x.move)}</td></tr>`).join("")}</table></div>
-      <p class="sub">Ghost markers: ${(meth.ghosts || []).map(g => `${esc(g.label)} at ${sgn(g.value)}`).join(", ")} — judgment seeds, not measurements.</p>
+      <p class="sub"><b>Ghost markers.</b> ${(meth.ghosts || []).map(g => `${esc(g.label)} at ${sgn(g.value)}`).join(", ")}: judgment seed — coarse scale, not comparable to the live reading. They were judged on the original, coarser table, before m7 and the m2/k2 re-anchoring.</p>
       <p class="sub" style="margin-top:6px"><b>Change-log, alert and check settings.</b> ${esc(kv(meth.thresholds))}</p></details>`;
     const hrows = hist.filter(h => !h.ghost);
     const histHtml = `<div class="card"><h3>History</h3><p class="sub">Last 365 days.</p><div class="hist">
