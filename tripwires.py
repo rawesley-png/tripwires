@@ -13,6 +13,7 @@ Hard data:   FRED (rates, credit, oil, VIX, CPI, unemployment, Fed target, yen),
              (S&P 500, RSP/SPY, IWM, NVDA), SEC EDGAR XBRL (Nvidia, Microsoft, Amazon, Alphabet, Meta).
 Soft signals: one Claude call with web search (needs ANTHROPIC_API_KEY); without it those tiles say so.
 Boards:      AI cycle (t1–t8), US market (m1–m10), Taiwan (k1–k12), Plumbing (r1–r6, e1–e3, n1–n4, q1–q2), Fiscal dominance (s1–s4, v1–v5, p1–p3).
+             Balance (US–China sliding scale) lives in balance.py and balance_config.json; its ids never enter state.json or history.json.
 Output:      docs/index.html (the app, data inlined), docs/data.json, history.json, state.json.
 """
 
@@ -1394,7 +1395,7 @@ def update_history(tiles):
 
 
 
-def build_changelog(boards, prev_state, prev_values, prev_gates):
+def build_changelog(boards, prev_state, prev_values, prev_gates, extra_items=None):
     """One entry per run: status changes, gate title changes, and notable value moves. Returns the entry and the updated log."""
     log = json.load(open(CHANGELOG_FILE)) if os.path.exists(CHANGELOG_FILE) else []
     items = []
@@ -1413,9 +1414,11 @@ def build_changelog(boards, prev_state, prev_values, prev_gates):
             if isinstance(ov, (int, float)) and isinstance(nv, (int, float)) and ov != 0 and abs(nv - ov) / abs(ov) * 100 >= CONFIG["value_move_pct"]:
                 items.append({"board": b["key"], "label": b.get("label", b["title"]), "kind": "value", "name": t["name"], "old": ov, "new": nv, "reading": t["reading"][:220]})
     first_run = not prev_state
-    entry = {"date": TODAY, "first_run": first_run, "items": items,
+    extra = extra_items or []
+    entry = {"date": TODAY, "first_run": first_run, "items": items + extra,
              "summary": ("First run; nothing to compare." if first_run else
-                         f"{sum(i['kind'] == 'status' for i in items)} status change(s), {sum(i['kind'] == 'gate' for i in items)} gate change(s), {sum(i['kind'] == 'value' for i in items)} notable move(s)." if items else "Nothing moved.")}
+                         f"{sum(i['kind'] == 'status' for i in items)} status change(s), {sum(i['kind'] == 'gate' for i in items)} gate change(s), {sum(i['kind'] == 'value' for i in items)} notable move(s)." if items else "Nothing moved.")
+                        + (f" Balance: {len(extra)} entr{'y' if len(extra) == 1 else 'ies'}." if extra else "")}
     if log and log[-1]["date"] == TODAY:
         log[-1] = entry
     else:
@@ -1496,6 +1499,14 @@ def run(digest=False):
         prev_gates = {b["key"]: b["gate"]["title"] for b in old_data.get("boards", [])}
     except Exception:
         pass
+    bal_board, bal_items, bal_alerts = None, [], []
+    try:
+        import balance
+        bal_board, bal_items, bal_alerts = balance.run(sys.modules[__name__], {"taiwan": tw, "fiscal": fi})
+    except Exception as e:   # runs after the Taiwan and Fiscal boards (t1/h4 mirror them); must never take the other boards down
+        print("balance failed:", repr(e))
+        bal_items = [{"board": "balance", "label": "Balance", "kind": "note", "name": "Balance skipped",
+                      "text": f"Balance failed this run and was skipped: {str(e)[:200]}", "reading": ""}]
     update_history(ai + mk + tw + pl + fi)
     s1, s2 = summaries(ai, mk, ai_gate, mk_gate)
     s3 = f"{sum(t['status'] == 'RED' for t in tw)} tripped, {sum(t['status'] == 'AMBER' for t in tw)} on watch, of {len(tw)}. {tw_gate['title']}."
@@ -1520,8 +1531,10 @@ def run(digest=False):
                             {"key": "opening", "title": "Whether the window is open", "blurb": "Capability and opportunity. Three or more of these off green means the door is open."},
                             {"key": "decision", "title": "Whether a decision has been made", "blurb": "The signs that can't be hidden once a move is under way."}],
                  "tiles": tw}]}
-    entry, log = build_changelog(data["boards"], prev_state_early, prev_values, prev_gates)
+    entry, log = build_changelog(data["boards"], prev_state_early, prev_values, prev_gates, bal_items)
     data["changelog"] = log[::-1]   # newest first
+    if bal_board:
+        data["boards"].append(bal_board)
     for b in data["boards"]:
         b["since_last_run"] = [i for i in entry["items"] if i["board"] == b["key"]]
     render(data)
@@ -1532,16 +1545,18 @@ def run(digest=False):
         old = prev.get(t["id"])
         if old != t["status"] and t["status"] in CONFIG["alert_on"]:
             changes.append(f"{t['name']}: {old or 'new'} -> {t['status']}\n   {t['reading']}")
+    changes += bal_alerts
     json.dump({t["id"]: t["status"] for t in ai + mk + tw + pl + fi}, open(STATE_FILE, "w"), indent=1)
 
     table = "\n".join(f"[{t['status']:5}] {t['name']}: {t['reading']}" for t in ai + mk + tw + pl + fi)
-    print(TODAY, "\n" + s1 + "\n" + s2 + "\n" + s3 + "\n" + s4 + "\n" + s5 + "\n" + table)
+    s6 = bal_board["summary"] if bal_board else "Balance: not computed this run."
+    print(TODAY, "\n" + s1 + "\n" + s2 + "\n" + s3 + "\n" + s4 + "\n" + s5 + "\n" + s6 + "\n" + table)
     link = f"\n\n{data['site_url']}" if data["site_url"] else ""
     if changes:
         subject = f"Tripwires {'RED' if any('-> RED' in c for c in changes) else 'AMBER'}: {len(changes)} change(s)"
-        print("alert sent via:", alert(subject, "CHANGES\n" + "\n".join(changes) + "\n\n" + s1 + "\n" + s2 + "\n" + s3 + "\n" + s4 + "\n" + s5 + link))
+        print("alert sent via:", alert(subject, "CHANGES\n" + "\n".join(changes) + "\n\n" + s1 + "\n" + s2 + "\n" + s3 + "\n" + s4 + "\n" + s5 + "\n" + s6 + link))
     elif digest:
-        print("digest sent via:", alert(f"Tripwires digest — {TODAY}", s1 + "\n" + s2 + "\n" + s3 + "\n" + s4 + "\n" + s5 + "\n\n" + table + link))
+        print("digest sent via:", alert(f"Tripwires digest — {TODAY}", s1 + "\n" + s2 + "\n" + s3 + "\n" + s4 + "\n" + s5 + "\n" + s6 + "\n\n" + table + link))
 
 
 if __name__ == "__main__":
