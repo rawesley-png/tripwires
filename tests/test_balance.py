@@ -91,11 +91,18 @@ class BalanceTest(unittest.TestCase):
         step_word = {"none": 0, "one": 1, "two": 2, "three": 3, "four": 4}
         word = next(w for w in step_word if (" " + w + " ") in (gate["title"] + " ") or gate["title"].endswith(w))
         self.assertEqual(int(h4["value"]), step_word[word], (gate["title"], h4))
+        clean = copy.deepcopy(BOARDS["fiscal"])
+        for t in clean:    # baseline: no step taken, whatever the live board says today
+            if t["id"] in ("s1", "s2", "s3", "s4"):
+                t["status"] = "GREEN"
+        self.run_once({"taiwan": BOARDS["taiwan"], "fiscal": clean})
         k_before = self.state()["boards"]["K"]
         fiscal = copy.deepcopy(BOARDS["fiscal"])
-        for t in fiscal:
+        for t in fiscal:   # exactly steps one and two red, whatever the live board says today
             if t["id"] in ("s1", "s2"):
                 t["status"] = "RED"
+            elif t["id"] in ("s3", "s4"):
+                t["status"] = "GREEN"
         self.run_once({"taiwan": BOARDS["taiwan"], "fiscal": fiscal})
         h4b = next(r for r in self.state()["rows"] if r["id"] == "h4")
         self.assertEqual(int(h4b["value"]), 2)

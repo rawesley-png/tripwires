@@ -192,20 +192,46 @@ def f_polymarket(E, ind):
             "display": f"{yes:.1%} — {q}", "note": f"market {slug}, resolves {end}"}
 
 
+EIA_HIST_URL = "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WTTNTUS2&f=W"   # keyless history page, same series
+
+
+def eia_history_weekly(E, series="WTTNTUS2"):
+    """Parse EIA's keyless history page for a weekly series into [(YYYY-MM-DD, value), ...], oldest first.
+    Rows are year-month labels ('2026-Nov') followed by (MM/DD, value) cell pairs."""
+    html_text = E.http_get(EIA_HIST_URL.replace("WTTNTUS2", series), timeout=60).decode("utf-8", "ignore")
+    out = []
+    for m in re.finditer(r"<td class='B6'>\s*&nbsp;&nbsp;(\d{4})-([A-Za-z]{3})</td>(.*?)</tr>", html_text, re.S):
+        year, body = m.group(1), m.group(3)
+        for d, v in re.findall(r"<td class='B5'>(\d{2}/\d{2})&nbsp;</td>\s*<td class='B3'>([-\d,.]+)", body):
+            try:
+                out.append((f"{year}-{d[:2]}-{d[3:]}", float(v.replace(",", ""))))
+            except ValueError:
+                pass
+    if not out:
+        raise RuntimeError("EIA history page: no weekly rows parsed")
+    return out
+
+
 @fetcher("eia_net_exports")
 def f_eia(E, ind):
     key = os.environ.get("EIA_API_KEY")
-    if not key:
-        raise RuntimeError("EIA_API_KEY not set (free at eia.gov/opendata)")
-    url = ("https://api.eia.gov/v2/petroleum/sum/sndw/data/?api_key=" + urllib.parse.quote(key) +
-           "&frequency=weekly&data[0]=value&facets[series][]=WTTNTUS2&sort[0][column]=period&sort[0][direction]=desc&length=4")
-    rows = json.loads(E.http_get(url))["response"]["data"]
-    vals = [float(r["value"]) for r in rows if r.get("value") not in (None, "")]
-    if not vals:
-        raise RuntimeError("EIA returned no rows")
-    v = -sum(vals) / len(vals) / 1000.0   # thousand b/d net imports → mb/d net exports
-    return {"value": round(v, 2), "unit": "mb/d", "asof": rows[0]["period"], "source_url": ind["source_url"],
-            "display": f"{v:+.2f} mb/d (4-week average, week of {rows[0]['period']})"}
+    if key:
+        try:
+            url = ("https://api.eia.gov/v2/petroleum/sum/sndw/data/?api_key=" + urllib.parse.quote(key) +
+                   "&frequency=weekly&data[0]=value&facets[series][]=WTTNTUS2&sort[0][column]=period&sort[0][direction]=desc&length=4")
+            rows = json.loads(E.http_get(url))["response"]["data"]
+            vals = [float(r["value"]) for r in rows if r.get("value") not in (None, "")]
+            if vals:
+                v = -sum(vals) / len(vals) / 1000.0   # thousand b/d net imports → mb/d net exports
+                return {"value": round(v, 2), "unit": "mb/d", "asof": rows[0]["period"], "source_url": ind["source_url"],
+                        "display": f"{v:+.2f} mb/d (4-week average, week of {rows[0]['period']})"}
+        except Exception:
+            pass   # fall through to the keyless page
+    hist = eia_history_weekly(E)
+    last4 = hist[-4:]
+    v = -sum(x[1] for x in last4) / len(last4) / 1000.0
+    return {"value": round(v, 2), "unit": "mb/d", "asof": last4[-1][0], "source_url": EIA_HIST_URL,
+            "display": f"{v:+.2f} mb/d (4-week average, week ending {last4[-1][0]}; EIA weekly history page)"}
 
 
 @fetcher("fred_brent")
@@ -310,6 +336,71 @@ def comtrade_share(E, m49s, year):
     if not tot[0]:
         raise RuntimeError(f"no Comtrade totals for {year}")
     return (tot[842] - tot[156]) / tot[0] * 100
+
+
+M49_TO_ISO3 = {356: "IND", 699: "IND", 682: "SAU", 784: "ARE", 360: "IDN", 704: "VNM", 458: "MYS", 76: "BRA", 32: "ARG", 152: "CHL", 604: "PER",
+               792: "TUR", 586: "PAK", 398: "KAZ", 860: "UZB", 566: "NGA", 180: "ZAR", 710: "ZAF"}
+
+
+_WITS_CACHE = {}
+
+
+def wits_share(E, m49s, years):
+    """Keyless fallback for comtrade_share: World Bank WITS trade statistics (SDMX-JSON), same formula.
+    One call per country for all `years`; uses the latest year every country has. Returns (share_pts, year).
+    WITS lags Comtrade by a year or two, so callers pass a range."""
+    per_year = {}   # year -> {"USA":, "CHN":, "WLD":}
+    countries = [M49_TO_ISO3.get(int(c)) for c in m49s if M49_TO_ISO3.get(int(c))]
+    if not countries:
+        raise RuntimeError("WITS: no ISO3 mapping for " + ",".join(map(str, m49s)))
+    yrs = ";".join(str(y) for y in years)
+    for iso in countries:
+        ck = (iso, yrs)
+        if ck not in _WITS_CACHE:
+            def pull(year_expr):
+                url = (f"https://wits.worldbank.org/API/V1/SDMX/V21/datasource/tradestats-trade/reporter/{iso}/year/{year_expr}"
+                       "/partner/USA;CHN;WLD/product/Total/indicator/XPRT-TRD-VL;MPRT-TRD-VL?format=JSON")
+                d = json.loads(E.http_get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60))
+                out = {}
+                dims = d.get("structure", {}).get("dimensions", {})
+                sdims, odims = dims.get("series", []), dims.get("observation", [])
+                if sdims and odims:
+                    idx = {dim["id"]: [v["id"] for v in dim["values"]] for dim in sdims}
+                    order = [dim["id"] for dim in sdims]
+                    periods = [v["id"] for v in odims[0]["values"]]
+                    for key, ser in d["dataSets"][0]["series"].items():
+                        parts = dict(zip(order, (int(x) for x in key.split(":"))))
+                        partner = idx["PARTNER"][parts["PARTNER"]]
+                        for oi, obs in ser.get("observations", {}).items():
+                            y = int(periods[int(oi)])
+                            if partner in ("USA", "CHN", "WLD") and obs and obs[0] is not None:
+                                out.setdefault(y, {"USA": 0.0, "CHN": 0.0, "WLD": 0.0})[partner] += float(obs[0])
+                return out
+            got, err = {}, None
+            try:
+                got = pull(yrs)                      # all years in one call
+            except Exception as e:
+                err = e
+                for y in sorted(years, reverse=True):   # WITS 404s a multi-year query if any year is missing; try singly
+                    try:
+                        got.update(pull(str(y)))
+                        break
+                    except Exception as e2:
+                        err = e2
+            if not got:
+                raise RuntimeError(f"WITS fetch failed for {iso}: {str(err)[:80]}")
+            _WITS_CACHE[ck] = got
+        for y, t in _WITS_CACHE[ck].items():
+            per_year.setdefault(y, {"n": 0, "USA": 0.0, "CHN": 0.0, "WLD": 0.0})
+            per_year[y]["n"] += 1
+            for k in ("USA", "CHN", "WLD"):
+                per_year[y][k] += t[k]
+    full = [y for y, t in per_year.items() if t["n"] == len(countries) and t["WLD"]]
+    if not full:
+        raise RuntimeError(f"WITS: no year in {yrs} with data for all of {','.join(countries)}")
+    y = max(full)
+    t = per_year[y]
+    return (t["USA"] - t["CHN"]) / t["WLD"] * 100, y
 
 
 # ----------------------------------------------------------------------------- mirrors
@@ -849,25 +940,33 @@ def run(E, boards):
         except Exception as e:
             rec.update({"stale": True, "note": f"fetch failed: {str(e)[:200]}"})
 
-    # Comtrade trade shares, when a key is present
+    # Trade shares: UN Comtrade when a key is present, otherwise World Bank WITS (keyless, lags a year or two)
     ai = cfg["actor_inputs"]
-    if os.environ.get("COMTRADE_API_KEY"):
-        for a in cfg["actors"]:
-            r = st["actors"][a["id"]]
-            if r.get("comtrade_checked") and days_between(r["comtrade_checked"], today) < ai["comtrade_cadence_days"]:
-                continue
-            r["comtrade_checked"] = today
-            try:
-                year = int(today[:4]) - 1
-                try:
-                    share = comtrade_share(E, a["m49"], year)
-                except RuntimeError:
-                    year -= 1
-                    share = comtrade_share(E, a["m49"], year)
-                r.update({"trade_share": round(share, 1), "trade_sourced": True, "trade_note": f"Comtrade {year}: US minus China {share:+.0f} pts of total trade"})
-                rebase_actor(cfg, r)
-            except Exception as e:
-                r["trade_note"] = f"Comtrade fetch failed: {str(e)[:160]}; trade base carried forward"
+    keyed = bool(os.environ.get("COMTRADE_API_KEY"))
+    for a in cfg["actors"]:
+        r = st["actors"][a["id"]]
+        if r.get("comtrade_checked") and days_between(r["comtrade_checked"], today) < ai["comtrade_cadence_days"]:
+            continue
+        r["comtrade_checked"] = today
+        try:
+            share, year, src = None, int(today[:4]) - 1, "Comtrade" if keyed else "WITS"
+            yrs = [int(today[:4]) - 1 - back for back in range(0, 4)]
+            if keyed:
+                for y in yrs:
+                    try:
+                        share, year = comtrade_share(E, a["m49"], y), y
+                        break
+                    except RuntimeError:
+                        continue
+            else:
+                share, year = wits_share(E, a["m49"], sorted(yrs))
+            if share is None:
+                raise RuntimeError(f"no {src} totals for {yrs[-1]}–{yrs[0]}")
+            r.update({"trade_share": round(share, 1), "trade_sourced": True, "trade_year": year,
+                      "trade_note": f"{src} {year}: US minus China {share:+.0f} pts of total trade"})
+            rebase_actor(cfg, r)
+        except Exception as e:
+            r["trade_note"] = f"{'Comtrade' if keyed else 'WITS'} fetch failed: {str(e)[:160]}; trade base carried forward"
 
     # UN voting (Bailey–Strezhnev–Voeten ideal points)
     try:
