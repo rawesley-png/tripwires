@@ -9,7 +9,7 @@
   "quarter": 0.25
  },
  "judgment_items_per_call": 8,
- "judgment_calls_per_run": 3,
+ "judgment_calls_per_run": 6,
  "alerts": {
   "overall_move_30d": 0.5
  },

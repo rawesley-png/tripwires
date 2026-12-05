@@ -949,7 +949,7 @@ def run(E, boards):
                           "move_text": fmt_move(b, r), "trip": b["red_when"], "reading": r.get("reading", ""), "evidence": r.get("evidence", ""),
                           "source": "Fiscal board" if b.get("kind") == "mirror" else "Claude web check", "url": r.get("source_url", ""),
                           "checked": r.get("checked"), "asof": r.get("asof"), "tag": "", "question": "", "basis": r.get("basis"),
-                          "unverified": r.get("basis") == "estimate" or (b.get("kind") != "mirror" and not r.get("source_url"))})
+                          "unverified": b.get("kind") != "mirror" and (not r.get("checked") or (r.get("status") in ("AMBER", "RED") and not r.get("source_url")))})
     readings = {k: round(cur[k], 2) for k in READINGS}
     state = {"updated": today, "readings": readings, "bands": bands, "momentum": mom, "substitution": subs,
              "boards": {k: (round(v, 2) if v is not None else None) for k, v in bsc.items()},
