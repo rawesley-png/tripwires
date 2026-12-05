@@ -3826,36 +3826,27 @@
     "label": "Plumbing",
     "kind": "status",
     "name": "The Fed's repo window",
-    "old": "AMBER",
-    "new": "RED",
-    "reading": "Fed overnight repo lending $0.0 billion on 2026-12-04; peak in the last ten sessions $22.8 billion. Nov 27–Dec 1 2026: SRF usage hit $41.7bn on Nov 30 (largest single day of 2026) and $98.8bn across three consecutive ord"
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "Fed overnight repo lending $0.0 billion on 2026-12-04; peak in the last ten sessions $22.8 billion. SRF/SRP usage hit $41.7bn on Nov 30 and $34bn on Dec 1 (non-month-end), the highest since Dec 2025, driven by Treasury s"
    },
    {
     "board": "plumbing",
     "label": "Plumbing",
     "kind": "status",
     "name": "Bank stress",
-    "old": "GREEN",
-    "new": "AMBER",
-    "reading": "Discount-window primary credit $9.1 billion (week of 2026-12-02). Dec 3 2026: ICE BofA investment-grade corporate OAS stood at 93 bp and BBB OAS at 117 bp, both near multi-year tights; no reports of large banks drawing t"
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Discount-window primary credit $9.1 billion (week of 2026-12-02). No reports of large-bank CDS spikes or discount window draws at scale in the last 30 days; major bank deposit rates rose normally (Citibank 4.25%, Capital"
    },
    {
     "board": "plumbing",
     "label": "Plumbing",
     "kind": "status",
-    "name": "Private credit",
-    "old": "RED",
-    "new": "AMBER",
-    "reading": "Q3 2026: most large non-traded BDCs continued to experience redemption requests above their 5% quarterly cap; publicly traded BDCs traded at discounts of 10–20% to NAV (some at 40–50%); no new acute gating events reporte"
-   },
-   {
-    "board": "market",
-    "label": "Market",
-    "kind": "value",
-    "name": "Outside shock",
-    "old": 5,
-    "new": 4,
-    "reading": "1 red, 3 on watch, of five."
+    "name": "The dollar shortage gauge",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "CME EUR/USD 3M cross-currency basis index (XEURBI) stood at -2.56bp on Nov 27, well inside the -30bp AMBER threshold; USD/JPY spot near 160.85 on Dec 3 with carry trade intact on a 262.5bp Fed-BoJ policy gap, no acute do"
    },
    {
     "board": "ai",
@@ -3863,72 +3854,93 @@
     "kind": "value",
     "name": "Chips are getting easier to get",
     "old": 5.2,
-    "new": 3.96,
-    "reading": "Nvidia inventory +111% vs sales +106% (quarter ended 2026-07-26); inventory days 119. Nov 30, 2026 median H100 neocloud on-demand: ~$3.96/hr (up ~16% in 90 days per GetDeploying); B200 neocloud: $8.44–8.83/hr; no meaning"
+    "new": 3.64,
+    "reading": "Nvidia inventory +111% vs sales +106% (quarter ended 2026-07-26); inventory days 119. On Nov 30, 2026, the median H100 on-demand price was $3.64/hr (range $1.99–$11.06) and the B200 median was $8.50/hr; the H100 weekly m"
    },
    {
     "board": "fiscal",
     "label": "Fiscal",
+    "kind": "status",
+    "name": "A crisis purchase that outlasts the crisis",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "RMPs begun Dec 2025 for reserve management continued through Aug 14, 2026, adding ~$200bn even after repo rates fell 15bp below IORB in mid-May 2026, indicating purchases persisted beyond the stress episode; RMPs have si"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
     "kind": "gate",
     "name": "Gate",
-    "old": "The Fed has taken step three of four",
-    "new": "The Fed has taken none of the four steps",
+    "old": "No invasion condition present; 2 on watch",
+    "new": "No invasion condition present; 3 on watch",
     "reading": ""
-   },
-   {
-    "board": "fiscal",
-    "label": "Fiscal",
-    "kind": "status",
-    "name": "Reserve purchases outgrow reserves",
-    "old": "AMBER",
-    "new": "GREEN",
-    "reading": "Fed total assets $6,738 billion, +1 billion over 13 weeks; bank reserves +11 billion over the same period. As of Nov 25 2026 the NY Fed schedule shows only ~$14 bn of reinvestment (MBS-replacement) bill purchases through"
-   },
-   {
-    "board": "fiscal",
-    "label": "Fiscal",
-    "kind": "status",
-    "name": "Political pressure to hold yields down",
-    "old": "RED",
-    "new": "AMBER",
-    "reading": "On Dec 4 2026 President Trump publicly disclosed the contents of a call with Fed Chair Warsh during the Fed's blackout period, pressing for rate cuts and predicting Warsh would raise rates, triggering debate over central"
-   },
-   {
-    "board": "fiscal",
-    "label": "Fiscal",
-    "kind": "status",
-    "name": "A stated ceiling",
-    "old": "AMBER",
-    "new": "GREEN",
-    "reading": "The Oct 27–28 2026 FOMC minutes (released Nov 18) focused entirely on rate-hike timing and inflation breadth, with no mention of yield-curve control, yield caps or unlimited purchases; Fed officials (Waller, Logan, Musal"
    },
    {
     "board": "taiwan",
     "label": "Taiwan",
     "kind": "status",
-    "name": "PLA readiness",
+    "name": "Beijing's language",
     "old": "GREEN",
     "new": "AMBER",
-    "reading": "Fifth Plenum (Nov 2026) formalized removal of 16 senior officers, elevating Zhang Shengmin; total of 36+ senior officers purged since 2022; PLA conducted amphibious landing drills in Dacheng Bay, Fujian Nov 1-16 2026 usi"
+    "reading": "Xi Jinping on Nov 12 2026 said reunification 'must and will be realised' but maintained 'peaceful reunification and one country, two systems' framing; Anti-Secession Law not invoked and no timeline change announced."
    },
    {
     "board": "balance",
     "label": "Balance",
     "kind": "note",
-    "name": "Board K +1.3",
-    "text": "Balance: board K (Domestic health and institutions) +1.3",
-    "reading": "Now -0.1, was -1.4."
+    "name": "Board H +0.7",
+    "text": "Balance: board H (Swing suppliers and the South) +0.7",
+    "reading": "Now -0.8, was -1.5."
    },
    {
     "board": "balance",
     "label": "Balance",
-    "kind": "status",
-    "name": "Blow: US fiscal event",
-    "old": "RED",
-    "new": "AMBER",
-    "reading": "Mirror of the Fiscal board: political pressure Amber, stated ceiling Green."
+    "kind": "note",
+    "name": "India trade -1",
+    "text": "Balance: India trade -1 (India-US 10-year defense framework ('Framework for US-India Major Defense Partnership') signed Feb 2026 (Modi-Trump Whit)",
+    "reading": "India-US 10-year defense framework ('Framework for US-India Major Defense Partnership') signed Feb 2026 (Modi-Trump White House meeting), extending cooperation through 2035: AI, drones, cyber, space, missiles. India sign"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Saudi Arabia + UAE trade +2",
+    "text": "Balance: Saudi Arabia + UAE trade +2 (US-Saudi $142B arms deal signed during Trump May 2026 visit (largest ever). US approved $16.5B arms deal to UAE/Kuwait/J)",
+    "reading": "US-Saudi $142B arms deal signed during Trump May 2026 visit (largest ever). US approved $16.5B arms deal to UAE/Kuwait/Jordan Mar 2026 ($8.4B to UAE for drones/missiles/F-16s/radars). US-Saudi civilian nuclear developmen"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Indonesia + Vietnam + Malaysia trade +1",
+    "text": "Balance: Indonesia + Vietnam + Malaysia trade +1 (Indonesia-US Major Defense Cooperation Partnership announced Apr 13 2026 (Hegseth). Indonesia: first Rafale jets deliver)",
+    "reading": "Indonesia-US Major Defense Cooperation Partnership announced Apr 13 2026 (Hegseth). Indonesia: first Rafale jets delivered 2026, Scorpene submarines in construction, Japan defense agreement signed 2026. Vietnam: US Coast"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Argentina trade +1",
+    "text": "Balance: Argentina trade +1 (US-Argentina Reciprocal Trade and Investment Agreement signed Feb 2026. Argentina flies F-16s, purchased US Stryker armo)",
+    "reading": "US-Argentina Reciprocal Trade and Investment Agreement signed Feb 2026. Argentina flies F-16s, purchased US Stryker armored vehicles (defense modernization under Milei). Hegseth-Argentina defense talks Jul 2026 on South "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Chile + Peru trade +1",
+    "text": "Balance: Chile + Peru trade +1 (Peru designated US Major Non-NATO Ally Jan 14 2026 (Trump). US approved $1.5B FMS for Callao Naval Base relocation Jan 2)",
+    "reading": "Peru designated US Major Non-NATO Ally Jan 14 2026 (Trump). US approved $1.5B FMS for Callao Naval Base relocation Jan 2026 (DSCA). Peru selected 12 F-16 Block 70 jets from US (reported Aug 2026, valued up to $7B). Chile"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Nigeria + DRC + South Africa trade +1",
+    "text": "Balance: Nigeria + DRC + South Africa trade +1 (Nigeria-NORINCO (Chinese state arms maker) deal signed May 2025: ammunition production lines, tank servicing, tech trans)",
+    "reading": "Nigeria-NORINCO (Chinese state arms maker) deal signed May 2025: ammunition production lines, tank servicing, tech transfer. Nigeria-China 'comprehensive strategic partnership' upgraded April 2025. South Africa hosted PL"
    }
   ],
-  "summary": "7 status change(s), 1 gate change(s), 2 notable move(s). Balance: 2 entries."
+  "summary": "5 status change(s), 1 gate change(s), 1 notable move(s). Balance: 7 entries."
  }
 ]
