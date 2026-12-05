@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-05",
  "readings": {
-  "overall": 0.27,
+  "overall": 0.36,
   "sc_peace": -0.96,
   "sc_war": 0.28
  },
  "bands": {
   "overall": [
-   0.23,
-   0.27
+   0.32,
+   0.36
   ],
   "sc_peace": [
    -1.06,
@@ -51,7 +51,7 @@
   "H": -1.49,
   "I": 1.61,
   "J": 5.32,
-  "K": -1.44,
+  "K": -0.12,
   "S": 2.3
  },
  "contributions": {
@@ -95,7 +95,7 @@
    "h1": -0.0354,
    "h2": 0.0,
    "h3": 0.0,
-   "h4": -0.0664
+   "h4": 0.0265
   },
   "sc_peace": {
    "H": -0.157,
@@ -206,8 +206,8 @@
    "evidence_asof": "2026-10-15"
   },
   "t1": {
-   "value": 5,
-   "display": "5 of 6 opening tiles off green (k4, k6, k7, k8, k9)",
+   "value": 6,
+   "display": "6 of 6 opening tiles off green (k4, k5, k6, k7, k8, k9)",
    "score": -6.0,
    "asof": "2026-12-05",
    "checked": "2026-12-05",
@@ -744,9 +744,9 @@
    "evidence_asof": "2026-12-05"
   },
   "h4": {
-   "value": 3.0,
-   "display": "Fed on step three",
-   "score": -2.5,
+   "value": 0.0,
+   "display": "Fed on none of the four steps",
+   "score": 1.0,
    "asof": "2026-12-05",
    "checked": "2026-12-05",
    "stale": false,
@@ -1059,8 +1059,8 @@
    "basis": "sourced"
   },
   "b3": {
-   "status": "RED",
-   "reading": "Mirror of the Fiscal board: political pressure Red, stated ceiling Amber.",
+   "status": "AMBER",
+   "reading": "Mirror of the Fiscal board: political pressure Amber, stated ceiling Green.",
    "evidence": "",
    "source_url": "",
    "asof": "2026-12-05",
@@ -1246,7 +1246,7 @@
  "blows_status": {
   "b1": "AMBER",
   "b2": "GREEN",
-  "b3": "RED",
+  "b3": "AMBER",
   "b4": "AMBER",
   "b5": "AMBER",
   "b6": "AMBER",
@@ -1261,11 +1261,10 @@
  },
  "banner": null,
  "blow_notes": [
-  "Decisive blow: US fiscal event. Expected effect −2.0. Indicators will catch up as data arrives.",
   "Decisive blow: Western magnets. Expected effect +0.5. Indicators will catch up as data arrives.",
   "Decisive blow: India chooses. Expected effect +1.0 (toward the US). Indicators will catch up as data arrives."
  ],
- "judgment_calls": 5,
+ "judgment_calls": 0,
  "judgment_error": null,
  "rows": [
   {
@@ -1394,8 +1393,8 @@
    "name": "Taiwan board opening count",
    "short": "Taiwan opening",
    "kind": "mirror",
-   "value": 5,
-   "display": "5 of 6 opening tiles off green (k4, k6, k7, k8, k9)",
+   "value": 6,
+   "display": "6 of 6 opening tiles off green (k4, k5, k6, k7, k8, k9)",
    "unit": "tiles",
    "score": -6.0,
    "asof": "2026-12-05",
@@ -2474,10 +2473,10 @@
    "name": "Fiscal-dominance step",
    "short": "fiscal-dominance step",
    "kind": "mirror",
-   "value": 3.0,
-   "display": "Fed on step three",
+   "value": 0.0,
+   "display": "Fed on none of the four steps",
    "unit": "step",
-   "score": -2.5,
+   "score": 1.0,
    "asof": "2026-12-05",
    "checked": "2026-12-05",
    "stale": false,
@@ -2767,11 +2766,11 @@
    "board": "balance",
    "group": "blows",
    "name": "US fiscal event",
-   "status": "RED",
+   "status": "AMBER",
    "move": -2.0,
    "move_text": "−2.0",
    "trip": "Failed Treasury auction, Fed yield cap or purchase program outside a crisis (mirror of Fiscal board s3/s4 red)",
-   "reading": "Mirror of the Fiscal board: political pressure Red, stated ceiling Amber.",
+   "reading": "Mirror of the Fiscal board: political pressure Amber, stated ceiling Green.",
    "evidence": "",
    "source": "Fiscal board",
    "url": "",
