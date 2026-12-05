@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "soft_checked": false,
  "site_url": "https://rawesley-png.github.io/tripwires/",
  "boards": [
@@ -78,7 +78,7 @@
      "value": 3.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -319,6 +319,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": 3.0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": 3.0
       }
      ]
     },
@@ -337,7 +342,7 @@
      "value": 0.0,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -578,6 +583,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": 0.0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": 0.0
       }
      ]
     },
@@ -596,7 +606,7 @@
      "value": 1.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -837,6 +847,11 @@
        "date": "2026-12-04",
        "status": "RED",
        "value": 1.0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "RED",
+       "value": 1.0
       }
      ]
     },
@@ -849,13 +864,13 @@
      "question": "Is a day coming when cash leaves the banks all at once?",
      "trip": "Amber inside five business days of a quarter-end, month-end settlement, or tax date; the lamp is a calendar, not a reading. Red only in combination with the SOFR or window tiles.",
      "status": "GREEN",
-     "reading": "Next drain: Tuesday Dec 15 (mid-month coupon settlement and corporate tax date), 11 days away. Upcoming: Dec 15 (mid-month coupon settlement and corporate tax date); Dec 31 (quarter-end); Jan 15 (mid-month coupon settlement); Jan 31 (month-end settlement).",
+     "reading": "Next drain: Tuesday Dec 15 (mid-month coupon settlement and corporate tax date), 10 days away. Upcoming: Dec 15 (mid-month coupon settlement and corporate tax date); Dec 31 (quarter-end); Jan 15 (mid-month coupon settlement); Jan 31 (month-end settlement).",
      "evidence": "2019's spike and every quarter-end pop since late 2025 landed on these dates. Seizures do not happen on a random Tuesday.",
      "source": "Treasury settlement and tax calendars",
-     "value": 11,
+     "value": 10,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -1096,6 +1111,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 11
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 10
       }
      ]
     },
@@ -1114,7 +1134,7 @@
      "value": 90.0,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -1355,6 +1375,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 90.0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 90.0
       }
      ]
     },
@@ -1373,7 +1398,7 @@
      "value": 9.1,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -1614,6 +1639,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 9.1
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 9.1
       }
      ]
     },
@@ -1632,7 +1662,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -1873,6 +1903,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -1891,7 +1926,7 @@
      "value": 0.1,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -2132,6 +2167,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 0.1
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 0.1
       }
      ]
     },
@@ -2144,13 +2184,13 @@
      "question": "Is the largest source of swapped dollars being pulled home?",
      "trip": "Red on a yen move of more than 5% in a week against the dollar, or a surprise Bank of Japan hike. Amber at 3%, or while the hiking cycle runs.",
      "status": "GREEN",
-     "reading": "Yen 160.7 per dollar, +0.9% on the week (negative = yen surging).",
+     "reading": "Yen 160.9 per dollar, +1.0% on the week (negative = yen surging).",
      "evidence": "August 2024: the yen jumped and U.S. stocks fell 8% in three days on no American news.",
      "source": "Yahoo Finance JPY=X; BoJ via web check",
-     "value": 160.7,
+     "value": 160.9,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -2391,6 +2431,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 160.7
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 160.9
       }
      ]
     },
@@ -2409,7 +2454,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -2648,6 +2693,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "AMBER",
        "value": null
       }
@@ -2668,7 +2718,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -2909,6 +2959,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -2927,7 +2982,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -3168,6 +3223,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -3186,7 +3246,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -3425,6 +3485,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "RED",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "RED",
        "value": null
       }
@@ -3445,7 +3510,7 @@
      "value": 0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -3684,6 +3749,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "GREEN",
+       "value": 0
+      },
+      {
+       "date": "2026-12-05",
        "status": "GREEN",
        "value": 0
       }
@@ -3704,7 +3774,7 @@
      "value": 0,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -3945,30 +4015,16 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": 0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": 0
       }
      ]
     }
    ],
-   "since_last_run": [
-    {
-     "board": "plumbing",
-     "label": "Plumbing",
-     "kind": "value",
-     "name": "SOFR against the Fed's rate",
-     "old": 9.0,
-     "new": 3.0,
-     "reading": "SOFR 3.93% on 2026-12-03, +3 bp against the rate on reserves (3.90%); ceiling 4.00%. Worst spread in the last five sessions +13 bp."
-    },
-    {
-     "board": "plumbing",
-     "label": "Plumbing",
-     "kind": "value",
-     "name": "The Fed's repo window",
-     "old": 2.5,
-     "new": 0.0,
-     "reading": "Fed overnight repo lending $0.0 billion on 2026-12-04; peak in the last ten sessions $22.8 billion."
-    }
-   ]
+   "since_last_run": []
   },
   {
    "key": "market",
@@ -4028,7 +4084,7 @@
      "value": 5.08,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -4274,6 +4330,11 @@
        "date": "2026-12-04",
        "status": "RED",
        "value": 5.08
+      },
+      {
+       "date": "2026-12-05",
+       "status": "RED",
+       "value": 5.08
       }
      ]
     },
@@ -4292,7 +4353,7 @@
      "value": null,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -4538,6 +4599,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -4556,7 +4622,7 @@
      "value": null,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -4802,6 +4868,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -4820,7 +4891,7 @@
      "value": 40.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -5066,6 +5137,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 40.0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 40.0
       }
      ]
     },
@@ -5084,7 +5160,7 @@
      "value": 3.48,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -5330,6 +5406,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 3.48
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 3.48
       }
      ]
     },
@@ -5374,7 +5455,7 @@
       }
      ],
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -5618,6 +5699,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "RED",
+       "value": 5
+      },
+      {
+       "date": "2026-12-05",
        "status": "RED",
        "value": 5
       }
@@ -5638,7 +5724,7 @@
      "value": 4.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -5882,6 +5968,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "GREEN",
+       "value": 4.0
+      },
+      {
+       "date": "2026-12-05",
        "status": "GREEN",
        "value": 4.0
       }
@@ -5902,7 +5993,7 @@
      "value": 0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -6148,6 +6239,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 0
       }
      ]
     },
@@ -6166,7 +6262,7 @@
      "value": 4.0,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -6410,6 +6506,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "RED",
+       "value": 4.0
+      },
+      {
+       "date": "2026-12-05",
        "status": "RED",
        "value": 4.0
       }
@@ -6472,7 +6573,7 @@
      "value": 1.5,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -6716,6 +6817,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "AMBER",
+       "value": 1.5
+      },
+      {
+       "date": "2026-12-05",
        "status": "AMBER",
        "value": 1.5
       }
@@ -6736,7 +6842,7 @@
      "value": 1,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -6980,6 +7086,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "RED",
+       "value": 1
+      },
+      {
+       "date": "2026-12-05",
        "status": "RED",
        "value": 1
       }
@@ -7000,7 +7111,7 @@
      "value": 0,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -7246,6 +7357,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 0
       }
      ]
     },
@@ -7264,7 +7380,7 @@
      "value": 5.2,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -7510,6 +7626,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 5.2
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 5.2
       }
      ]
     },
@@ -7528,7 +7649,7 @@
      "value": 5.08,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -7774,6 +7895,11 @@
        "date": "2026-12-04",
        "status": "RED",
        "value": 5.08
+      },
+      {
+       "date": "2026-12-05",
+       "status": "RED",
+       "value": 5.08
       }
      ]
     },
@@ -7792,7 +7918,7 @@
      "value": 3.48,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -8038,6 +8164,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 3.48
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 3.48
       }
      ]
     },
@@ -8056,7 +8187,7 @@
      "value": 138.81,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -8302,6 +8433,11 @@
        "date": "2026-12-04",
        "status": "RED",
        "value": 138.81
+      },
+      {
+       "date": "2026-12-05",
+       "status": "RED",
+       "value": 138.81
       }
      ]
     },
@@ -8320,7 +8456,7 @@
      "value": 98.28,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-24",
@@ -8566,21 +8702,16 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 98.28
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 98.28
       }
      ]
     }
    ],
-   "since_last_run": [
-    {
-     "board": "ai",
-     "label": "AI cycle",
-     "kind": "value",
-     "name": "The stock is acting wrong",
-     "old": 151.55,
-     "new": 138.81,
-     "reading": "$139 vs 200-day average $202; 22 closes below it; -35% over 30 sessions."
-    }
-   ]
+   "since_last_run": []
   },
   {
    "key": "fiscal",
@@ -8644,7 +8775,7 @@
      "value": 1.0,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -8883,6 +9014,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "GREEN",
+       "value": 1.0
+      },
+      {
+       "date": "2026-12-05",
        "status": "GREEN",
        "value": 1.0
       }
@@ -8903,7 +9039,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -9142,6 +9278,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "GREEN",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "GREEN",
        "value": null
       }
@@ -9162,7 +9303,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -9401,6 +9542,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "AMBER",
        "value": null
       }
@@ -9421,7 +9567,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -9662,6 +9808,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -9674,13 +9825,13 @@
      "question": "Do bond investors expect inflation to stay near 2%?",
      "trip": "Red when 5-year-forward breakevens pass 3%; amber at 2.6%. That is the market naming the policy before the Fed does.",
      "status": "GREEN",
-     "reading": "5-year, 5-year-forward breakeven 2.11%; 10-year breakeven 2.13% (2026-12-03).",
+     "reading": "5-year, 5-year-forward breakeven 2.10%; 10-year breakeven 2.11% (2026-12-04).",
      "evidence": "Breakevens are the cleanest reading of whether the anchor holds; they stayed anchored through 2021 until they didn't.",
      "source": "FRED: T5YIFR, T10YIE",
-     "value": 2.11,
+     "value": 2.1,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -9921,6 +10072,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 2.11
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 2.1
       }
      ]
     },
@@ -9933,13 +10089,13 @@
      "question": "Is the world buying the one asset that isn't a promise, even while promises pay well?",
      "trip": "Amber when gold is within 3% of its 52-week high while 30-year real yields sit above 2%. Red when gold makes a new high while real yields rise — the referendum going against the pyramid with the odds still in its favor.",
      "status": "GREEN",
-     "reading": "Gold $3,810 (52-week high $5,318); 30-year TIPS real yield 3.30% (+0.34 over three months).",
+     "reading": "Gold $3,783 (52-week high $5,318); 30-year TIPS real yield 3.30% (+0.34 over three months).",
      "evidence": "Gold has outrun TIPS since 2022 while breakevens stayed flat. It is hedging the regime, not the index.",
      "source": "Yahoo GC=F; FRED DFII30",
-     "value": 3810.0,
+     "value": 3783.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -10180,6 +10336,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 3810.0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 3783.0
       }
      ]
     },
@@ -10198,7 +10359,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -10439,6 +10600,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -10451,13 +10617,13 @@
      "question": "Is the market charging more to hold the government's longest promises?",
      "trip": "Red when the 30-year holds above 5.5% with breakevens unchanged: the premium blowing out on supply alone. Amber above 5%.",
      "status": "AMBER",
-     "reading": "30-year 5.42% on 2026-12-03; 10-year breakeven -0.10 over three months — a supply premium, not an inflation premium.",
+     "reading": "30-year 5.42% on 2026-12-03; 10-year breakeven -0.11 over three months — a supply premium, not an inflation premium.",
      "evidence": "A long end rising while expected inflation is flat is the market's own yield-curve control, run against the Treasury.",
      "source": "FRED: DGS30, T10YIE",
      "value": 5.42,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -10698,6 +10864,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": 5.42
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": 5.42
       }
      ]
     },
@@ -10716,7 +10887,7 @@
      "value": 124.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -10957,6 +11128,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": 124.0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": 124.0
       }
      ]
     },
@@ -10975,7 +11151,7 @@
      "value": -0.94,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -11216,6 +11392,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": -0.94
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": -0.94
       }
      ]
     },
@@ -11234,7 +11415,7 @@
      "value": 0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -11475,6 +11656,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": 0
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": 0
       }
      ]
     },
@@ -11493,7 +11679,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -11734,6 +11920,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     }
@@ -11798,7 +11989,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -12037,6 +12228,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "GREEN",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "GREEN",
        "value": null
       }
@@ -12057,7 +12253,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -12296,6 +12492,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "AMBER",
        "value": null
       }
@@ -12316,7 +12517,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -12555,6 +12756,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "AMBER",
        "value": null
       }
@@ -12575,7 +12781,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -12814,6 +13020,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "AMBER",
        "value": null
       }
@@ -12834,7 +13045,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -13075,6 +13286,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -13093,7 +13309,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -13334,6 +13550,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -13352,7 +13573,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -13591,6 +13812,11 @@
       },
       {
        "date": "2026-12-04",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-05",
        "status": "AMBER",
        "value": null
       }
@@ -13611,7 +13837,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -13852,6 +14078,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -13870,7 +14101,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -14111,6 +14342,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -14129,7 +14365,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -14370,6 +14606,11 @@
        "date": "2026-12-04",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -14388,7 +14629,7 @@
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -14629,6 +14870,11 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -14641,13 +14887,13 @@
      "question": "Are money and insurers pricing a conflict?",
      "trip": "Amber on a 3% fall in the Taiwan dollar in a month, Taiwan stocks lagging the S&P by 8% in 60 sessions, or a sharp insurance move; red at 25% invasion odds or double those moves.",
      "status": "AMBER",
-     "reading": "Taiwan dollar +0.7% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -14.1%. Prediction markets: Will China invade Taiwan by end of 2026? 1%; Will China blockade Taiwan by December 31, 2026?? 2%; Will China invade Taiwan by June 30, 2027? 5%; Will China blockade Taiwan by June 30, 2027? 6%.",
+     "reading": "Taiwan dollar +0.3% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -14.1%. Prediction markets: Will China invade Taiwan by end of 2026? 1%; Will China blockade Taiwan by December 31, 2026?? 2%; Will China invade Taiwan by June 30, 2027? 5%; Will China blockade Taiwan by June 30, 2027? 6%.",
      "evidence": "Markets price the decision before governments announce it; they also panic for other reasons, so this confirms rather than triggers.",
      "source": "Yahoo Finance; Polymarket; web check",
      "value": 8.5,
      "subs": null,
      "url": "",
-     "checked": "2026-12-04",
+     "checked": "2026-12-05",
      "history": [
       {
        "date": "2026-09-25",
@@ -14888,14 +15134,3325 @@
        "date": "2026-12-04",
        "status": "AMBER",
        "value": 8.5
+      },
+      {
+       "date": "2026-12-05",
+       "status": "AMBER",
+       "value": 8.5
       }
      ]
     }
    ],
    "since_last_run": []
+  },
+  {
+   "key": "balance",
+   "label": "Balance",
+   "title": "The Balance — US vs. China",
+   "summary": "Overall +0.7 on a scale from −10 (China decisively winning) to +10 (US decisively winning). Supply chains: -0.5 in peace, +0.6 in war. Decisive blows: 0 tripped, 1 on watch, of 14.",
+   "isBalance": true,
+   "gate": {
+    "title": "Overall +0.7",
+    "parts": []
+   },
+   "groups": [],
+   "tiles": [
+    {
+     "id": "b1",
+     "board": "balance",
+     "group": "blows",
+     "name": "Taiwan signs",
+     "status": "GREEN",
+     "move": -2.0,
+     "move_text": "−2.0",
+     "trip": "A Taiwanese government agrees to a political framework with Beijing, or a contender running on one wins",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b2",
+     "board": "balance",
+     "group": "blows",
+     "name": "Fabs go dark",
+     "status": "GREEN",
+     "move": -2.0,
+     "move_text": "−2.0",
+     "trip": "Leading-edge production in Taiwan halted by blockade, strike or seizure",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b3",
+     "board": "balance",
+     "group": "blows",
+     "name": "US fiscal event",
+     "status": "AMBER",
+     "move": -2.0,
+     "move_text": "−2.0",
+     "trip": "Failed Treasury auction, Fed yield cap or purchase program outside a crisis (mirror of Fiscal board s3/s4 red)",
+     "reading": "Mirror of the Fiscal board: political pressure Amber, stated ceiling Green.",
+     "evidence": "",
+     "source": "Fiscal board",
+     "url": "",
+     "checked": "2026-12-05",
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "mirror",
+     "unverified": false
+    },
+    {
+     "id": "b4",
+     "board": "balance",
+     "group": "blows",
+     "name": "Japan hedges",
+     "status": "GREEN",
+     "move": -1.5,
+     "move_text": "−1.5",
+     "trip": "Official Japanese statement or basing decision discounting the US guarantee",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b5",
+     "board": "balance",
+     "group": "blows",
+     "name": "Chinese EUV",
+     "status": "GREEN",
+     "move": -1.0,
+     "move_text": "−1.0",
+     "trip": "Domestic EUV tool in production use, or 3nm-class volume",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b6",
+     "board": "balance",
+     "group": "blows",
+     "name": "Full mineral embargo",
+     "status": "GREEN",
+     "move": -1.0,
+     "move_text": "−1.0",
+     "trip": "Chinese denial of rare earths/magnets/battery materials to US buyers as policy",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b7",
+     "board": "balance",
+     "group": "blows",
+     "name": "Arizona N2",
+     "status": "GREEN",
+     "move": 1.0,
+     "move_text": "+1.0",
+     "trip": "TSMC N2 or better in volume in Arizona, or a third fab tool-in",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b8",
+     "board": "balance",
+     "group": "blows",
+     "name": "Western magnets",
+     "status": "GREEN",
+     "move": 0.5,
+     "move_text": "+0.5",
+     "trip": "Ex-China NdFeB capacity ≥ 10,000 t/yr announced and funded",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b9",
+     "board": "balance",
+     "group": "blows",
+     "name": "Russia detached",
+     "status": "GREEN",
+     "move": 1.5,
+     "move_text": "+1.5",
+     "trip": "A Russia–US arrangement that visibly pulls Moscow from Beijing (energy, UN votes, PoS-2 shelved)",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b10",
+     "board": "balance",
+     "group": "blows",
+     "name": "Grid built",
+     "status": "GREEN",
+     "move": 1.0,
+     "move_text": "+1.0",
+     "trip": "US data-center interconnection backlog falling and 12-month capacity additions ≥ 60 GW",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b11",
+     "board": "balance",
+     "group": "blows",
+     "name": "Malacca regime",
+     "status": "GREEN",
+     "move": 1.0,
+     "move_text": "+1.0",
+     "trip": "US-allied inspection or quarantine regime at Malacca/Lombok",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b12",
+     "board": "balance",
+     "group": "blows",
+     "name": "Any US–China shots fired",
+     "status": "GREEN",
+     "move": null,
+     "move_text": "freezes the dial",
+     "trip": "Direct kinetic exchange between US and Chinese forces",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b13",
+     "board": "balance",
+     "group": "blows",
+     "name": "India chooses",
+     "status": "GREEN",
+     "move": 1.0,
+     "move_text": "±1.0",
+     "trip": "India signs a US trade-and-security framework with chip-export compliance (+1.0) — or joins a China-led settlement/payments bloc at scale (−1.0)",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    },
+    {
+     "id": "b14",
+     "board": "balance",
+     "group": "blows",
+     "name": "Petro-yuan",
+     "status": "GREEN",
+     "move": -1.0,
+     "move_text": "−1.0",
+     "trip": "Saudi Arabia or the UAE settling ≥ 20% of oil sales in yuan",
+     "reading": "Seed: assumed not tripped; not yet checked.",
+     "evidence": "",
+     "source": "Claude web check",
+     "url": "",
+     "checked": null,
+     "asof": "2026-12-05",
+     "tag": "",
+     "question": "",
+     "basis": "estimate",
+     "unverified": true
+    }
+   ],
+   "balance": {
+    "updated": "2026-12-05",
+    "readings": {
+     "overall": 0.73,
+     "sc_peace": -0.52,
+     "sc_war": 0.59
+    },
+    "bands": {
+     "overall": [
+      0.45,
+      1.14
+     ],
+     "sc_peace": [
+      -0.83,
+      0.09
+     ],
+     "sc_war": [
+      0.34,
+      1.18
+     ]
+    },
+    "momentum": {
+     "overall": {
+      "30": null,
+      "90": null,
+      "365": null
+     },
+     "sc_peace": {
+      "30": null,
+      "90": null,
+      "365": null
+     },
+     "sc_war": {
+      "30": null,
+      "90": null,
+      "365": null
+     }
+    },
+    "substitution": {
+     "text": "China exiting Western chokepoints vs. West exiting Chinese chokepoints: needs a year of history.",
+     "faster": null
+    },
+    "boards": {
+     "A": 5.81,
+     "B": -1.89,
+     "C": 3.8,
+     "D": 0.46,
+     "E": -3.63,
+     "F": 1.7,
+     "G": 0.55,
+     "H": -1.1,
+     "I": 2.24,
+     "J": 5.32,
+     "K": -0.12,
+     "S": 1.5
+    },
+    "banner": null,
+    "blow_notes": [],
+    "methodology": {
+     "boards": [
+      {
+       "id": "A",
+       "name": "Frontier technology and compute",
+       "w_all": 15,
+       "why": "Benchmark gap between the best US and best Chinese models, tracked AI compute by country, China's chipmaking node, and how much leading-edge capacity sits outside Taiwan."
+      },
+      {
+       "id": "B",
+       "name": "The Taiwan theater",
+       "w_all": 15,
+       "why": "The Taiwan board's opening tiles, prediction-market odds of a blockade or invasion, Taiwan's LNG reserve in days, and its 2028 race."
+      },
+      {
+       "id": "C",
+       "name": "Nuclear",
+       "w_all": 5,
+       "why": "Estimated nuclear stockpiles, US divided by China (FAS / SIPRI)."
+      },
+      {
+       "id": "D",
+       "name": "Energy",
+       "w_all": 10,
+       "why": "US net petroleum exports, China's crude import dependence, power capacity added in each country, and the oil price."
+      },
+      {
+       "id": "E",
+       "name": "Manufacturing, minerals, intermediates, corporate and labor",
+       "w_all": 15,
+       "why": "China's share of world manufacturing, minerals processing and manufactured intermediates, ex-China substitution, shipbuilding, Western corporate investment, and US capacity to build."
+      },
+      {
+       "id": "F",
+       "name": "Finance and the dollar",
+       "w_all": 10,
+       "why": "The dollar's share of reserves, the yuan's share of payments, China's Treasury holdings, PBoC gold buying, and US interest against defense spending."
+      },
+      {
+       "id": "G",
+       "name": "Alliances (the allied core)",
+       "w_all": 10,
+       "why": "Japan's defense spending, US tariffs on allied supply chains, the Russia–China bond, and allied statements that discount the US guarantee."
+      },
+      {
+       "id": "H",
+       "name": "Swing suppliers and the South",
+       "w_all": 8,
+       "w_sc": 12,
+       "u": 0.8,
+       "why": "Where ten swing suppliers sit on security (arms imports, UN votes) and trade (trade share), plus named alignment moves."
+      },
+      {
+       "id": "I",
+       "name": "Demographics and talent",
+       "w_all": 10,
+       "why": "Chinese students in the US, US net migration, China's births, and where top AI researchers work."
+      },
+      {
+       "id": "J",
+       "name": "Chokepoint leverage held by the US",
+       "w_all": 5,
+       "why": "BIS export-control actions on China and allied control of the sea lanes China's trade depends on."
+      },
+      {
+       "id": "K",
+       "name": "Domestic health and institutions",
+       "w_all": 8,
+       "why": "Beijing said in 2021 that time is on its side. This board measures the US institutions — an independent Fed, a deep Treasury market, a solvent budget — that decide whether that is true."
+      },
+      {
+       "id": "S",
+       "name": "Food (supply-chain readings only)",
+       "w_all": 0,
+       "why": "China's soybean imports and the US share of them."
+      }
+     ],
+     "decay": {
+      "full_days": 45,
+      "half_days": 120,
+      "full": 1.0,
+      "half": 0.5,
+      "quarter": 0.25
+     },
+     "ghosts": [
+      {
+       "label": "2016",
+       "value": 3.0,
+       "date": "2016-01-01",
+       "basis": "judgment",
+       "note": "judgment seed"
+      },
+      {
+       "label": "2021",
+       "value": 1.0,
+       "date": "2021-01-01",
+       "basis": "judgment",
+       "note": "judgment seed"
+      }
+     ],
+     "unverified": {
+      "estimate_weight": 0.5,
+      "_comment": "A seed with basis 'estimate' shows an Unverified badge and counts at this fraction of its weight until a fetch or a Claude check replaces it with a sourced value and date."
+     },
+     "blows": [
+      {
+       "id": "b1",
+       "name": "Taiwan signs",
+       "move": "−2.0",
+       "red_when": "A Taiwanese government agrees to a political framework with Beijing, or a contender running on one wins"
+      },
+      {
+       "id": "b2",
+       "name": "Fabs go dark",
+       "move": "−2.0",
+       "red_when": "Leading-edge production in Taiwan halted by blockade, strike or seizure"
+      },
+      {
+       "id": "b3",
+       "name": "US fiscal event",
+       "move": "−2.0",
+       "red_when": "Failed Treasury auction, Fed yield cap or purchase program outside a crisis (mirror of Fiscal board s3/s4 red)"
+      },
+      {
+       "id": "b4",
+       "name": "Japan hedges",
+       "move": "−1.5",
+       "red_when": "Official Japanese statement or basing decision discounting the US guarantee"
+      },
+      {
+       "id": "b5",
+       "name": "Chinese EUV",
+       "move": "−1.0",
+       "red_when": "Domestic EUV tool in production use, or 3nm-class volume"
+      },
+      {
+       "id": "b6",
+       "name": "Full mineral embargo",
+       "move": "−1.0",
+       "red_when": "Chinese denial of rare earths/magnets/battery materials to US buyers as policy"
+      },
+      {
+       "id": "b7",
+       "name": "Arizona N2",
+       "move": "+1.0",
+       "red_when": "TSMC N2 or better in volume in Arizona, or a third fab tool-in"
+      },
+      {
+       "id": "b8",
+       "name": "Western magnets",
+       "move": "+0.5",
+       "red_when": "Ex-China NdFeB capacity ≥ 10,000 t/yr announced and funded"
+      },
+      {
+       "id": "b9",
+       "name": "Russia detached",
+       "move": "+1.5",
+       "red_when": "A Russia–US arrangement that visibly pulls Moscow from Beijing (energy, UN votes, PoS-2 shelved)"
+      },
+      {
+       "id": "b10",
+       "name": "Grid built",
+       "move": "+1.0",
+       "red_when": "US data-center interconnection backlog falling and 12-month capacity additions ≥ 60 GW"
+      },
+      {
+       "id": "b11",
+       "name": "Malacca regime",
+       "move": "+1.0",
+       "red_when": "US-allied inspection or quarantine regime at Malacca/Lombok"
+      },
+      {
+       "id": "b12",
+       "name": "Any US–China shots fired",
+       "move": "freezes the dial",
+       "red_when": "Direct kinetic exchange between US and Chinese forces"
+      },
+      {
+       "id": "b13",
+       "name": "India chooses",
+       "move": "±1.0",
+       "red_when": "India signs a US trade-and-security framework with chip-export compliance (+1.0) — or joins a China-led settlement/payments bloc at scale (−1.0)"
+      },
+      {
+       "id": "b14",
+       "name": "Petro-yuan",
+       "move": "−1.0",
+       "red_when": "Saudi Arabia or the UAE settling ≥ 20% of oil sales in yuan"
+      }
+     ],
+     "blow_move_note": "Move points are estimates of how far each event would shift the Overall dial. They are informational: the dial is computed from indicators, and blows add nothing to it.",
+     "params": {
+      "c1": {
+       "benchmarks": [
+        "gpqa_diamond",
+        "frontiermath",
+        "swe_bench_verified",
+        "simpleqa_verified",
+        "chess_puzzles"
+       ]
+      },
+      "m6": {
+       "robot_density_ratio": 1.6,
+       "robot_density_asof": "2025",
+       "robot_anchors": [
+        [
+         1,
+         0
+        ],
+        [
+         1.6,
+         -1
+        ],
+        [
+         2.5,
+         -2
+        ]
+       ]
+      },
+      "h1": {
+       "debt_anchors": [
+        [
+         90,
+         1
+        ],
+        [
+         100,
+         0
+        ],
+        [
+         110,
+         -2
+        ]
+       ],
+       "yield_anchors": [
+        [
+         4.0,
+         1
+        ],
+        [
+         4.5,
+         0
+        ],
+        [
+         5.0,
+         -2
+        ]
+       ]
+      }
+     },
+     "actor_anchors": {
+      "trade_anchors": [
+       [
+        -30,
+        -4
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        30,
+        4
+       ]
+      ],
+      "arms_anchors": [
+       [
+        -80,
+        -5
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        80,
+        5
+       ]
+      ],
+      "unga_anchors": [
+       [
+        -1,
+        -2
+       ],
+       [
+        0,
+        0
+       ],
+       [
+        1,
+        2
+       ]
+      ],
+      "alignment_cadence_days": 60,
+      "arms_cadence_days": 180,
+      "unga_cadence_days": 180,
+      "comtrade_cadence_days": 180
+     },
+     "thresholds": {
+      "changelog": {
+       "reading_move": 0.2,
+       "board_move": 0.5,
+       "actor_move": 1.0,
+       "value_move_pct": 3.0
+      },
+      "alerts": {
+       "overall_move_30d": 0.5
+      },
+      "judgment_items_per_call": 8,
+      "judgment_calls_per_run": 3
+     },
+     "weights": [
+      {
+       "id": "c1",
+       "board": "A",
+       "name": "Frontier model gap",
+       "w_all": 5,
+       "w_sc": 6,
+       "u": 0.8,
+       "kind": "hard",
+       "cadence_days": 7,
+       "w_board": null,
+       "anchors": "+20 pts → +8; +8 → +4; 0 → 0; −8 → −4"
+      },
+      {
+       "id": "c2",
+       "board": "A",
+       "name": "AI compute ratio, US ÷ China",
+       "w_all": 5,
+       "w_sc": 6,
+       "u": 0.8,
+       "kind": "hard",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "score = 8 × log10(ratio): 10× → +8; 1× → 0"
+      },
+      {
+       "id": "c3",
+       "board": "A",
+       "name": "China's best node in volume and domestic HBM",
+       "w_all": 3,
+       "w_sc": 5,
+       "u": 0.8,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "7nm-class, no HBM → +5; 5nm volume → +2; 5nm + domestic HBM → 0; 3nm or domestic EUV in production → −4"
+      },
+      {
+       "id": "c4",
+       "board": "A",
+       "name": "Leading-edge wafer capacity outside Taiwan",
+       "w_all": 2,
+       "w_sc": 3,
+       "u": 0.5,
+       "kind": "judgment",
+       "cadence_days": 60,
+       "w_board": null,
+       "anchors": "5% → −3 (lead is hostage); 15% → 0; 30% → +3; 40% → +5"
+      },
+      {
+       "id": "t1",
+       "board": "B",
+       "name": "Taiwan board opening count",
+       "w_all": 5,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "mirror",
+       "cadence_days": 0,
+       "w_board": null,
+       "anchors": "0 → +2; 2 → 0; 3 → −3; 5+ → −6"
+      },
+      {
+       "id": "t2",
+       "board": "B",
+       "name": "Market odds of a PLA blockade or invasion within 12 months",
+       "w_all": 3,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "hard",
+       "cadence_days": 1,
+       "w_board": null,
+       "anchors": "2% → +2; 10% → −2; 20% → −4; 35% → −7"
+      },
+      {
+       "id": "t3",
+       "board": "B",
+       "name": "Taiwan energy endurance: days of LNG safety stock",
+       "w_all": 3,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "11 d → −4; 30 d → −1; 60 d → +2; 180 d → +6"
+      },
+      {
+       "id": "t4",
+       "board": "B",
+       "name": "Taiwan politics: a 2028 contender on a cross-strait peace framework?",
+       "w_all": 4,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "No contender → +2; a trailing one → 0; a leading one → −4; a government that signs → −8 (and b1 goes red)"
+      },
+      {
+       "id": "n1",
+       "board": "C",
+       "name": "Warhead ratio, US ÷ China (stockpile)",
+       "w_all": 5,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "6× → +4; 3× → +2; 1.5× → 0; parity → −1"
+      },
+      {
+       "id": "e1",
+       "board": "D",
+       "name": "US net petroleum exports, 4-week average",
+       "w_all": 3,
+       "w_sc": 8,
+       "u": 0.5,
+       "kind": "hard",
+       "cadence_days": 7,
+       "w_board": null,
+       "anchors": "−3 (importer) → −3; 0 → 0; +2 → +3; +4 → +5"
+      },
+      {
+       "id": "e2",
+       "board": "D",
+       "name": "China crude import dependence",
+       "w_all": 2,
+       "w_sc": 4,
+       "u": 0.5,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "75% dependence and ≥11 mb/d → +4 for the US (exposure); 65% → +2; 50% → 0; 40% → −2"
+      },
+      {
+       "id": "e3",
+       "board": "D",
+       "name": "Power capacity additions, China ÷ US, trailing 12 months",
+       "w_all": 3,
+       "w_sc": 7,
+       "u": 0.9,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "2× → −1; 4× → −3; 6× → −5; 8× → −7"
+      },
+      {
+       "id": "e4",
+       "board": "D",
+       "name": "Brent crude",
+       "w_all": 2,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "hard",
+       "cadence_days": 1,
+       "w_board": null,
+       "anchors": "$55 → −1; $75 → 0; $95 → +1; $120 → +2"
+      },
+      {
+       "id": "m1",
+       "board": "E",
+       "name": "China's share of world manufacturing value added",
+       "w_all": 3,
+       "w_sc": 8,
+       "u": 0.9,
+       "kind": "hard",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "20% → −2; 30% → −5; 35% → −7"
+      },
+      {
+       "id": "m2",
+       "board": "E",
+       "name": "China's share of critical-minerals processing and the substitution horizon",
+       "w_all": 3,
+       "w_sc": 7,
+       "u": 0.9,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "China's share of processing across the US critical-minerals list, with the West's substitution horizon: share ≥85% with a horizon over 5 years → −7; 70% → −5; 50% → −2; under 35% → 0. Modifier: −1 if licensing is currently being used to deny US buyers (the embargo itself is blow b6)"
+      },
+      {
+       "id": "m3",
+       "board": "E",
+       "name": "Ex-China substitution build-out",
+       "w_all": 2,
+       "w_sc": 7,
+       "u": 0.9,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "Magnets ex-China: 1,000 t → −2; 5,000 t → 0; 10,000 t → +2; 25,000 t → +4. Average with Clean Investment Monitor US battery+solar manufacturing investment (last 4 quarters): falling y/y → −2; flat → 0; rising 25%+ → +2"
+      },
+      {
+       "id": "m4",
+       "board": "E",
+       "name": "Ships, ports, cranes",
+       "w_all": 2,
+       "w_sc": 8,
+       "u": 0.6,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "China >50% of new-build tonnage and no allied US program → −6; allied program delivering → −4; China <40% → −2"
+      },
+      {
+       "id": "m5",
+       "board": "E",
+       "name": "Western corporate footprint in China",
+       "w_all": 2,
+       "w_sc": 5,
+       "u": 0.9,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "FDI falling >20% y/y and expansion intent at survey lows → +3 (corporates leaving); FDI flat, intent middling → 0; FDI rising and intent up → −3 (corporates deepening)"
+      },
+      {
+       "id": "m6",
+       "board": "E",
+       "name": "Industrial capacity to build",
+       "w_all": 2,
+       "w_sc": 4,
+       "u": 0.9,
+       "kind": "hard",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "Build score: US manufacturing construction ≥ $200B and manufacturing employment rising → +2; spending falling y/y and employment falling → −2; otherwise 0. Robot-density ratio China ÷ US: 1× → 0; 1.6× → −1; 2.5× → −2. Tile score = sum, clipped ±4"
+      },
+      {
+       "id": "m7",
+       "board": "E",
+       "name": "Manufactured intermediates",
+       "w_all": 3,
+       "w_sc": 10,
+       "u": 0.9,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "China's average share of global production of lithium-ion cells, solar modules, NdFeB magnets, key pharmaceutical APIs, mature-node (28nm and up) chips and small drones, with the West's substitution horizon: average ≥75% with horizon ≥10 years → −7; 60% → −5; 45% → −2; under 30% → 0"
+      },
+      {
+       "id": "f1",
+       "board": "F",
+       "name": "USD share of allocated reserves",
+       "w_all": 3,
+       "w_sc": 5,
+       "u": 0.3,
+       "kind": "hard",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "70% → +8; 58% → +6; 50% → +4; 40% → 0; 30% → −3"
+      },
+      {
+       "id": "f2",
+       "board": "F",
+       "name": "RMB share of global payments",
+       "w_all": 2,
+       "w_sc": 3,
+       "u": 0.3,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "2% → +3; 4% → +2; 8% → 0; 15% → −3"
+      },
+      {
+       "id": "f3",
+       "board": "F",
+       "name": "China's US Treasury holdings",
+       "w_all": 2,
+       "w_sc": 2,
+       "u": 0.3,
+       "kind": "hard",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "$1,200B → +2 (dependence on US paper); $750B → 0; $400B → −2; $200B → −3"
+      },
+      {
+       "id": "f4",
+       "board": "F",
+       "name": "PBoC gold reserves, 12-month change",
+       "w_all": 1,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "0 t → 0; +100 t → −1; +250 t → −2"
+      },
+      {
+       "id": "f5",
+       "board": "F",
+       "name": "US federal net interest ÷ defense outlays",
+       "w_all": 2,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "hard",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "0.6 → +1; 1.0 → 0; 1.3 → −1; 1.6 → −2"
+      },
+      {
+       "id": "a1",
+       "board": "G",
+       "name": "Japan defense spending, % GDP",
+       "w_all": 3,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "1.0% → 0; 1.6% → +2; 2.0% → +3; 2.5% → +4"
+      },
+      {
+       "id": "a2",
+       "board": "G",
+       "name": "US tariff posture toward allied supply chains",
+       "w_all": 3,
+       "w_sc": 5,
+       "u": 0.9,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "Effective rate under 5% → +3; ~15% with Section 232 carve-outs → 0; 25%+ or no carve-outs → −3"
+      },
+      {
+       "id": "a3",
+       "board": "G",
+       "name": "Russia–China bond",
+       "w_all": 2,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 60,
+       "w_board": null,
+       "anchors": "Power of Siberia 2 signed and building, no détente → −3; stalled → −1; US–Russia détente with movement → +2"
+      },
+      {
+       "id": "a4",
+       "board": "G",
+       "name": "Hedging signals from the core allies",
+       "w_all": 2,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 60,
+       "w_board": null,
+       "anchors": "None → +2; one ally hedging → −1; two → −3; Japan → −5"
+      },
+      {
+       "id": "g1",
+       "board": "H",
+       "name": "WAICO vs Pax Silica membership",
+       "w_all": 0,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 60,
+       "w_board": 2,
+       "anchors": "Ratio of member counts China ÷ US: 1 → 0; 1.5 → −2; 2.5 → −4"
+      },
+      {
+       "id": "g3",
+       "board": "H",
+       "name": "US offers to the South: aid, trade preferences, DFC/MCC financing",
+       "w_all": 0,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": 1,
+       "anchors": "Expanding → +2; flat → 0; dismantled → −2"
+      },
+      {
+       "id": "d1",
+       "board": "I",
+       "name": "Chinese nationals on active US student visas",
+       "w_all": 3,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "350k → +4; 275k → +2; 200k → 0; 120k → −2"
+      },
+      {
+       "id": "d2",
+       "board": "I",
+       "name": "US net international migration, last calendar year",
+       "w_all": 3,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 180,
+       "w_board": null,
+       "anchors": "2.5M → +4; 1.2M → +2; 0.5M → 0; ≤0 → −3"
+      },
+      {
+       "id": "d3",
+       "board": "I",
+       "name": "China births and working-age population change",
+       "w_all": 3,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 180,
+       "w_board": null,
+       "anchors": "Births 12M → 0; 9M → +2; 7M → +4 (US-favoring)"
+      },
+      {
+       "id": "d4",
+       "board": "I",
+       "name": "Share of top-tier AI researchers working in the US",
+       "w_all": 1,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 180,
+       "w_board": null,
+       "anchors": "US 55%+ → +3; 45% → +1; 35% → −1"
+      },
+      {
+       "id": "k1",
+       "board": "J",
+       "name": "US export-control actions on China, trailing 180 days",
+       "w_all": 2,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "hard",
+       "cadence_days": 7,
+       "w_board": null,
+       "anchors": "0 → 0; 5 → +1; 15 → +2; 30+ → +3"
+      },
+      {
+       "id": "k2",
+       "board": "J",
+       "name": "Allied control of the chokepoints China's seaborne trade depends on",
+       "w_all": 3,
+       "w_sc": 15,
+       "u": 0.2,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "Malacca, Lombok/Sunda, Hormuz, Bab el-Mandeb, Suez, Panama — from geography, allied navies and basing. Baseline +7; +1 if an active interdiction regime is demonstrating the capability; −2 for each new Chinese escort or basing capability on those routes (Ream, Gwadar, Djibouti class); cap +8, floor +2"
+      },
+      {
+       "id": "h1",
+       "board": "K",
+       "name": "US federal debt ÷ GDP and 10-year yield",
+       "w_all": 2,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "hard",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "Debt 90% & 10y <4% → +1; 100% & 4–5% → 0; 110% or 10y >5% → −2 (the worse of the two governs)"
+      },
+      {
+       "id": "h2",
+       "board": "K",
+       "name": "China: youth unemployment, CPI, new-home prices",
+       "w_all": 2,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 30,
+       "w_board": null,
+       "anchors": "Deflation & falling home prices & youth unemployment >17% → +2; mixed → 0; recovery → −1"
+      },
+      {
+       "id": "h3",
+       "board": "K",
+       "name": "Leadership risk",
+       "w_all": 1,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "Default 0; US shutdown or constitutional crisis → −1; visible Chinese succession crisis → +2"
+      },
+      {
+       "id": "h4",
+       "board": "K",
+       "name": "Fiscal-dominance step",
+       "w_all": 3,
+       "w_sc": 0,
+       "u": 0,
+       "kind": "mirror",
+       "cadence_days": 0,
+       "w_board": null,
+       "anchors": "Step 0 → +1; 1 → 0; 2 → −1; 3 → −2.5; 4 → −4. +0.5 to the step when two or more of the Fiscal board's pressure tiles (p1–p3) are red"
+      },
+      {
+       "id": "s1",
+       "board": "S",
+       "name": "China's soybean imports and US share",
+       "w_all": 0,
+       "w_sc": 5,
+       "u": 0.4,
+       "kind": "judgment",
+       "cadence_days": 90,
+       "w_board": null,
+       "anchors": "US share 30% → +3; 20% → +2; 10% → +1; <5% → 0, floored at +1 (exposure moved to Brazil; sea exposure remains)"
+      }
+     ],
+     "actors": [
+      {
+       "name": "India",
+       "supply_weight": 3
+      },
+      {
+       "name": "Saudi Arabia + UAE",
+       "supply_weight": 3
+      },
+      {
+       "name": "Indonesia + Vietnam + Malaysia",
+       "supply_weight": 3
+      },
+      {
+       "name": "Brazil",
+       "supply_weight": 2
+      },
+      {
+       "name": "Argentina",
+       "supply_weight": 1
+      },
+      {
+       "name": "Chile + Peru",
+       "supply_weight": 1
+      },
+      {
+       "name": "Turkey",
+       "supply_weight": 1
+      },
+      {
+       "name": "Pakistan",
+       "supply_weight": 1
+      },
+      {
+       "name": "Central Asia (Kazakhstan, Uzbekistan)",
+       "supply_weight": 1
+      },
+      {
+       "name": "Nigeria + DRC + South Africa",
+       "supply_weight": 2
+      }
+     ],
+     "actor_inputs": "Security base = SIPRI 5-year arms-import split (+80 pts → +5) plus half of the UNGA ideal-point score (Bailey–Strezhnev–Voeten, fetched from Harvard Dataverse; 1.0 closer to the US → +2), clipped ±5. Trade base = trade share, US minus China, as points of total trade (+30 → +4): UN Comtrade when COMTRADE_API_KEY is set, otherwise the figure the actor's Claude check reports from Comtrade/WITS. SIPRI has no keyless API, so the arms split comes from the actor's Claude check citing SIPRI. Alignment moves (Claude check, 60 days) add −3…+3 to their track. Tracks clip to ±5; actor score = (security + trade) / 2 × 2. Until both bases are sourced, the actor keeps its seed tracks, shows Unverified, and counts at half its supply weight."
+    },
+    "indicators": [
+     {
+      "id": "c1",
+      "board": "A",
+      "name": "Frontier model gap",
+      "short": "frontier gap",
+      "kind": "hard",
+      "value": 17.5,
+      "display": "+17.5 pts",
+      "unit": "pts",
+      "score": 7.17,
+      "asof": "2026-12-05",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "Epoch composite (mean of 5): gpqa_diamond +3; frontiermath +13; swe_bench_verified +5; simpleqa_verified +32; chess_puzzles +35",
+      "evidence": "",
+      "source": "Epoch AI Benchmarking Hub",
+      "source_url": "https://epoch.ai/data/ai-benchmarking-hub",
+      "why": "Best US model minus best Chinese model on one fixed composite.",
+      "anchors": "+20 pts → +8; +8 → +4; 0 → 0; −8 → −4",
+      "w_all": 5,
+      "w_sc": 6,
+      "u": 0.8,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 5.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": "BenchLM, 2026-12-04"
+     },
+     {
+      "id": "c2",
+      "board": "A",
+      "name": "AI compute ratio, US ÷ China",
+      "short": "compute ratio",
+      "kind": "hard",
+      "value": 11.43,
+      "display": "11.4× (US 80% vs China 7% of tracked H100-equivalents)",
+      "unit": "×",
+      "score": 8.46,
+      "asof": "2026-12-05",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "482 existing systems",
+      "evidence": "",
+      "source": "Epoch AI Supercomputers",
+      "source_url": "https://epoch.ai/data/ai-supercomputers",
+      "why": "Tracked AI-supercomputer capacity (H100-equivalents), summed by country.",
+      "anchors": "score = 8 × log10(ratio): 10× → +8; 1× → 0",
+      "w_all": 5,
+      "w_sc": 6,
+      "u": 0.8,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 5.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": "Epoch AI, Sept 2026"
+     },
+     {
+      "id": "c3",
+      "board": "A",
+      "name": "China's best node in volume and domestic HBM",
+      "short": "China node/HBM",
+      "kind": "judgment",
+      "value": "7nm volume, no domestic HBM",
+      "display": "7nm volume, no domestic HBM",
+      "unit": "",
+      "score": 5,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: Epoch AI, Sept 2026)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "How far China is from making leading-edge chips without Western tools.",
+      "anchors": "7nm-class, no HBM → +5; 5nm volume → +2; 5nm + domestic HBM → 0; 3nm or domestic EUV in production → −4",
+      "w_all": 3,
+      "w_sc": 5,
+      "u": 0.8,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 3.0,
+      "basis": "fetched",
+      "unverified": true,
+      "source_text": "Epoch AI, Sept 2026"
+     },
+     {
+      "id": "c4",
+      "board": "A",
+      "name": "Leading-edge wafer capacity outside Taiwan",
+      "short": "leading edge outside Taiwan",
+      "kind": "judgment",
+      "value": 5,
+      "display": "~5%",
+      "unit": "%",
+      "score": -3.0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "A lead you don't physically hold is a dependency.",
+      "anchors": "5% → −3 (lead is hostage); 15% → 0; 30% → +3; 40% → +5",
+      "w_all": 2,
+      "w_sc": 3,
+      "u": 0.5,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "t1",
+      "board": "B",
+      "name": "Taiwan board opening count",
+      "short": "Taiwan opening",
+      "kind": "mirror",
+      "value": 3,
+      "display": "3 of 6 opening tiles off green (k4, k7, k8)",
+      "unit": "tiles",
+      "score": -3.0,
+      "asof": "2026-12-05",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "seed (mirror)",
+      "evidence": "",
+      "source": "Taiwan board (k4–k9)",
+      "source_url": "",
+      "why": "How many of the Taiwan board's six 'opening' tiles are off green.",
+      "anchors": "0 → +2; 2 → 0; 3 → −3; 5+ → −6",
+      "w_all": 5,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 5.0,
+      "basis": "mirror",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "t2",
+      "board": "B",
+      "name": "Market odds of a PLA blockade or invasion within 12 months",
+      "short": "blockade odds",
+      "kind": "hard",
+      "value": 15.5,
+      "display": "15.5% — Will China blockade Taiwan by December 31, 2027?",
+      "unit": "%",
+      "score": -3.1,
+      "asof": "2026-12-05",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "market will-china-blockade-taiwan-by-december-31-2027, resolves 2028-01-01",
+      "evidence": "",
+      "source": "Polymarket",
+      "source_url": "https://polymarket.com/event/will-china-blockade-taiwan-by-december-31-2027",
+      "why": "Higher of the blockade and invasion markets at the horizon closest to twelve months.",
+      "anchors": "2% → +2; 10% → −2; 20% → −4; 35% → −7",
+      "w_all": 3,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 3.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "t3",
+      "board": "B",
+      "name": "Taiwan energy endurance: days of LNG safety stock",
+      "short": "Taiwan LNG days",
+      "kind": "judgment",
+      "value": 11,
+      "display": "11 days",
+      "unit": "days",
+      "score": -4.0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "How long Taiwan's lights stay on under a blockade.",
+      "anchors": "11 d → −4; 30 d → −1; 60 d → +2; 180 d → +6",
+      "w_all": 3,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "t4",
+      "board": "B",
+      "name": "Taiwan politics: a 2028 contender on a cross-strait peace framework?",
+      "short": "Taiwan politics",
+      "kind": "judgment",
+      "value": "No leading peace-framework contender",
+      "display": "No leading peace-framework contender",
+      "unit": "",
+      "score": 2,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: AEI, 20 Nov 2026)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "The peaceful route to unification runs through Taipei's ballot box.",
+      "anchors": "No contender → +2; a trailing one → 0; a leading one → −4; a government that signs → −8 (and b1 goes red)",
+      "w_all": 4,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 4.0,
+      "basis": "fetched",
+      "unverified": true,
+      "source_text": "AEI, 20 Nov 2026"
+     },
+     {
+      "id": "n1",
+      "board": "C",
+      "name": "Warhead ratio, US ÷ China (stockpile)",
+      "short": "warhead ratio",
+      "kind": "judgment",
+      "value": 5.7,
+      "display": "~3,700 ÷ ~650 ≈ 5.7×",
+      "unit": "×",
+      "score": 3.8,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "FAS / SIPRI via Claude web check",
+      "source_url": "https://fas.org/initiative/status-world-nuclear-forces/",
+      "why": "The deterrent ratio, stockpile against stockpile.",
+      "anchors": "6× → +4; 3× → +2; 1.5× → 0; parity → −1",
+      "w_all": 5,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 2.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "e1",
+      "board": "D",
+      "name": "US net petroleum exports, 4-week average",
+      "short": "US net oil exports",
+      "kind": "hard",
+      "value": 2.5,
+      "display": "~+2.5 mb/d",
+      "unit": "mb/d",
+      "score": 3.5,
+      "asof": "2026-12-05",
+      "checked": "2026-12-05",
+      "stale": true,
+      "seed": true,
+      "note": "fetch failed: EIA_API_KEY not set (free at eia.gov/opendata)",
+      "evidence": "",
+      "source": "EIA API v2 (weekly net imports, sign-flipped)",
+      "source_url": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WTTNTUS2&f=W",
+      "why": "An exporter can't be starved of oil.",
+      "anchors": "−3 (importer) → −3; 0 → 0; +2 → +3; +4 → +5",
+      "w_all": 3,
+      "w_sc": 8,
+      "u": 0.5,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "e2",
+      "board": "D",
+      "name": "China crude import dependence",
+      "short": "China oil dependence",
+      "kind": "judgment",
+      "value": 72,
+      "display": "~72%, 11.6 mb/d (2025)",
+      "unit": "%",
+      "score": 3.4,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "China's oil comes by sea, through straits it doesn't control.",
+      "anchors": "75% dependence and ≥11 mb/d → +4 for the US (exposure); 65% → +2; 50% → 0; 40% → −2",
+      "w_all": 2,
+      "w_sc": 4,
+      "u": 0.5,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "e3",
+      "board": "D",
+      "name": "Power capacity additions, China ÷ US, trailing 12 months",
+      "short": "power build ratio",
+      "kind": "judgment",
+      "value": 6,
+      "display": "~6×",
+      "unit": "×",
+      "score": -5.0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: BloombergNEF via Al Jazeera, May 2026)",
+      "evidence": "",
+      "source": "NEA; EIA-860M via Claude web check",
+      "source_url": "https://www.eia.gov/electricity/data/eia860m/",
+      "why": "Electricity is the binding constraint on AI and factories alike.",
+      "anchors": "2× → −1; 4× → −3; 6× → −5; 8× → −7",
+      "w_all": 3,
+      "w_sc": 7,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 3.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": "BloombergNEF via Al Jazeera, May 2026"
+     },
+     {
+      "id": "e4",
+      "board": "D",
+      "name": "Brent crude",
+      "short": "Brent",
+      "kind": "hard",
+      "value": 98.28,
+      "display": "$98 (2026-12-01)",
+      "unit": "$",
+      "score": 1.13,
+      "asof": "2026-12-01",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "",
+      "evidence": "",
+      "source": "FRED DCOILBRENTEU",
+      "source_url": "https://fred.stlouisfed.org/series/DCOILBRENTEU",
+      "why": "High oil is a bill for China and a payday for US producers.",
+      "anchors": "$55 → −1; $75 → 0; $95 → +1; $120 → +2",
+      "w_all": 2,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": "Brent, late Nov 2026"
+     },
+     {
+      "id": "m1",
+      "board": "E",
+      "name": "China's share of world manufacturing value added",
+      "short": "China mfg share",
+      "kind": "hard",
+      "value": 27.4,
+      "display": "27.4% (2025)",
+      "unit": "%",
+      "score": -4.22,
+      "asof": "2025-12-31",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "",
+      "evidence": "",
+      "source": "World Bank NV.IND.MANF.CD",
+      "source_url": "https://data.worldbank.org/indicator/NV.IND.MANF.CD",
+      "why": "The workshop of the world, measured.",
+      "anchors": "20% → −2; 30% → −5; 35% → −7",
+      "w_all": 3,
+      "w_sc": 8,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 3.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "m2",
+      "board": "E",
+      "name": "China's share of critical-minerals processing and the substitution horizon",
+      "short": "minerals processing",
+      "kind": "judgment",
+      "value": "~90% processing share; 5–15-year horizon; licensing regime in force, no documented denials",
+      "display": "~90% processing share; 5–15-year horizon; licensing regime in force, no documented denials",
+      "unit": "",
+      "score": -7,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "A position, not a policy: how much of the world's minerals processing China holds and how long the rest would take to replace it.",
+      "anchors": "China's share of processing across the US critical-minerals list, with the West's substitution horizon: share ≥85% with a horizon over 5 years → −7; 70% → −5; 50% → −2; under 35% → 0. Modifier: −1 if licensing is currently being used to deny US buyers (the embargo itself is blow b6)",
+      "w_all": 3,
+      "w_sc": 7,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "m3",
+      "board": "E",
+      "name": "Ex-China substitution build-out",
+      "short": "ex-China substitution",
+      "kind": "judgment",
+      "value": "Ex-China magnets ~2,000 t; CIM flat",
+      "display": "Ex-China magnets ~2,000 t; CIM flat",
+      "unit": "",
+      "score": -1,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "MP Materials, Lynas, Clean Investment Monitor via Claude web check",
+      "source_url": "https://www.cleaninvestmentmonitor.org/",
+      "why": "How fast the West is building around China's chokepoints.",
+      "anchors": "Magnets ex-China: 1,000 t → −2; 5,000 t → 0; 10,000 t → +2; 25,000 t → +4. Average with Clean Investment Monitor US battery+solar manufacturing investment (last 4 quarters): falling y/y → −2; flat → 0; rising 25%+ → +2",
+      "w_all": 2,
+      "w_sc": 7,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "m4",
+      "board": "E",
+      "name": "Ships, ports, cranes",
+      "short": "shipbuilding",
+      "kind": "judgment",
+      "value": "China >50%, allied program starting",
+      "display": "China >50%, allied program starting",
+      "unit": "",
+      "score": -5,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: Lowy/Clarksons, 2025)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "Wars and trade both move by ship, and China builds most of them.",
+      "anchors": "China >50% of new-build tonnage and no allied US program → −6; allied program delivering → −4; China <40% → −2",
+      "w_all": 2,
+      "w_sc": 8,
+      "u": 0.6,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": true,
+      "source_text": "Lowy/Clarksons, 2025"
+     },
+     {
+      "id": "m5",
+      "board": "E",
+      "name": "Western corporate footprint in China",
+      "short": "corporate footprint",
+      "kind": "judgment",
+      "value": "MOFCOM FDI down ~25% y/y; AmCham expansion intent at lows; Apple ~80% China",
+      "display": "MOFCOM FDI down ~25% y/y; AmCham expansion intent at lows; Apple ~80% China",
+      "unit": "",
+      "score": 2,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "MOFCOM, AmCham, EU Chamber via Claude web check",
+      "source_url": "",
+      "why": "Where multinationals invest is a vote governments don't control.",
+      "anchors": "FDI falling >20% y/y and expansion intent at survey lows → +3 (corporates leaving); FDI flat, intent middling → 0; FDI rising and intent up → −3 (corporates deepening)",
+      "w_all": 2,
+      "w_sc": 5,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "m6",
+      "board": "E",
+      "name": "Industrial capacity to build",
+      "short": "capacity to build",
+      "kind": "hard",
+      "value": "$169B falling y/y; employment rising (+0.8%); robot density 1.6×",
+      "display": "$169B falling y/y; employment rising (+0.8%); robot density 1.6×",
+      "unit": "",
+      "score": -1.0,
+      "asof": "2026-10-01",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "build +0, robot density -1.0 (IFR 2025, from config)",
+      "evidence": "",
+      "source": "FRED TLMFGCONS, MANEMP; IFR robot density (annual, in config)",
+      "source_url": "https://fred.stlouisfed.org/series/TLMFGCONS",
+      "why": "Fabs and shipyards need workers who can build them, not just money announced.",
+      "anchors": "Build score: US manufacturing construction ≥ $200B and manufacturing employment rising → +2; spending falling y/y and employment falling → −2; otherwise 0. Robot-density ratio China ÷ US: 1× → 0; 1.6× → −1; 2.5× → −2. Tile score = sum, clipped ±4",
+      "w_all": 2,
+      "w_sc": 4,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "m7",
+      "board": "E",
+      "name": "Manufactured intermediates",
+      "short": "manufactured intermediates",
+      "kind": "judgment",
+      "value": "~78% average share",
+      "display": "~78% average share",
+      "unit": "",
+      "score": -6,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "IEA, BNEF, TrendForce, Adamas, FDA/USP via Claude web check",
+      "source_url": "",
+      "why": "The parts every factory and army now needs, and how much of each China makes.",
+      "anchors": "China's average share of global production of lithium-ion cells, solar modules, NdFeB magnets, key pharmaceutical APIs, mature-node (28nm and up) chips and small drones, with the West's substitution horizon: average ≥75% with horizon ≥10 years → −7; 60% → −5; 45% → −2; under 30% → 0",
+      "w_all": 3,
+      "w_sc": 10,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "f1",
+      "board": "F",
+      "name": "USD share of allocated reserves",
+      "short": "USD reserve share",
+      "kind": "hard",
+      "value": 56.7,
+      "display": "56.7% (2026-Q2)",
+      "unit": "%",
+      "score": 5.68,
+      "asof": "2026-Q2",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "",
+      "evidence": "",
+      "source": "IMF COFER",
+      "source_url": "https://data.imf.org/en/datasets/IMF.STA:COFER",
+      "why": "The world still saves in dollars.",
+      "anchors": "70% → +8; 58% → +6; 50% → +4; 40% → 0; 30% → −3",
+      "w_all": 3,
+      "w_sc": 5,
+      "u": 0.3,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 3.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "f2",
+      "board": "F",
+      "name": "RMB share of global payments",
+      "short": "RMB payments share",
+      "kind": "judgment",
+      "value": 4,
+      "display": "~4%",
+      "unit": "%",
+      "score": 2.0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "SWIFT RMB Tracker via Claude web check",
+      "source_url": "https://www.swift.com/our-solutions/compliance-and-shared-services/business-intelligence/renminbi/rmb-tracker",
+      "why": "A currency people pay in is the first step to one they save in.",
+      "anchors": "2% → +3; 4% → +2; 8% → 0; 15% → −3",
+      "w_all": 2,
+      "w_sc": 3,
+      "u": 0.3,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "f3",
+      "board": "F",
+      "name": "China's US Treasury holdings",
+      "short": "China UST holdings",
+      "kind": "hard",
+      "value": 563.9,
+      "display": "$564B (2026-09)",
+      "unit": "$B",
+      "score": -1.06,
+      "asof": "2026-09",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "",
+      "evidence": "",
+      "source": "Treasury TIC Table 5 (mfh.txt is frozen at Jan 2023)",
+      "source_url": "https://ticdata.treasury.gov/Publish/slt_table5.txt",
+      "why": "Holding US paper is a hostage both ways; selling it is a step out.",
+      "anchors": "$1,200B → +2 (dependence on US paper); $750B → 0; $400B → −2; $200B → −3",
+      "w_all": 2,
+      "w_sc": 2,
+      "u": 0.3,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "f4",
+      "board": "F",
+      "name": "PBoC gold reserves, 12-month change",
+      "short": "PBoC gold",
+      "kind": "judgment",
+      "value": 150,
+      "display": "+150 t",
+      "unit": "t",
+      "score": -1.33,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "World Gold Council / SAFE via Claude web check",
+      "source_url": "https://www.gold.org/goldhub/data/gold-reserves-by-country",
+      "why": "Gold is the reserve asset no one can freeze.",
+      "anchors": "0 t → 0; +100 t → −1; +250 t → −2",
+      "w_all": 1,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 0.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "f5",
+      "board": "F",
+      "name": "US federal net interest ÷ defense outlays",
+      "short": "interest vs defense",
+      "kind": "hard",
+      "value": 1.08,
+      "display": "1.08 (interest $1,329B vs defense $1,232B, SAAR)",
+      "unit": "×",
+      "score": -0.27,
+      "asof": "2026-07-01",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "",
+      "evidence": "",
+      "source": "FRED A091RC1Q027SBEA, FDEFX",
+      "source_url": "https://fred.stlouisfed.org/series/A091RC1Q027SBEA",
+      "why": "When interest costs more than the military, the budget has chosen.",
+      "anchors": "0.6 → +1; 1.0 → 0; 1.3 → −1; 1.6 → −2",
+      "w_all": 2,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "a1",
+      "board": "G",
+      "name": "Japan defense spending, % GDP",
+      "short": "Japan defense",
+      "kind": "judgment",
+      "value": 1.8,
+      "display": "1.8%",
+      "unit": "%",
+      "score": 2.5,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "SIPRI / Japan MOD via Claude web check",
+      "source_url": "https://www.sipri.org/databases/milex",
+      "why": "Japan is the ally that decides whether the first island chain holds.",
+      "anchors": "1.0% → 0; 1.6% → +2; 2.0% → +3; 2.5% → +4",
+      "w_all": 3,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "a2",
+      "board": "G",
+      "name": "US tariff posture toward allied supply chains",
+      "short": "US tariffs on allies",
+      "kind": "judgment",
+      "value": "~15% with carve-outs",
+      "display": "~15% with carve-outs",
+      "unit": "",
+      "score": 0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "USTR, Yale Budget Lab via Claude web check",
+      "source_url": "",
+      "why": "Scores against the US when Washington taxes its own supply chain.",
+      "anchors": "Effective rate under 5% → +3; ~15% with Section 232 carve-outs → 0; 25%+ or no carve-outs → −3",
+      "w_all": 3,
+      "w_sc": 5,
+      "u": 0.9,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "a3",
+      "board": "G",
+      "name": "Russia–China bond",
+      "short": "Russia–China bond",
+      "kind": "judgment",
+      "value": "PoS-2 moving, no détente",
+      "display": "PoS-2 moving, no détente",
+      "unit": "",
+      "score": -3,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "Russia is China's strategic depth: oil by land, out of reach of the navy.",
+      "anchors": "Power of Siberia 2 signed and building, no détente → −3; stalled → −1; US–Russia détente with movement → +2",
+      "w_all": 2,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "a4",
+      "board": "G",
+      "name": "Hedging signals from the core allies",
+      "short": "ally hedging",
+      "kind": "judgment",
+      "value": "None",
+      "display": "None",
+      "unit": "",
+      "score": 2,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: AEI, 20 Nov 2026)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "An alliance is worth what its members believe it's worth.",
+      "anchors": "None → +2; one ally hedging → −1; two → −3; Japan → −5",
+      "w_all": 2,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": true,
+      "source_text": "AEI, 20 Nov 2026"
+     },
+     {
+      "id": "g1",
+      "board": "H",
+      "name": "WAICO vs Pax Silica membership",
+      "short": "WAICO vs Pax Silica",
+      "kind": "judgment",
+      "value": 1.54,
+      "display": "37 ÷ 24 ≈ 1.5",
+      "unit": "×",
+      "score": -2.08,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: Newsweek, Oct 2026)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "Which AI club the South is joining.",
+      "anchors": "Ratio of member counts China ÷ US: 1 → 0; 1.5 → −2; 2.5 → −4",
+      "w_all": 0,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": 2,
+      "decay": 1.0,
+      "weight": 0.0,
+      "basis": "fetched",
+      "unverified": true,
+      "source_text": "Newsweek, Oct 2026"
+     },
+     {
+      "id": "g3",
+      "board": "H",
+      "name": "US offers to the South: aid, trade preferences, DFC/MCC financing",
+      "short": "US offers to the South",
+      "kind": "judgment",
+      "value": "Dismantled",
+      "display": "Dismantled",
+      "unit": "",
+      "score": -2,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "What America offers decides what the South will risk.",
+      "anchors": "Expanding → +2; flat → 0; dismantled → −2",
+      "w_all": 0,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": 1,
+      "decay": 0.5,
+      "weight": 0.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "d1",
+      "board": "I",
+      "name": "Chinese nationals on active US student visas",
+      "short": "Chinese students in US",
+      "kind": "judgment",
+      "value": 275,
+      "display": "~275k",
+      "unit": "k",
+      "score": 2.0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "SEVIS by the Numbers via Claude web check",
+      "source_url": "https://www.ice.gov/sevis/whats-new",
+      "why": "Talent that trains here often stays here.",
+      "anchors": "350k → +4; 275k → +2; 200k → 0; 120k → −2",
+      "w_all": 3,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "d2",
+      "board": "I",
+      "name": "US net international migration, last calendar year",
+      "short": "US net migration",
+      "kind": "judgment",
+      "value": 1.5,
+      "display": "~1.5M",
+      "unit": "M",
+      "score": 2.46,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Census / CBO via Claude web check",
+      "source_url": "",
+      "why": "Immigration is how America stays young.",
+      "anchors": "2.5M → +4; 1.2M → +2; 0.5M → 0; ≤0 → −3",
+      "w_all": 3,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "d3",
+      "board": "I",
+      "name": "China births and working-age population change",
+      "short": "China births",
+      "kind": "judgment",
+      "value": 9,
+      "display": "~9M",
+      "unit": "M",
+      "score": 2.0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "NBS via Claude web check",
+      "source_url": "https://www.stats.gov.cn/english/",
+      "why": "China is growing old before it grows rich.",
+      "anchors": "Births 12M → 0; 9M → +2; 7M → +4 (US-favoring)",
+      "w_all": 3,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "d4",
+      "board": "I",
+      "name": "Share of top-tier AI researchers working in the US",
+      "short": "AI talent share",
+      "kind": "judgment",
+      "value": 55,
+      "display": "~55%",
+      "unit": "%",
+      "score": 3.0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: MacroPolo via Al Jazeera)",
+      "evidence": "",
+      "source": "MacroPolo via Claude web check",
+      "source_url": "",
+      "why": "Where the best researchers choose to work.",
+      "anchors": "US 55%+ → +3; 45% → +1; 35% → −1",
+      "w_all": 1,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 1.0,
+      "basis": "fetched",
+      "unverified": true,
+      "source_text": "MacroPolo via Al Jazeera"
+     },
+     {
+      "id": "k1",
+      "board": "J",
+      "name": "US export-control actions on China, trailing 180 days",
+      "short": "BIS actions",
+      "kind": "hard",
+      "value": 8,
+      "display": "8 documents since 2026-06-08",
+      "unit": "docs",
+      "score": 1.3,
+      "asof": "2026-12-05",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "",
+      "evidence": "",
+      "source": "Federal Register API (BIS documents mentioning China)",
+      "source_url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
+      "why": "How actively Washington is pulling the export-control lever.",
+      "anchors": "0 → 0; 5 → +1; 15 → +2; 30+ → +3",
+      "w_all": 2,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "k2",
+      "board": "J",
+      "name": "Allied control of the chokepoints China's seaborne trade depends on",
+      "short": "sea-lane control",
+      "kind": "judgment",
+      "value": "Baseline +7; Hormuz and Caribbean interdiction active (+1)",
+      "display": "Baseline +7; Hormuz and Caribbean interdiction active (+1)",
+      "unit": "",
+      "score": 8,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (fetched: CBS/Wikipedia, Nov 2026)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "A position, not a use: who controls the straits China's seaborne trade must pass.",
+      "anchors": "Malacca, Lombok/Sunda, Hormuz, Bab el-Mandeb, Suez, Panama — from geography, allied navies and basing. Baseline +7; +1 if an active interdiction regime is demonstrating the capability; −2 for each new Chinese escort or basing capability on those routes (Ream, Gwadar, Djibouti class); cap +8, floor +2",
+      "w_all": 3,
+      "w_sc": 15,
+      "u": 0.2,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 3.0,
+      "basis": "fetched",
+      "unverified": true,
+      "source_text": "CBS/Wikipedia, Nov 2026"
+     },
+     {
+      "id": "h1",
+      "board": "K",
+      "name": "US federal debt ÷ GDP and 10-year yield",
+      "short": "US debt pressure",
+      "kind": "hard",
+      "value": "debt 121% of GDP (2026-04-01); 10-year 5.08% (2026-12-03)",
+      "display": "debt 121% of GDP (2026-04-01); 10-year 5.08% (2026-12-03)",
+      "unit": "",
+      "score": -2,
+      "asof": "2026-12-03",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "",
+      "evidence": "",
+      "source": "FRED GFDEGDQ188S, DGS10",
+      "source_url": "https://fred.stlouisfed.org/series/GFDEGDQ188S",
+      "why": "The pressure that pushes toward fiscal dominance.",
+      "anchors": "Debt 90% & 10y <4% → +1; 100% & 4–5% → 0; 110% or 10y >5% → −2 (the worse of the two governs)",
+      "w_all": 2,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 2.0,
+      "basis": "fetched",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "h2",
+      "board": "K",
+      "name": "China: youth unemployment, CPI, new-home prices",
+      "short": "China domestic",
+      "kind": "judgment",
+      "value": "Mixed",
+      "display": "Mixed",
+      "unit": "",
+      "score": 0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "NBS; FRED via Claude web check",
+      "source_url": "",
+      "why": "A stalling economy at home limits what Beijing can risk abroad.",
+      "anchors": "Deflation & falling home prices & youth unemployment >17% → +2; mixed → 0; recovery → −1",
+      "w_all": 2,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 1.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "h3",
+      "board": "K",
+      "name": "Leadership risk",
+      "short": "leadership risk",
+      "kind": "judgment",
+      "value": "Default",
+      "display": "Default",
+      "unit": "",
+      "score": 0,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "Claude web check",
+      "source_url": "",
+      "why": "Who is in charge, and whether that is about to change.",
+      "anchors": "Default 0; US shutdown or constitutional crisis → −1; visible Chinese succession crisis → +2",
+      "w_all": 1,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 0.5,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     },
+     {
+      "id": "h4",
+      "board": "K",
+      "name": "Fiscal-dominance step",
+      "short": "fiscal-dominance step",
+      "kind": "mirror",
+      "value": 0.0,
+      "display": "Fed on none of the four steps",
+      "unit": "step",
+      "score": 1.0,
+      "asof": "2026-12-05",
+      "checked": "2026-12-05",
+      "stale": false,
+      "seed": false,
+      "note": "seed (mirror)",
+      "evidence": "",
+      "source": "Fiscal board gate (s1–s4, p1–p3)",
+      "source_url": "",
+      "why": "Which step of the staircase from central bank to Treasury financier the Fed is on.",
+      "anchors": "Step 0 → +1; 1 → 0; 2 → −1; 3 → −2.5; 4 → −4. +0.5 to the step when two or more of the Fiscal board's pressure tiles (p1–p3) are red",
+      "w_all": 3,
+      "w_sc": 0,
+      "u": 0,
+      "w_board": null,
+      "decay": 1.0,
+      "weight": 3.0,
+      "basis": "mirror",
+      "unverified": false,
+      "source_text": ""
+     },
+     {
+      "id": "s1",
+      "board": "S",
+      "name": "China's soybean imports and US share",
+      "short": "soybeans",
+      "kind": "judgment",
+      "value": 15,
+      "display": "US share ~15%",
+      "unit": "%",
+      "score": 1.5,
+      "asof": "2026-12-05",
+      "checked": null,
+      "stale": false,
+      "seed": true,
+      "note": "seed (estimate)",
+      "evidence": "",
+      "source": "USDA FAS; GAC via Claude web check",
+      "source_url": "https://apps.fas.usda.gov/psdonline/",
+      "why": "Food security is China's oldest vulnerability.",
+      "anchors": "US share 30% → +3; 20% → +2; 10% → +1; <5% → 0, floored at +1 (exposure moved to Brazil; sea exposure remains)",
+      "w_all": 0,
+      "w_sc": 5,
+      "u": 0.4,
+      "w_board": null,
+      "decay": 0.5,
+      "weight": 0.0,
+      "basis": "estimate",
+      "unverified": true,
+      "source_text": ""
+     }
+    ],
+    "actors": [
+     {
+      "id": "india",
+      "name": "India",
+      "supply_weight": 3,
+      "supplies": "Assembly, pharma, software, the only counterweight of scale",
+      "security": 2,
+      "trade": 0,
+      "score": 2.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 2.67 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "gulf",
+      "name": "Saudi Arabia + UAE",
+      "supply_weight": 3,
+      "supplies": "Energy, Gulf finance, Hormuz hosts",
+      "security": 4,
+      "trade": -2,
+      "score": 2.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 3.26 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "asean",
+      "name": "Indonesia + Vietnam + Malaysia",
+      "supply_weight": 3,
+      "supplies": "Assembly, nickel, Malacca hosts",
+      "security": 1,
+      "trade": -3,
+      "score": -2.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 3.26 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "brazil",
+      "name": "Brazil",
+      "supply_weight": 2,
+      "supplies": "Soy, iron ore, BRICS host",
+      "security": 0,
+      "trade": -3,
+      "score": -3.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 3.26 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "argentina",
+      "name": "Argentina",
+      "supply_weight": 1,
+      "supplies": "Lithium, beef, grains; US swap line",
+      "security": 2,
+      "trade": 1,
+      "score": 3.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 1.29 closer to the US in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "andes",
+      "name": "Chile + Peru",
+      "supply_weight": 1,
+      "supplies": "Copper, lithium",
+      "security": 1,
+      "trade": -3,
+      "score": -2.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 2.75 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "turkey",
+      "name": "Turkey",
+      "supply_weight": 1,
+      "supplies": "NATO member, drones, Bosporus",
+      "security": 1,
+      "trade": -1,
+      "score": 0.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 1.36 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "pakistan",
+      "name": "Pakistan",
+      "supply_weight": 1,
+      "supplies": "China's corridor, Saudi pact",
+      "security": -4,
+      "trade": -3,
+      "score": -7.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 2.74 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "central_asia",
+      "name": "Central Asia (Kazakhstan, Uzbekistan)",
+      "supply_weight": 1,
+      "supplies": "Land routes, uranium, oil",
+      "security": -2,
+      "trade": -3,
+      "score": -5.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 3.26 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "africa",
+      "name": "Nigeria + DRC + South Africa",
+      "supply_weight": 2,
+      "supplies": "Oil, cobalt (Chinese-owned mines), platinum, BRICS",
+      "security": 0,
+      "trade": -3,
+      "score": -3.0,
+      "evidence": "Seed position (estimate).",
+      "source_url": "",
+      "asof": "2026-12-05",
+      "trade_note": "trade: seed estimate",
+      "arms_note": "arms: seed estimate",
+      "arms_url": "",
+      "unga_note": "UN votes 2025 (IdealpointestimatesFP_2026FP.csv): 3.12 closer to China in ideal-point distance",
+      "seed": true,
+      "basis": "estimate",
+      "unverified": true
+     }
+    ],
+    "blows": [
+     {
+      "id": "b1",
+      "board": "balance",
+      "group": "blows",
+      "name": "Taiwan signs",
+      "status": "GREEN",
+      "move": -2.0,
+      "move_text": "−2.0",
+      "trip": "A Taiwanese government agrees to a political framework with Beijing, or a contender running on one wins",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b2",
+      "board": "balance",
+      "group": "blows",
+      "name": "Fabs go dark",
+      "status": "GREEN",
+      "move": -2.0,
+      "move_text": "−2.0",
+      "trip": "Leading-edge production in Taiwan halted by blockade, strike or seizure",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b3",
+      "board": "balance",
+      "group": "blows",
+      "name": "US fiscal event",
+      "status": "AMBER",
+      "move": -2.0,
+      "move_text": "−2.0",
+      "trip": "Failed Treasury auction, Fed yield cap or purchase program outside a crisis (mirror of Fiscal board s3/s4 red)",
+      "reading": "Mirror of the Fiscal board: political pressure Amber, stated ceiling Green.",
+      "evidence": "",
+      "source": "Fiscal board",
+      "url": "",
+      "checked": "2026-12-05",
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "mirror",
+      "unverified": false
+     },
+     {
+      "id": "b4",
+      "board": "balance",
+      "group": "blows",
+      "name": "Japan hedges",
+      "status": "GREEN",
+      "move": -1.5,
+      "move_text": "−1.5",
+      "trip": "Official Japanese statement or basing decision discounting the US guarantee",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b5",
+      "board": "balance",
+      "group": "blows",
+      "name": "Chinese EUV",
+      "status": "GREEN",
+      "move": -1.0,
+      "move_text": "−1.0",
+      "trip": "Domestic EUV tool in production use, or 3nm-class volume",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b6",
+      "board": "balance",
+      "group": "blows",
+      "name": "Full mineral embargo",
+      "status": "GREEN",
+      "move": -1.0,
+      "move_text": "−1.0",
+      "trip": "Chinese denial of rare earths/magnets/battery materials to US buyers as policy",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b7",
+      "board": "balance",
+      "group": "blows",
+      "name": "Arizona N2",
+      "status": "GREEN",
+      "move": 1.0,
+      "move_text": "+1.0",
+      "trip": "TSMC N2 or better in volume in Arizona, or a third fab tool-in",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b8",
+      "board": "balance",
+      "group": "blows",
+      "name": "Western magnets",
+      "status": "GREEN",
+      "move": 0.5,
+      "move_text": "+0.5",
+      "trip": "Ex-China NdFeB capacity ≥ 10,000 t/yr announced and funded",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b9",
+      "board": "balance",
+      "group": "blows",
+      "name": "Russia detached",
+      "status": "GREEN",
+      "move": 1.5,
+      "move_text": "+1.5",
+      "trip": "A Russia–US arrangement that visibly pulls Moscow from Beijing (energy, UN votes, PoS-2 shelved)",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b10",
+      "board": "balance",
+      "group": "blows",
+      "name": "Grid built",
+      "status": "GREEN",
+      "move": 1.0,
+      "move_text": "+1.0",
+      "trip": "US data-center interconnection backlog falling and 12-month capacity additions ≥ 60 GW",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b11",
+      "board": "balance",
+      "group": "blows",
+      "name": "Malacca regime",
+      "status": "GREEN",
+      "move": 1.0,
+      "move_text": "+1.0",
+      "trip": "US-allied inspection or quarantine regime at Malacca/Lombok",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b12",
+      "board": "balance",
+      "group": "blows",
+      "name": "Any US–China shots fired",
+      "status": "GREEN",
+      "move": null,
+      "move_text": "freezes the dial",
+      "trip": "Direct kinetic exchange between US and Chinese forces",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b13",
+      "board": "balance",
+      "group": "blows",
+      "name": "India chooses",
+      "status": "GREEN",
+      "move": 1.0,
+      "move_text": "±1.0",
+      "trip": "India signs a US trade-and-security framework with chip-export compliance (+1.0) — or joins a China-led settlement/payments bloc at scale (−1.0)",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     },
+     {
+      "id": "b14",
+      "board": "balance",
+      "group": "blows",
+      "name": "Petro-yuan",
+      "status": "GREEN",
+      "move": -1.0,
+      "move_text": "−1.0",
+      "trip": "Saudi Arabia or the UAE settling ≥ 20% of oil sales in yuan",
+      "reading": "Seed: assumed not tripped; not yet checked.",
+      "evidence": "",
+      "source": "Claude web check",
+      "url": "",
+      "checked": null,
+      "asof": "2026-12-05",
+      "tag": "",
+      "question": "",
+      "basis": "estimate",
+      "unverified": true
+     }
+    ],
+    "history": [
+     {
+      "date": "2016-01-01",
+      "overall": 3.0,
+      "sc_peace": null,
+      "sc_war": null,
+      "seed": true,
+      "ghost": true,
+      "basis": "judgment",
+      "note": "judgment seed"
+     },
+     {
+      "date": "2021-01-01",
+      "overall": 1.0,
+      "sc_peace": null,
+      "sc_war": null,
+      "seed": true,
+      "ghost": true,
+      "basis": "judgment",
+      "note": "judgment seed"
+     },
+     {
+      "date": "2026-12-05",
+      "overall": 0.74,
+      "sc_peace": -0.71,
+      "sc_war": 0.45,
+      "boards": {
+       "A": 5.13,
+       "B": -1.47,
+       "C": 3.8,
+       "D": 0.41,
+       "E": -3.84,
+       "F": 2.0,
+       "G": 0.55,
+       "H": -1.1,
+       "I": 2.24,
+       "J": 5.73,
+       "K": 0.38,
+       "S": 1.5
+      },
+      "band": [
+       0.38,
+       1.29
+      ],
+      "bands": {
+       "overall": [
+        0.38,
+        1.29
+       ],
+       "sc_peace": [
+        -1.09,
+        0.08
+       ],
+       "sc_war": [
+        0.09,
+        1.24
+       ]
+      },
+      "scores": {
+       "c1": 8.0,
+       "c2": 5.59,
+       "c3": 5,
+       "c4": -3.0,
+       "t1": -3.0,
+       "t2": -1.0,
+       "t3": -4.0,
+       "t4": 2,
+       "n1": 3.8,
+       "e1": 3.5,
+       "e2": 3.4,
+       "e3": -5.0,
+       "e4": 0.9,
+       "m1": -5.4,
+       "m2": -7,
+       "m3": -1,
+       "m4": -5,
+       "m5": 2,
+       "m6": -1,
+       "m7": -6,
+       "f1": 6.0,
+       "f2": 2.0,
+       "f3": 0.0,
+       "f4": -1.33,
+       "f5": -0.33,
+       "a1": 2.5,
+       "a2": 0,
+       "a3": -3,
+       "a4": 2,
+       "g1": -2.08,
+       "g3": -2,
+       "d1": 2.0,
+       "d2": 2.46,
+       "d3": 2.0,
+       "d4": 3.0,
+       "k1": 2.33,
+       "k2": 8,
+       "h1": 0,
+       "h2": 0,
+       "h3": 0,
+       "h4": 1.0,
+       "s1": 1.5
+      },
+      "seed": true
+     },
+     {
+      "date": "2026-12-05",
+      "overall": 0.73,
+      "sc_peace": -0.52,
+      "sc_war": 0.59,
+      "boards": {
+       "A": 5.81,
+       "B": -1.89,
+       "C": 3.8,
+       "D": 0.46,
+       "E": -3.63,
+       "F": 1.7,
+       "G": 0.55,
+       "H": -1.1,
+       "I": 2.24,
+       "J": 5.32,
+       "K": -0.12,
+       "S": 1.5
+      },
+      "band": [
+       0.45,
+       1.14
+      ],
+      "bands": {
+       "overall": [
+        0.45,
+        1.14
+       ],
+       "sc_peace": [
+        -0.83,
+        0.09
+       ],
+       "sc_war": [
+        0.34,
+        1.18
+       ]
+      },
+      "scores": {
+       "c1": 7.17,
+       "c2": 8.46,
+       "c3": 5,
+       "c4": -3.0,
+       "t1": -3.0,
+       "t2": -3.1,
+       "t3": -4.0,
+       "t4": 2,
+       "n1": 3.8,
+       "e1": 3.5,
+       "e2": 3.4,
+       "e3": -5.0,
+       "e4": 1.13,
+       "m1": -4.22,
+       "m2": -7,
+       "m3": -1,
+       "m4": -5,
+       "m5": 2,
+       "m6": -1.0,
+       "m7": -6,
+       "f1": 5.68,
+       "f2": 2.0,
+       "f3": -1.06,
+       "f4": -1.33,
+       "f5": -0.27,
+       "a1": 2.5,
+       "a2": 0,
+       "a3": -3,
+       "a4": 2,
+       "g1": -2.08,
+       "g3": -2,
+       "d1": 2.0,
+       "d2": 2.46,
+       "d3": 2.0,
+       "d4": 3.0,
+       "k1": 1.3,
+       "k2": 8,
+       "h1": -2,
+       "h2": 0,
+       "h3": 0,
+       "h4": 1.0,
+       "s1": 1.5
+      }
+     }
+    ]
+   },
+   "since_last_run": [
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Seeded",
+     "text": "Balance seeded: Overall +0.7 (band +0.4 to +1.3), supply chains — peace -0.7, war +0.5.",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "UN voting data",
+     "text": "UN General Assembly ideal points refreshed from IdealpointestimatesFP_2026FP.csv, 2025.",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    }
+   ]
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-05",
+   "first_run": false,
+   "items": [
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Seeded",
+     "text": "Balance seeded: Overall +0.7 (band +0.4 to +1.3), supply chains — peace -0.7, war +0.5.",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "UN voting data",
+     "text": "UN General Assembly ideal points refreshed from IdealpointestimatesFP_2026FP.csv, 2025.",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Judgment check failed",
+     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "reading": ""
+    }
+   ],
+   "summary": "Nothing moved. Balance: 10 entries."
+  },
   {
    "date": "2026-12-04",
    "first_run": false,
