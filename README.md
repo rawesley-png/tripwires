@@ -105,3 +105,59 @@ whose status changed, every gate whose title changed, and every hard-data value 
 streaks and mirror tiles excluded via `CONFIG["value_log_skip"]`). The site gets a **Log** tab with the day-by-day
 record, and every board shows a "Since last run" line under its summary. The first run after deploying records
 "First run; nothing to compare." — the log starts the next day.
+
+## Added 2026-12-05: the Balance tab (US–China sliding scale)
+
+The full specification is [`BALANCE-BRIEF-v4.md`](BALANCE-BRIEF-v4.md). The code is `balance.py`; every number that turns
+data into a dial lives in `balance_config.json`. Balance never writes to `state.json` or `history.json`; its own state is
+`docs/balance.json` and its history `docs/balance_history.json`.
+
+**The three readings**, each from −10 (China decisively winning) to +10 (US decisively winning):
+
+- **Overall** — who is ahead in the whole contest: the weighted mean of every indicator, weights `w_all`.
+- **Supply chains — war** — who holds the supply-chain levers if every lever is usable: weights `w_sc`.
+- **Supply chains — peace** — who holds the levers that can be pulled without a war: weights `w_sc × u`, where `u` is
+  the lever's peacetime usability (China's minerals and intermediates are usable in a trade dispute; America's sea lanes
+  and dollar excision mostly are not).
+
+Board H (swing suppliers) scores ten countries or groups on a security track (SIPRI arms-import split, plus half the UN
+General Assembly ideal-point score from the Bailey–Strezhnev–Voeten data on Harvard Dataverse) and a trade track
+(UN Comtrade when `COMTRADE_API_KEY` is set, otherwise a Claude check citing Comtrade/WITS), plus named alignment moves.
+SIPRI has no API, so the arms split is a Claude check that counts as sourced only when it records a SIPRI figure with a date.
+
+**Principle 9 (from the brief).** The American institutional premium is a position, and fiscal dominance is how it erodes.
+China's leadership said on the record in January 2021 that "time and momentum are on our side"; a US fiscal breakdown
+is the mechanism that would make that true. So the Fiscal board's staircase is mirrored into Board K as `h4`.
+
+**The headline and the band.** Every reading is computed with every tile at full weight. The band around it is a
+no-netting envelope: for each unverified or stale tile, the engine measures how far the reading moves if that tile alone
+is set to its discounted weight; upward moves are summed into the top of the band and downward moves into the bottom.
+Width is the sum of what each unverified or stale tile could move the reading if its weight were discounted; moves in
+opposite directions are not netted, so the band only narrows as tiles are verified.
+
+**The decay rule.** A judgment tile (Claude web check) is discounted to 1× up to 45 days old, 0.5× to 120 days, 0.25×
+after, and shows a Stale badge once discounted. Hard data keeps its last value and shows its date; a failed fetch keeps
+the previous value, is marked stale, and records the error.
+
+**The unverified rule.** Every seed carries a `basis`: `fetched` or `estimate` (§6 of the brief). An estimate shows an
+Unverified badge and is discounted to 0.5× in the band until a fetch or a Claude check replaces it with a sourced value
+and date. Estimates are retried every run until that happens. A tile with no recorded source URL also shows the badge.
+The first run attempts every fetch and every Claude check regardless of cadence.
+
+**Changing a judgment.** Weights, anchors, `u` values, supply weights, cadences, decay steps, the estimate discount,
+decisive-blow move points and the 2016/2021 ghost markers are all judgments, recorded in `balance_config.json` and
+printed in the page's Method section:
+
+- a weight: edit `w_all` (Overall) or `w_sc` (supply chains) on the indicator, or `w_all` on the board for Board H;
+- an anchor: edit the indicator's `anchors` (`[value, score]` pairs) and its `anchors_text` to match;
+- a `u` value: edit `u` on the indicator (or on board H);
+- a supply weight: edit `supply_weight` on the actor.
+
+Weights are relative; the engine normalizes them. Changes take effect on the next run.
+
+**Secrets.** Add `EIA_API_KEY` (free, https://www.eia.gov/opendata/) for US net petroleum exports and `COMTRADE_API_KEY`
+(free tier, https://comtradeplus.un.org/) for swing-actor trade shares. Without them those inputs stay unverified. Each
+run makes zero to three extra Claude calls (eight items each) for due judgment tiles; the first run checks every item.
+
+**Tests.** `python3 -m unittest tests/test_balance.py -v` runs acceptance tests 2–7 and 11 against the committed boards
+and live keyless feeds, with no Claude calls.

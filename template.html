@@ -95,6 +95,62 @@
   .legend span { display: inline-flex; align-items: center; gap: 8px; }
   .legend i { width: 12px; height: 12px; border-radius: 50%; display: inline-block; }
   .note { margin: 18px 0 0; color: var(--ink-3); font-size: 13.5px; max-width: 70ch; }
+  /* Balance tab */
+  .bal { display: grid; gap: 14px; }
+  .bal .card { background: var(--tile); border: 1.5px solid var(--tile-edge); border-radius: 10px; padding: 16px 18px; min-width: 0; }
+  .bal h3 { margin: 0 0 2px; font-size: 17px; font-weight: 700; font-variation-settings: "wdth" 87.5; }
+  .bal .sub { color: var(--ink-2); font-size: 13.5px; margin: 0; overflow-wrap: anywhere; }
+  .bal .two { display: grid; grid-template-columns: 1fr; gap: 14px; }
+  @media (min-width: 700px) { .bal .two { grid-template-columns: 1fr 1fr; } }
+  .track { position: relative; height: 30px; margin: 18px 6px 6px; }
+  .track .line { position: absolute; left: 0; right: 0; top: 14px; height: 3px; border-radius: 2px; background: linear-gradient(90deg, color-mix(in srgb, var(--red) 55%, var(--tile-edge)), var(--tile-edge) 50%, color-mix(in srgb, var(--green) 55%, var(--tile-edge))); }
+  .track .zero { position: absolute; left: 50%; top: 7px; width: 2px; height: 17px; background: var(--ink-3); transform: translateX(-1px); }
+  .track .band { position: absolute; top: 8px; height: 15px; border-radius: 8px; background: color-mix(in srgb, var(--ink) 16%, transparent); min-width: 4px; transform: translateX(-2px); }
+  .track .mk { position: absolute; top: 5px; width: 20px; height: 20px; border-radius: 50%; background: var(--ink); border: 3px solid var(--tile); transform: translateX(-10px); }
+  .track .ghost { position: absolute; top: 2px; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; color: var(--ink-3); font-size: 10.5px; line-height: 1; }
+  .track .ghost i { width: 10px; height: 10px; border-radius: 50%; border: 1.5px dashed var(--ink-3); margin-bottom: 2px; display: block; }
+  .track .ghost span { position: absolute; top: -12px; white-space: nowrap; }
+  .ends { display: flex; justify-content: space-between; color: var(--ink-3); font-size: 12.5px; margin: 0 2px; }
+  .big { font-size: 34px; font-weight: 700; font-variation-settings: "wdth" 87.5; line-height: 1; margin: 10px 0 4px; }
+  .mid { font-size: 26px; font-weight: 700; font-variation-settings: "wdth" 87.5; line-height: 1; margin: 8px 0 4px; }
+  .deltas { display: flex; flex-wrap: wrap; gap: 4px 14px; font-size: 13.5px; color: var(--ink-2); }
+  .banner { border-radius: 10px; padding: 12px 16px; font-weight: 500; border: 1.5px solid; }
+  .banner.red { border-color: var(--red); color: var(--red); background: color-mix(in srgb, var(--red) 10%, var(--tile)); }
+  .banner.amber { border-color: var(--amber); color: var(--amber); background: color-mix(in srgb, var(--amber) 10%, var(--tile)); }
+  .brow { border-top: 1px solid var(--tile-edge); padding: 10px 0; cursor: pointer; }
+  .brow:first-of-type { border-top: 0; }
+  .brow:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+  .brow .hd { display: grid; grid-template-columns: minmax(0, 1fr) 92px 52px; gap: 10px; align-items: center; }
+  .brow .nm { font-weight: 500; font-size: 14.5px; min-width: 0; }
+  .brow .sc { text-align: right; font-variant-numeric: tabular-nums; font-size: 14px; }
+  .brow .why { color: var(--ink-2); font-size: 13px; margin: 3px 0 0; }
+  .mini { position: relative; height: 14px; }
+  .mini .line { position: absolute; left: 0; right: 0; top: 6px; height: 2px; background: var(--tile-edge); }
+  .mini .zero { position: absolute; left: 50%; top: 2px; width: 1px; height: 10px; background: var(--ink-3); }
+  .mini .dot { position: absolute; top: 2px; width: 10px; height: 10px; border-radius: 50%; background: var(--ink); transform: translateX(-5px); }
+  .mini .sq { position: absolute; top: 2px; width: 9px; height: 9px; background: var(--ink-2); transform: translateX(-4.5px); }
+  .brow .body { display: none; margin-top: 8px; }
+  .brow.open .body { display: block; }
+  .ind { border-top: 1px dashed var(--tile-edge); padding: 8px 0; font-size: 13.5px; display: grid; gap: 2px; }
+  .ind .top { display: flex; justify-content: space-between; gap: 10px; }
+  .ind .top b { font-weight: 500; min-width: 0; }
+  .ind .meta, .ind .ev { color: var(--ink-2); font-size: 12.5px; overflow-wrap: anywhere; }
+  .ind a, .bal a { color: var(--ink); overflow-wrap: anywhere; }
+  .badge { display: inline-block; font-size: 11px; padding: 1px 6px; border-radius: 6px; border: 1px solid var(--ink-3); color: var(--ink-2); margin-left: 4px; white-space: nowrap; font-weight: 500; }
+  .badge.unv { border-color: var(--amber); color: var(--amber); }
+  .badge.stale { border-color: var(--red); color: var(--red); }
+  .actor { display: grid; grid-template-columns: minmax(0, 1fr) 92px 40px; gap: 10px; align-items: center; border-top: 1px dashed var(--tile-edge); padding: 8px 0 2px; font-size: 13.5px; }
+  .actor-ev { color: var(--ink-2); font-size: 12.5px; padding-bottom: 6px; overflow-wrap: anywhere; }
+  details.method summary { cursor: pointer; font-weight: 700; font-variation-settings: "wdth" 87.5; font-size: 17px; }
+  .mtable { width: 100%; border-collapse: collapse; font-size: 12.5px; margin: 8px 0; }
+  .mtable.wide { min-width: 620px; }
+  .mtable th, .mtable td { text-align: left; padding: 4px 8px 4px 0; border-top: 1px solid var(--tile-edge); vertical-align: top; }
+  .mtable td:nth-child(2), .mtable td:last-child { min-width: 140px; }
+  .mwrap { overflow-x: auto; max-width: 100%; }
+  .hist { display: grid; gap: 6px; font-size: 13.5px; }
+  .hist div { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+  .hist svg.spark { width: 160px; height: 26px; color: var(--ink); }
+  .tile .move { grid-column: 2; font-size: 13px; color: var(--ink-2); margin: 4px 0 0; }
 </style>
 </head>
 <body>
@@ -150,16 +206,124 @@
     </div>`;
   }
 
+
+  // ---------------------------------------------------------------- Balance tab
+  const pos = v => Math.max(0, Math.min(100, (Number(v) + 10) * 5));
+  const sgn = v => v == null || !isFinite(v) ? "—" : (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v).toFixed(1);
+  const arrow = d => d == null ? "" : d > 0.05 ? "▲" : d < -0.05 ? "▼" : "▶";
+  function dial(v, band, ghosts, big) {
+    const b = band || [v, v];
+    return `<div class="track" role="img" aria-label="Reading ${sgn(v)} on a scale from −10 China to +10 US">
+      <div class="line"></div><div class="zero"></div>
+      <div class="band" style="left:${pos(b[0])}%;width:calc(${pos(b[1]) - pos(b[0])}% + 4px)"></div>
+      ${(ghosts || []).map(g => `<div class="ghost" style="left:${pos(g.value)}%" title="${esc(g.label)}: ${sgn(g.value)} — ${esc(g.note || "judgment seed")}, not a measurement"><span>${esc(g.label)}</span><i></i></div>`).join("")}
+      <div class="mk" style="left:${pos(v)}%"></div></div>
+      <div class="ends"><span>−10 China</span><span>0</span><span>US +10</span></div>`;
+  }
+  function mini(v, v2) {
+    if (v2 !== undefined) return `<div class="mini"><div class="line"></div><div class="zero"></div><div class="sq" style="left:${pos(v * 2)}%" title="security ${sgn(v)}"></div><div class="dot" style="left:${pos(v2 * 2)}%" title="trade ${sgn(v2)}"></div></div>`;
+    return `<div class="mini"><div class="line"></div><div class="zero"></div>${v == null ? "" : `<div class="dot" style="left:${pos(v)}%"></div>`}</div>`;
+  }
+  const deltas = m => ["30", "90", "365"].map(n => `<span>${n} days: ${m && m[n] != null ? arrow(m[n]) + " " + sgn(m[n]) : "—"}</span>`).join("");
+  function srcLine(x) {
+    const badges = (x.unverified ? '<span class="badge unv">Unverified</span>' : "") + (x.stale ? '<span class="badge stale">Stale</span>' : "");
+    const link = x.source_url ? `<a href="${esc(x.source_url)}" target="_blank" rel="noopener">${esc(x.source || "Source")}</a>` : esc(x.source_text || x.source || "");
+    return `${link}${x.asof ? " · as of " + esc(x.asof) : ""}${badges}`;
+  }
+  function indHtml(x) {
+    return `<div class="ind"><div class="top"><b>${esc(x.id)} · ${esc(x.name)}</b><span>${sgn(x.score)}</span></div>
+      <div class="meta">${esc(x.display == null ? "" : x.display)}${x.kind === "mirror" ? " (mirror)" : x.kind === "judgment" ? " (judgment)" : ""} · weight ${x.board === "H" ? "×" + x.w_board + " within board" : x.w_all}${x.decay < 1 ? " (band discounts it to " + x.decay + "×)" : ""}${x.w_sc ? " · supply " + x.w_sc + ", u " + x.u : ""}</div>
+      <div class="meta">${srcLine(x)}</div>
+      ${x.evidence ? `<div class="ev">${esc(x.evidence)}</div>` : x.note ? `<div class="ev">${esc(x.note)}</div>` : ""}</div>`;
+  }
+  const kv = o => Object.entries(o || {}).map(([k, v]) => `${k}: ${v && typeof v === "object" && !Array.isArray(v) ? "{ " + kv(v) + " }" : Array.isArray(v) ? v.map(x => Array.isArray(x) ? x.join(" → ") : x).join("; ") : v}`).join(" · ");
+  function renderBalance(b) {
+    const B = b.balance || {}, R = B.readings || {}, BD = B.bands || {}, M = B.momentum || {}, meth = B.methodology || {};
+    document.getElementById("gate").style.display = "none";
+    document.getElementById("title").textContent = b.title;
+    document.getElementById("stamp").textContent = "Checked " + (B.updated || DATA.updated || "");
+    document.getElementById("summary").textContent = b.summary || "";
+    const sl = document.getElementById("since");
+    const items = b.since_last_run || [];
+    sl.innerHTML = items.length ? "Since last run: " + items.slice(0, 8).map(i => i.kind === "note" ? `<b>${esc(i.name)}</b>` : i.kind === "status" ? `<b>${esc(i.name)}</b> <i class="${norm(i.old)}"></i>→<i class="${norm(i.new)}"></i>` : `<b>${esc(i.name)}</b> ${esc(fmt(i.old))} → ${esc(fmt(i.new))}`).join(" · ") + (items.length > 8 ? ` · and ${items.length - 8} more on the Log tab` : "") : "Since last run: nothing moved.";
+    const boards = (meth.boards || []), inds = B.indicators || [], actors = B.actors || [], hist = B.history || [];
+    const ago90 = (() => { const t = new Date(B.updated); t.setDate(t.getDate() - 90); const iso = t.toISOString().slice(0, 10); return hist.filter(h => !h.ghost && h.date <= iso && h.boards).pop(); })();
+    const unv = inds.filter(x => x.unverified).length + actors.filter(a => a.unverified).length + (B.blows || []).filter(x => x.unverified).length;
+    const blowsGrid = (B.blows || []).map(t => {
+      const s = norm(t.status);
+      return `<div class="tile ${s}" tabindex="0" role="button" aria-expanded="false">
+        <div class="lamp ${s}" aria-label="${WORD[s]}"></div><h2>${esc(t.name)}</h2>
+        <p class="q">${esc(t.trip)}</p>
+        <p class="move">Estimated move if red: <b>${esc(t.move_text)}</b> (estimate)</p>
+        <p class="reading"><span class="status-word ${s}">${WORD[s]}.</span> ${esc(t.reading)}</p>
+        <div class="foot"><span>${t.url ? `<a href="${esc(t.url)}" target="_blank" rel="noopener">${esc(t.source)}</a>` : esc(t.source)}${t.checked ? " · checked " + esc(t.checked) : " · not yet checked"}${t.unverified ? ' <span class="badge unv">Unverified</span>' : ""}</span></div>
+        <div class="more">${esc(t.evidence || "No evidence recorded yet.")}</div></div>`;
+    }).join("");
+    const methHtml = `<details class="card method"><summary>Method</summary>
+      <p class="sub" style="margin-top:8px">Scores are anchored judgments on public data. The band shows how much rests on judgments that have not been re-checked recently.</p>
+      <p class="sub" style="margin-top:6px"><b>Readings.</b> Overall = weighted mean of every indicator, weights w_all. Supply chains — war = weighted mean of supply-chain indicators, weights w_sc. Supply chains — peace = the same with weights w_sc × u, where u is how usable the lever is without a war. Weights are relative and normalized.</p>
+      <p class="sub" style="margin-top:6px"><b>Headline.</b> Every reading is computed with every tile at full weight.</p>
+      <p class="sub" style="margin-top:6px"><b>Discounts.</b> A judgment tile is discounted to ${meth.decay ? meth.decay.full : 1}× up to ${meth.decay ? meth.decay.full_days : 45} days old, ${meth.decay ? meth.decay.half : 0.5}× to ${meth.decay ? meth.decay.half_days : 120}, ${meth.decay ? meth.decay.quarter : 0.25}× after (stale). A seed that was an estimate is discounted to ${meth.unverified ? meth.unverified.estimate_weight : 0.5}× and carries an Unverified badge until a fetch or a check replaces it with a sourced value and date. Hard data keeps its last value and shows its date.</p>
+      <p class="sub" style="margin-top:6px"><b>Band (a no-netting envelope).</b> Width is the sum of what each unverified or stale tile could move the reading if its weight were discounted; moves in opposite directions are not netted, so the band only narrows as tiles are verified.</p>
+      <div class="mwrap"><table class="mtable wide"><tr><th>id</th><th>indicator</th><th>kind</th><th>w_all</th><th>w_sc</th><th>u</th><th>cadence</th><th>anchors</th></tr>
+      ${(meth.weights || []).map(w => `<tr><td>${esc(w.id)}</td><td>${esc(w.name)}</td><td>${esc(w.kind)}</td><td>${w.board === "H" ? "×" + w.w_board + " in H" : w.w_all}</td><td>${w.w_sc || ""}</td><td>${w.u || ""}</td><td>${w.cadence_days ? w.cadence_days + " d" : "each run"}</td><td>${esc(w.anchors)}</td></tr>`).join("")}</table></div>
+      <div class="mwrap"><table class="mtable"><tr><th>board</th><th>w_all</th><th>w_sc / u</th></tr>${boards.map(x => `<tr><td>${esc(x.id)} ${esc(x.name)}</td><td>${x.w_all}</td><td>${x.w_sc ? x.w_sc + " / " + x.u : ""}</td></tr>`).join("")}</table></div>
+      <p class="sub"><b>Swing actors.</b> ${esc(meth.actor_inputs || "")}</p>
+      <div class="mwrap"><table class="mtable"><tr><th>actor</th><th>supply weight</th></tr>${(meth.actors || []).map(a => `<tr><td>${esc(a.name)}</td><td>${a.supply_weight}</td></tr>`).join("")}</table></div>
+      <p class="sub"><b>Actor anchors and cadences.</b> ${esc(kv(meth.actor_anchors))}</p>
+      <p class="sub" style="margin-top:6px"><b>Fixed parameters.</b> ${esc(kv(meth.params))}</p>
+      <p class="sub" style="margin-top:6px"><b>Decisive-blow moves (estimates).</b> ${esc(meth.blow_move_note || "")}</p>
+      <div class="mwrap"><table class="mtable"><tr><th>blow</th><th>estimated move</th></tr>${(meth.blows || []).map(x => `<tr><td>${esc(x.id)} ${esc(x.name)}</td><td>${esc(x.move)}</td></tr>`).join("")}</table></div>
+      <p class="sub">Ghost markers: ${(meth.ghosts || []).map(g => `${esc(g.label)} at ${sgn(g.value)}`).join(", ")} — judgment seeds, not measurements.</p>
+      <p class="sub" style="margin-top:6px"><b>Change-log, alert and check settings.</b> ${esc(kv(meth.thresholds))}</p></details>`;
+    const hrows = hist.filter(h => !h.ghost);
+    const histHtml = `<div class="card"><h3>History</h3><p class="sub">Last 365 days.</p><div class="hist">
+      ${["overall", "sc_peace", "sc_war"].map(k => `<div><span>${{ overall: "Overall", sc_peace: "Supply chains — peace", sc_war: "Supply chains — war" }[k]}</span>${spark(hrows.map(h => ({ value: h[k] })))}</div>`).join("")}</div></div>`;
+    document.getElementById("grid").innerHTML = `<div class="bal">
+      ${B.banner ? `<div class="banner ${esc(B.banner.level)}">${esc(B.banner.text)}</div>` : ""}
+      ${(B.blow_notes || []).map(n => `<div class="banner red">${esc(n)}</div>`).join("")}
+      <div class="card"><h3>Overall</h3><p class="sub">Who is ahead in the whole contest.</p>
+        ${dial(R.overall, BD.overall, meth.ghosts)}
+        <div class="big">${sgn(R.overall)}</div>
+        <p class="sub">Band ${sgn((BD.overall || [])[0])} to ${sgn((BD.overall || [])[1])}${unv ? ` · ${unv} tile(s) unverified` : ""}</p>
+        <div class="deltas">${deltas(M.overall)}</div></div>
+      <div class="two">
+        <div class="card"><h3>Supply chains — peace</h3><p class="sub">Levers usable without a war, weighted by usability.</p>${dial(R.sc_peace, BD.sc_peace)}<div class="mid">${sgn(R.sc_peace)}</div><p class="sub">Band ${sgn((BD.sc_peace || [])[0])} to ${sgn((BD.sc_peace || [])[1])}</p><div class="deltas">${deltas(M.sc_peace)}</div></div>
+        <div class="card"><h3>Supply chains — war</h3><p class="sub">All levers.</p>${dial(R.sc_war, BD.sc_war)}<div class="mid">${sgn(R.sc_war)}</div><p class="sub">Band ${sgn((BD.sc_war || [])[0])} to ${sgn((BD.sc_war || [])[1])}</p><div class="deltas">${deltas(M.sc_war)}</div></div>
+      </div>
+      <p class="sub">${B.substitution && B.substitution.faster ? (B.substitution.faster === "china" ? "◀ " : "▶ ") : ""}${esc(B.substitution ? B.substitution.text : "")}</p>
+      <div class="card"><h3>The boards</h3><p class="sub">Tap a board for its indicators.</p>
+        ${boards.map(x => {
+          const sc = (B.boards || {})[x.id], d90 = ago90 && ago90.boards && ago90.boards[x.id] != null && sc != null ? sc - ago90.boards[x.id] : null;
+          const rows = x.id === "H" ? actors.map(a => `<div class="actor"><span>${esc(a.name)} <span class="sub">(supply ${a.supply_weight})</span>${a.unverified ? '<span class="badge unv">Unverified</span>' : ""}</span>${mini(a.security, a.trade)}<span class="sc">${sgn(a.score)}</span></div>
+              <div class="actor-ev">■ security ${sgn(a.security)} · ● trade ${sgn(a.trade)} — ${esc(a.supplies)}.<br>${esc(a.evidence)}${a.source_url ? ` <a href="${esc(a.source_url)}" target="_blank" rel="noopener">Source</a>` : ""}${a.asof ? " · " + esc(a.asof) : ""}<br>${esc(a.arms_note)}${a.arms_url ? ` <a href="${esc(a.arms_url)}" target="_blank" rel="noopener">SIPRI</a>` : ""} · ${esc(a.unga_note)} · ${esc(a.trade_note)}</div>`).join("") + inds.filter(i => i.board === "H").map(indHtml).join("")
+            : inds.filter(i => i.board === x.id).map(indHtml).join("");
+          return `<div class="brow" tabindex="0" role="button" aria-expanded="false"><div class="hd"><span class="nm">${esc(x.id)} · ${esc(x.name)}</span>${mini(sc)}<span class="sc">${sgn(sc)} ${arrow(d90)}</span></div><p class="why">${esc(x.why)}</p><div class="body">${rows}</div></div>`;
+        }).join("")}</div>
+      <div class="section"><h3>Decisive blows</h3><p>Events, not positions. Each shows an estimated move for the Overall dial if it goes red; the dial itself is computed only from the indicators.</p></div>
+      <div class="grid">${blowsGrid}</div>
+      ${methHtml}
+      ${histHtml}
+    </div>`;
+    document.querySelectorAll(".brow, .bal .tile").forEach(t => {
+      const toggle = e => { if (e && e.target.closest("a")) return; t.classList.toggle("open"); t.setAttribute("aria-expanded", t.classList.contains("open")); };
+      t.addEventListener("click", toggle);
+      t.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); toggle(); } });
+    });
+    document.getElementById("note").textContent = "Positions, not events: every indicator maps a level to a score from −10 (China) to +10 (US). Updated automatically by the tripwires script.";
+  }
+
   function renderBoard(b) {
     if (b.isLog) {
       document.getElementById("title").textContent = b.title;
       document.getElementById("summary").textContent = b.summary;
       const sl0 = document.getElementById("since"); if (sl0) sl0.innerHTML = "";
       document.getElementById("gate").style.display = "none";
-      document.getElementById("grid").innerHTML = `<div class="log">${(DATA.changelog || []).map(d => `<div class="day"><h4>${esc(d.date)}</h4><p class="sum">${esc(d.summary)}</p>${(d.items || []).map(i => `<div class="item"><span class="b">${esc(i.label)}</span><div>${i.kind === "gate" ? `<b>Gate</b>: ${esc(i.old)} → <b>${esc(i.new)}</b>` : i.kind === "status" ? `<b>${esc(i.name)}</b>: ${esc(WORD[norm(i.old)])} → <b>${esc(WORD[norm(i.new)])}</b>` : `<b>${esc(i.name)}</b>: ${esc(fmt(i.old))} → <b>${esc(fmt(i.new))}</b>`}${i.reading ? `<div class="r">${esc(i.reading)}</div>` : ""}</div></div>`).join("")}</div>`).join("")}</div>`;
+      document.getElementById("grid").innerHTML = `<div class="log">${(DATA.changelog || []).map(d => `<div class="day"><h4>${esc(d.date)}</h4><p class="sum">${esc(d.summary)}</p>${(d.items || []).map(i => `<div class="item"><span class="b">${esc(i.label)}</span><div>${i.kind === "gate" ? `<b>Gate</b>: ${esc(i.old)} → <b>${esc(i.new)}</b>` : i.kind === "status" ? `<b>${esc(i.name)}</b>: ${esc(WORD[norm(i.old)])} → <b>${esc(WORD[norm(i.new)])}</b>` : i.kind === "note" ? esc(i.text) : `<b>${esc(i.name)}</b>: ${esc(fmt(i.old))} → <b>${esc(fmt(i.new))}</b>`}${i.reading ? `<div class="r">${esc(i.reading)}</div>` : ""}</div></div>`).join("")}</div>`).join("")}</div>`;
       document.getElementById("note").textContent = "Each entry compares the run with the previous one. Kept for 90 days.";
       return;
     }
+    if (b.isBalance) { renderBalance(b); return; }
     document.getElementById("gate").style.display = "";
     document.getElementById("title").textContent = b.title;
     document.getElementById("stamp").textContent = "Checked " + (DATA.updated || "");
@@ -167,7 +331,7 @@
     const sl = document.getElementById("since");
     if (sl) {
       const items = b.since_last_run || [];
-      sl.innerHTML = items.length ? "Since last run: " + items.map(i => i.kind === "gate" ? `<b>Gate:</b> ${esc(i.new)}` : i.kind === "status" ? `<b>${esc(i.name)}</b> <i class="${norm(i.old)}"></i>→<i class="${norm(i.new)}"></i>` : `<b>${esc(i.name)}</b> ${esc(fmt(i.old))} → ${esc(fmt(i.new))}`).join(" · ") : "Since last run: nothing moved.";
+      sl.innerHTML = items.length ? "Since last run: " + items.map(i => i.kind === "gate" ? `<b>Gate:</b> ${esc(i.new)}` : i.kind === "status" ? `<b>${esc(i.name)}</b> <i class="${norm(i.old)}"></i>→<i class="${norm(i.new)}"></i>` : i.kind === "note" ? `<b>${esc(i.name)}</b>` : `<b>${esc(i.name)}</b> ${esc(fmt(i.old))} → ${esc(fmt(i.new))}`).join(" · ") : "Since last run: nothing moved.";
     }
     const g = b.gate || {};
     const gate = document.getElementById("gate");
