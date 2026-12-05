@@ -3822,14 +3822,393 @@
   "first_run": false,
   "items": [
    {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Treasury market function",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "MOVE index 90. Nov 25 7-yr note tailed 1.0bp at 4.708% with bid-to-cover of 2.43x (below 2.48 avg); Nov 10 10-yr note at 5.020% produced the largest yield tail since February; dealer share in recent auctions has stayed l"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The dollar shortage gauge",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "USD/JPY 3M FX swap points were approximately -123 pip as of Dec 3 (USD/JPY ~160.85 spot vs 159.62 3M fwd), reflecting elevated dollar demand; BoJ hike expectations and intervention risk at USD/JPY ~160-161 are adding pre"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Japan and the carry trade",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Yen 160.9 per dollar, +1.0% on the week (negative = yen surging). BoJ holds at 1.25% with Dec 18 decision pending; OIS markets on Nov 30 priced ~86% probability of a 25bp hike to 1.50%, which would be the third hike of 2"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The AI-cycle bell",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Half-lit. Spending growth: Green; chips easier: Amber."
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Chips are getting easier to get",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Nvidia inventory +111% vs sales +106% (quarter ended 2026-07-26); inventory days 119. H100 SXM settled at $2.98/hr on the Ornn index (Dec 2), down ~11.8% over 30 days; B200 at $8.92/hr on Ornn, down ~5.2% over 30 days; m"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "GREEN",
+    "new": "RED",
+    "reading": "High-yield spread 3.48% (+0.38 pts in 60 days). Dec 3-4: OpenAI annualized revenue stalled near $50B through November (vs internal Q4 targets ~20% higher per WSJ); OpenAI cut its fundraising target from $30B to $20B and "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Taiwan's politics",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "In Nov 28 2026 local elections DPP won 10 of 22 executive seats (up from 5 in 2022) and 48% of the popular vote vs KMT 47%, dealing a setback to Beijing's preferred partner; KMT lacks a clear 2028 presidential contender;"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "China's war chest",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "China entered 2026 stockpiling crude at ~1.24 million b/d; the Hormuz crisis (from ~Feb 2026) flipped it to drawing down an estimated 1.4 billion barrel stockpile at ~7 million b/d through mid-2026; resumption of buying "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "From drills to inspections",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Nov 2026: 294 PLA sorties (10-day average ~9.8/day), a 2026 monthly high, with 4 Joint Combat Readiness Patrols; a 100+ vessel 'silent exercise' simulating Taiwan isolation assessed by ISW; Dec 1 2026 CCG launched new ea"
+   },
+   {
     "board": "balance",
     "label": "Balance",
     "kind": "note",
-    "name": "Judgment checks not run",
-    "text": "2 of 2 Claude call(s) failed — the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). 61 item(s) were due; the rest were skipped to save calls. Unverified tiles keep their seeds and the band stays wide until the checks run.",
-    "reading": ""
+    "name": "India trade +2",
+    "text": "Balance: India trade +2 (India-US 10-year defense framework ('Framework for US-India Major Defense Partnership') signed Feb 2026 (Modi-Trump Whit)",
+    "reading": "India-US 10-year defense framework ('Framework for US-India Major Defense Partnership') signed Feb 2026 (Modi-Trump White House meeting), extending cooperation through 2035: AI, drones, cyber, space, missiles. India sign"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Saudi Arabia + UAE security +1",
+    "text": "Balance: Saudi Arabia + UAE security +1 (US-Saudi $142B arms deal signed during Trump May 2026 visit (largest ever). US approved $16.5B arms deal to UAE/Kuwait/J)",
+    "reading": "US-Saudi $142B arms deal signed during Trump May 2026 visit (largest ever). US approved $16.5B arms deal to UAE/Kuwait/Jordan Mar 2026 ($8.4B to UAE for drones/missiles/F-16s/radars). US-Saudi civilian nuclear developmen"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Saudi Arabia + UAE trade -3",
+    "text": "Balance: Saudi Arabia + UAE trade -3 (US-Saudi $142B arms deal signed during Trump May 2026 visit (largest ever). US approved $16.5B arms deal to UAE/Kuwait/J)",
+    "reading": "US-Saudi $142B arms deal signed during Trump May 2026 visit (largest ever). US approved $16.5B arms deal to UAE/Kuwait/Jordan Mar 2026 ($8.4B to UAE for drones/missiles/F-16s/radars). US-Saudi civilian nuclear developmen"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Indonesia + Vietnam + Malaysia trade -2",
+    "text": "Balance: Indonesia + Vietnam + Malaysia trade -2 (Indonesia-US Major Defense Cooperation Partnership announced Apr 13 2026 (Hegseth). Indonesia: first Rafale jets deliver)",
+    "reading": "Indonesia-US Major Defense Cooperation Partnership announced Apr 13 2026 (Hegseth). Indonesia: first Rafale jets delivered 2026, Scorpene submarines in construction, Japan defense agreement signed 2026. Vietnam: US Coast"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Brazil security +3",
+    "text": "Balance: Brazil security +3 (Brazil active BRICS member; Lula attended BRICS summit New Delhi Sep 2026. Xi-Lula telephone Jul 2026: China-Mercosur tr)",
+    "reading": "Brazil active BRICS member; Lula attended BRICS summit New Delhi Sep 2026. Xi-Lula telephone Jul 2026: China-Mercosur trade agreement discussion, AI/satellite/minerals cooperation. Brazil-China trade record $171B in 2025"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Brazil trade -2",
+    "text": "Balance: Brazil trade -2 (Brazil active BRICS member; Lula attended BRICS summit New Delhi Sep 2026. Xi-Lula telephone Jul 2026: China-Mercosur tr)",
+    "reading": "Brazil active BRICS member; Lula attended BRICS summit New Delhi Sep 2026. Xi-Lula telephone Jul 2026: China-Mercosur trade agreement discussion, AI/satellite/minerals cooperation. Brazil-China trade record $171B in 2025"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Argentina security +3",
+    "text": "Balance: Argentina security +3 (US-Argentina Reciprocal Trade and Investment Agreement signed Feb 2026. Argentina flies F-16s, purchased US Stryker armo)",
+    "reading": "US-Argentina Reciprocal Trade and Investment Agreement signed Feb 2026. Argentina flies F-16s, purchased US Stryker armored vehicles (defense modernization under Milei). Hegseth-Argentina defense talks Jul 2026 on South "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Argentina trade -4",
+    "text": "Balance: Argentina trade -4 (US-Argentina Reciprocal Trade and Investment Agreement signed Feb 2026. Argentina flies F-16s, purchased US Stryker armo)",
+    "reading": "US-Argentina Reciprocal Trade and Investment Agreement signed Feb 2026. Argentina flies F-16s, purchased US Stryker armored vehicles (defense modernization under Milei). Hegseth-Argentina defense talks Jul 2026 on South "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Chile + Peru security +4",
+    "text": "Balance: Chile + Peru security +4 (Peru designated US Major Non-NATO Ally Jan 14 2026 (Trump). US approved $1.5B FMS for Callao Naval Base relocation Jan 2)",
+    "reading": "Peru designated US Major Non-NATO Ally Jan 14 2026 (Trump). US approved $1.5B FMS for Callao Naval Base relocation Jan 2026 (DSCA). Peru selected 12 F-16 Block 70 jets from US (reported Aug 2026, valued up to $7B). Chile"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Chile + Peru trade -1",
+    "text": "Balance: Chile + Peru trade -1 (Peru designated US Major Non-NATO Ally Jan 14 2026 (Trump). US approved $1.5B FMS for Callao Naval Base relocation Jan 2)",
+    "reading": "Peru designated US Major Non-NATO Ally Jan 14 2026 (Trump). US approved $1.5B FMS for Callao Naval Base relocation Jan 2026 (DSCA). Peru selected 12 F-16 Block 70 jets from US (reported Aug 2026, valued up to $7B). Chile"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Turkey security +4",
+    "text": "Balance: Turkey security +4 (July 7-8 2026: Turkey hosted NATO summit in Ankara and formally agreed to bolster NATO capabilities in air/missile defen)",
+    "reading": "July 7-8 2026: Turkey hosted NATO summit in Ankara and formally agreed to bolster NATO capabilities in air/missile defense, long-range strike, space surveillance and unmanned systems (CRS R44000 Aug 2026); November 2024:"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Pakistan security -1",
+    "text": "Balance: Pakistan security -1 (May 2026: China-Pakistan Security Partnership MoU formalised at Beijing summit to expand military/CT cooperation (worlda)",
+    "reading": "May 2026: China-Pakistan Security Partnership MoU formalised at Beijing summit to expand military/CT cooperation (worldatnet.com, May 2026); April 2026: first Hangor-class submarine (Chinese Type-039A) commissioned under"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Pakistan trade +1",
+    "text": "Balance: Pakistan trade +1 (May 2026: China-Pakistan Security Partnership MoU formalised at Beijing summit to expand military/CT cooperation (worlda)",
+    "reading": "May 2026: China-Pakistan Security Partnership MoU formalised at Beijing summit to expand military/CT cooperation (worldatnet.com, May 2026); April 2026: first Hangor-class submarine (Chinese Type-039A) commissioned under"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Central Asia (Kazakhstan, Uzbekistan) security -3",
+    "text": "Balance: Central Asia (Kazakhstan, Uzbekistan) security -3 (Uzbekistan reportedly received 4 Chinese J-10CE fighter jets (Jul-Aug 2026, unconfirmed by Tashkent/Beijing). US-Uzbekis)",
+    "reading": "Uzbekistan reportedly received 4 Chinese J-10CE fighter jets (Jul-Aug 2026, unconfirmed by Tashkent/Beijing). US-Uzbekistan critical minerals agreement Feb 2026 (exploration access, implicit constraints on Chinese mining"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Central Asia (Kazakhstan, Uzbekistan) trade -2",
+    "text": "Balance: Central Asia (Kazakhstan, Uzbekistan) trade -2 (Uzbekistan reportedly received 4 Chinese J-10CE fighter jets (Jul-Aug 2026, unconfirmed by Tashkent/Beijing). US-Uzbekis)",
+    "reading": "Uzbekistan reportedly received 4 Chinese J-10CE fighter jets (Jul-Aug 2026, unconfirmed by Tashkent/Beijing). US-Uzbekistan critical minerals agreement Feb 2026 (exploration access, implicit constraints on Chinese mining"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Nigeria + DRC + South Africa security -3",
+    "text": "Balance: Nigeria + DRC + South Africa security -3 (Nigeria-NORINCO (Chinese state arms maker) deal signed May 2025: ammunition production lines, tank servicing, tech trans)",
+    "reading": "Nigeria-NORINCO (Chinese state arms maker) deal signed May 2025: ammunition production lines, tank servicing, tech transfer. Nigeria-China 'comprehensive strategic partnership' upgraded April 2025. South Africa hosted PL"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "status",
+    "name": "Blow: Taiwan signs",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "KMT chair Cheng Li-wun met Xi Jinping in Beijing 7–12 April 2026 in a party-to-party engagement advancing a 1992-Consensus framework, with Beijing announcing a 10-measure economic-political package; however, Taiwan's ele"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "status",
+    "name": "Blow: Malacca regime",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "In April 2026 the US and Indonesia signed a Major Defense Cooperation Partnership giving US military aircraft expanded access to Indonesian airspace near the Strait of Malacca, and analysts flagged this as a step toward "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment africa",
+    "text": "Nigeria + DRC + South Africa: security adj -2, trade adj -1.",
+    "reading": "Nigeria-NORINCO (Chinese state arms maker) deal signed May 2025: ammunition production lines, tank servicing, tech transfer. Nigeria-China 'comprehensive strategic partnership' upgraded April 2025. South Africa hosted PL"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment andes",
+    "text": "Chile + Peru: security adj +2, trade adj -1.",
+    "reading": "Peru designated US Major Non-NATO Ally Jan 14 2026 (Trump). US approved $1.5B FMS for Callao Naval Base relocation Jan 2026 (DSCA). Peru selected 12 F-16 Block 70 jets from US (reported Aug 2026, valued up to $7B). Chile"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment argentina",
+    "text": "Argentina: security adj +2, trade adj -1.",
+    "reading": "US-Argentina Reciprocal Trade and Investment Agreement signed Feb 2026. Argentina flies F-16s, purchased US Stryker armored vehicles (defense modernization under Milei). Hegseth-Argentina defense talks Jul 2026 on South "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment asean",
+    "text": "Indonesia + Vietnam + Malaysia: security adj +1, trade adj -2.",
+    "reading": "Indonesia-US Major Defense Cooperation Partnership announced Apr 13 2026 (Hegseth). Indonesia: first Rafale jets delivered 2026, Scorpene submarines in construction, Japan defense agreement signed 2026. Vietnam: US Coast"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment brazil",
+    "text": "Brazil: security adj -1, trade adj -2.",
+    "reading": "Brazil active BRICS member; Lula attended BRICS summit New Delhi Sep 2026. Xi-Lula telephone Jul 2026: China-Mercosur trade agreement discussion, AI/satellite/minerals cooperation. Brazil-China trade record $171B in 2025"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment central_asia",
+    "text": "Central Asia (Kazakhstan, Uzbekistan): security adj -1, trade adj -2.",
+    "reading": "Uzbekistan reportedly received 4 Chinese J-10CE fighter jets (Jul-Aug 2026, unconfirmed by Tashkent/Beijing). US-Uzbekistan critical minerals agreement Feb 2026 (exploration access, implicit constraints on Chinese mining"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment gulf",
+    "text": "Saudi Arabia + UAE: security adj +1, trade adj -2.",
+    "reading": "US-Saudi $142B arms deal signed during Trump May 2026 visit (largest ever). US approved $16.5B arms deal to UAE/Kuwait/Jordan Mar 2026 ($8.4B to UAE for drones/missiles/F-16s/radars). US-Saudi civilian nuclear developmen"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment india",
+    "text": "India: security adj +2, trade adj +1.",
+    "reading": "India-US 10-year defense framework ('Framework for US-India Major Defense Partnership') signed Feb 2026 (Modi-Trump White House meeting), extending cooperation through 2035: AI, drones, cyber, space, missiles. India sign"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment pakistan",
+    "text": "Pakistan: security adj -1, trade adj +0.",
+    "reading": "May 2026: China-Pakistan Security Partnership MoU formalised at Beijing summit to expand military/CT cooperation (worldatnet.com, May 2026); April 2026: first Hangor-class submarine (Chinese Type-039A) commissioned under"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment turkey",
+    "text": "Turkey: security adj +1, trade adj +0.",
+    "reading": "July 7-8 2026: Turkey hosted NATO summit in Ankara and formally agreed to bolster NATO capabilities in air/missile defense, long-range strike, space surveillance and unmanned systems (CRS R44000 Aug 2026); November 2024:"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment africa",
+    "text": "Nigeria + DRC + South Africa: SIPRI arms split +6 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers, 2025 (published 9 March 2026, covering 2021–25): For Africa as a whole, main suppliers were USA (19%), China (17%), Russia (15%), France (8.3%). Nigeria was largest sub-Sahar"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment andes",
+    "text": "Chile + Peru: SIPRI arms split +60 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers, 2025 (published 9 March 2026, covering 2021–25): South America subregional suppliers 2021–25: France 41%, USA 12%, Sweden 11% (all US-allied), with Peru ordering frigate and "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment argentina",
+    "text": "Argentina: SIPRI arms split +60 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers, 2025 (published 9 March 2026, covering 2021–25): Argentina ordered combat aircraft from Denmark (NATO ally) per SIPRI 2025 fact sheet. South America subregional 2021–25 suppl"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment asean",
+    "text": "Indonesia + Vietnam + Malaysia: SIPRI arms split +25 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers, 2025 (published 9 March 2026, covering 2021–25): Indonesia (rank 18, 1.5% global share) suppliers 2021–25: Italy 40%, USA 16%, France 14% (allies ~70%). Vietnam (rank 69 per "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment brazil",
+    "text": "Brazil: SIPRI arms split +89 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers, 2024 (published March 2025, covering 2020–24, cited by CAAT): Brazil suppliers 2020–24: France 53%, Sweden 20%, Italy 11%, USA 5.5%, UK 4.2% — all US-allied — totalling ~94%."
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment central_asia",
+    "text": "Central Asia (Kazakhstan, Uzbekistan): SIPRI arms split -73 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers, 2025 (published 9 March 2026, covering 2021–25): Kazakhstan suppliers 2021–25: Russia 83%, Spain 7.9%, France 3.6% (timesca.com / SIPRI fs_2603). Uzbekistan: Chinese J-10CE j"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment gulf",
+    "text": "Saudi Arabia + UAE: SIPRI arms split +87 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers 2025 (published 9 March 2026), period 2021–25: US supplied 77% of Saudi Arabia's arms imports and 42% of UAE's; next-largest suppliers for Saudi were Spain (NATO, ~10%) and Fr"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment india",
+    "text": "India: SIPRI arms split +9 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers 2025 (published 9 March 2026), period 2021–25: Russia supplied 40% of India's arms imports, France (NATO) 29%, Israel (US ally) 15%, with small residual from US and others. US"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment pakistan",
+    "text": "Pakistan: SIPRI arms split -68 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers 2025 (published 9 March 2026), period 2021–25: China supplied 80% of Pakistan's arms imports, Turkey (NATO) 7%, Netherlands (NATO) 4.6%. US+allies (Turkey+Netherlands) ≈12%; C"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Judgment turkey",
+    "text": "Turkey: SIPRI arms split +79 pts.",
+    "reading": "SIPRI Trends in International Arms Transfers 2025 (published 9 March 2026), period 2021–25: Turkey's main arms import suppliers were Germany (NATO, 31%), Spain (NATO, 29%), Italy (NATO, 19%) — all three NATO members, tot"
    }
   ],
-  "summary": "Nothing moved. Balance: 1 entry."
+  "summary": "9 status change(s), 0 gate change(s), 0 notable move(s). Balance: 38 entries."
  }
 ]
