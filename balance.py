@@ -513,10 +513,13 @@ def run_judgments(E, cfg, st, today, log, force=False):
     if not queue:
         return 0
     if not os.environ.get("ANTHROPIC_API_KEY"):
-        log.append(("note", "Judgment check skipped", f"{len(queue)} item(s) due; ANTHROPIC_API_KEY not set. Unverified and stale tiles keep widening the band.", ""))
+        st["judgment_error"] = {"date": today, "reason": "no Claude key (ANTHROPIC_API_KEY not set)", "failed": 0, "calls": 0, "due": len(queue)}
+        log.append(("note", "Judgment checks not run", f"{len(queue)} item(s) due; ANTHROPIC_API_KEY not set. Unverified and stale tiles keep widening the band.", ""))
         return 0
     queue.sort()
     n, calls = cfg["judgment_items_per_call"], 0
+    failures = []
+    st["judgment_error"] = None
     cap = len(queue) if force else n * cfg["judgment_calls_per_run"]
     actors = {a["id"]: a for a in cfg["actors"]}
     blows = {b["id"]: b for b in cfg["blows"]}
@@ -550,7 +553,10 @@ def run_judgments(E, cfg, st, today, log, force=False):
         data, err = E.soft_signals(prompt, keys)
         calls += 1
         if err:
-            log.append(("note", "Judgment check failed", err[:200], ""))
+            failures.append(err)
+            if len(failures) >= 2 and all(f == failures[0] for f in failures):
+                # the same failure twice is an account or key problem, not a transient one: stop burning calls this run
+                break
             continue
         for _, kind, id in batch:
             if kind == "ind":
@@ -561,6 +567,15 @@ def run_judgments(E, cfg, st, today, log, force=False):
                 apply_arms(cfg, actors[id], st["actors"][id], data.get("w_" + id) or {}, today, log)
             else:
                 apply_blow(blows[id], st["blows"][id], data.get(id) or {}, today, log)
+    if failures:
+        reason = failures[0]
+        reason = reason[len("Claude check not run: "):] if reason.startswith("Claude check not run: ") else reason
+        stopped = len(failures) < calls or len(queue) > len(failures) * n
+        st["judgment_error"] = {"date": today, "reason": reason, "failed": len(failures), "calls": calls, "due": len(queue)}
+        log.append(("note", "Judgment checks not run",
+                    f"{len(failures)} of {calls} Claude call(s) failed — {reason}. {len(queue)} item(s) were due"
+                    + ("; the rest were skipped to save calls" if stopped else "")
+                    + ". Unverified tiles keep their seeds and the band stays wide until the checks run.", ""))
     return calls
 
 
@@ -941,7 +956,7 @@ def run(E, boards):
              "contributions": {k: {i: round(v, 4) for i, v in contrib[k].items()} for k in READINGS},
              "indicators": st["indicators"], "actors": st["actors"], "blows": st["blows"],
              "actor_rows": actor_rows, "blows_status": {b["id"]: st["blows"][b["id"]]["status"] for b in cfg["blows"]},
-             "banner": banner, "blow_notes": blow_notes, "judgment_calls": calls,
+             "banner": banner, "blow_notes": blow_notes, "judgment_calls": calls, "judgment_error": st.get("judgment_error"),
              "rows": ind_rows, "actor_list": actor_list, "blow_list": blow_list,
              "methodology": {"boards": cfg["boards"], "decay": cfg["decay"], "ghosts": cfg["ghosts"], "unverified": cfg["unverified"],
                              "blows": [{"id": b["id"], "name": b["name"], "move": fmt_move(b, None), "red_when": b["red_when"]} for b in cfg["blows"]],
@@ -960,7 +975,7 @@ def run(E, boards):
         json.dump(hist, f, indent=1, ensure_ascii=False)
 
     cutoff = (dt.date.fromisoformat(today) - dt.timedelta(days=365)).isoformat()
-    page = {k: state[k] for k in ("updated", "readings", "bands", "momentum", "substitution", "boards", "banner", "blow_notes", "methodology")}
+    page = {k: state[k] for k in ("updated", "readings", "bands", "momentum", "substitution", "boards", "banner", "blow_notes", "methodology", "judgment_error")}
     page.update({"indicators": ind_rows, "actors": actor_list, "blows": blow_list,
                  "history": [h for h in hist if h["date"] >= cutoff or h.get("ghost")]})
     reds, ambers = sum(b["status"] == "RED" for b in blow_list), sum(b["status"] == "AMBER" for b in blow_list)

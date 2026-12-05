@@ -281,6 +281,7 @@
       ${["overall", "sc_peace", "sc_war"].map(k => `<div><span>${{ overall: "Overall", sc_peace: "Supply chains — peace", sc_war: "Supply chains — war" }[k]}</span>${spark(hrows.map(h => ({ value: h[k] })))}</div>`).join("")}</div></div>`;
     document.getElementById("grid").innerHTML = `<div class="bal">
       ${B.banner ? `<div class="banner ${esc(B.banner.level)}">${esc(B.banner.text)}</div>` : ""}
+      ${B.judgment_error ? `<div class="banner amber">Judgment checks did not run on ${esc(B.judgment_error.date)}: ${esc(B.judgment_error.reason)}. ${esc(B.judgment_error.due)} item(s) were due. Unverified tiles keep their seeds and the band stays wide until the checks run.</div>` : ""}
       ${(B.blow_notes || []).map(n => `<div class="banner red">${esc(n)}</div>`).join("")}
       <div class="card"><h3>Overall</h3><p class="sub">Who is ahead in the whole contest.</p>
         ${dial(R.overall, BD.overall, meth.ghosts)}

@@ -23,6 +23,7 @@ import gzip
 import io
 import json
 import os
+import re
 import smtplib
 import ssl
 import sys
@@ -293,11 +294,31 @@ Respond with ONLY a JSON object, no prose and no markdown fences, whose top-leve
 above; each value is an object with "status", "evidence", "url" and the numeric fields for that key."""
 
 
+SOFT_ERROR = None   # plain-language reason the last Claude check did not run, for the tiles and the Log
+
+
+def plain_api_error(code, raw):
+    """Turn an Anthropic API error into one sentence a reader can act on."""
+    s = raw.decode("utf-8", "ignore") if isinstance(raw, (bytes, bytearray)) else str(raw)
+    if "credit balance is too low" in s:
+        return "the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing)"
+    if code == 401 or "authentication_error" in s:
+        return "the API key was rejected (check ANTHROPIC_API_KEY)"
+    if code == 429 or "rate_limit" in s:
+        return "the API rate-limited the request; it will retry next run"
+    if code in (500, 529) or "overloaded" in s:
+        return "the API was overloaded; it will retry next run"
+    m = re.search(r'"message"\s*:\s*"([^"]{1,160})', s)
+    return f"API error {code}: {m.group(1) if m else s[:160]}"
+
+
 def soft_signals(prompt=None, keys=None):
+    global SOFT_ERROR
     prompt = prompt or SOFT_PROMPT
     keys = keys or SOFT_KEYS
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
+        SOFT_ERROR = "no Claude key (ANTHROPIC_API_KEY not set)"
         return None, "ANTHROPIC_API_KEY not set — soft signals not checked"
     body = {"model": CONFIG["soft_model"], "max_tokens": 6000,
             "tools": [{"type": "web_search_20250305", "name": "web_search", "max_uses": 25}],
@@ -306,9 +327,12 @@ def soft_signals(prompt=None, keys=None):
     try:
         resp = http_post_json("https://api.anthropic.com/v1/messages", body, headers)
     except urllib.error.HTTPError as e:
-        return None, f"Claude API error {e.code}: {e.read()[:200]}"
+        SOFT_ERROR = plain_api_error(e.code, e.read()[:600])
+        return None, f"Claude check not run: {SOFT_ERROR}"
     except Exception as e:
-        return None, f"Claude API error: {e}"
+        SOFT_ERROR = f"the API call failed ({str(e)[:120]})"
+        return None, f"Claude check not run: {SOFT_ERROR}"
+    SOFT_ERROR = None
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
     try:
         data = json.loads(text[text.find("{"):text.rfind("}") + 1])
@@ -447,11 +471,11 @@ def ai_board(soft):
     except Exception as e:
         T.append(failed("t1", G, "trigger", "Comes first", "The buyers are borrowing to buy chips", "", "", e))
     # t2 circular financing
-    st, ev, url = soft_line(soft, "circular_financing", "not checked (no Claude key)")
+    st, ev, url = soft_line(soft, "circular_financing", "not checked: " + (SOFT_ERROR or "no Claude key"))
     T.append(tile("t2", G, "trigger", "Comes first", "Nvidia is financing its own customers",
                   "Is the chip seller lending or investing in the companies that buy its chips?",
                   "A structural condition, not a level — it stays lit until the circular deals unwind.",
-                  "RED" if soft is None else worst("AMBER", st), (ev or "Present as of September 2026: Nvidia stakes in OpenAI and the neoclouds; hyperscaler gains on AI-lab stakes flowing into reported profits.") + ("" if soft else " Not re-checked this run (no Claude key)."),
+                  "RED" if soft is None else worst("AMBER", st), (ev or "Present as of September 2026: Nvidia stakes in OpenAI and the neoclouds; hyperscaler gains on AI-lab stakes flowing into reported profits.") + ("" if soft else " Not re-checked this run: " + (SOFT_ERROR or "no Claude key") + "."),
                   "Lucent and Nortel financed their own customers in 1999, a year before they collapsed.", "Company disclosures", value=1, url=url))
     # t3 spending growth slowing (hard capex growth + soft language)
     try:
@@ -585,7 +609,7 @@ def market_board(soft, ai_tiles):
     st = "AMBER" if soft is None else ("RED" if (rev == "down" or (isinstance(growth, (int, float)) and growth < 10)) else "AMBER" if rev == "flat" else "GREEN")
     T.append(tile("m3", G, "trigger", "Trigger: earnings stop growing", "Earnings stop growing", "Are company profits still rising, and are forecasts still going up?",
                   "Trips when forecasts for the next quarter start being cut, or growth falls below 10%.", st,
-                  (f"Next-quarter S&P 500 earnings growth estimate {growth}%; revisions {rev or 'unknown'}. " if soft else "Not checked (no Claude key). ") + est.get("evidence", ""),
+                  (f"Next-quarter S&P 500 earnings growth estimate {growth}%; revisions {rev or 'unknown'}. " if soft else "Not checked: " + (SOFT_ERROR or "no Claude key") + ". ") + est.get("evidence", ""),
                   "About half of this year's earnings growth comes from AI-infrastructure companies.", "FactSet-style estimates via web check",
                   value=float(growth) if isinstance(growth, (int, float)) else None, url=est.get("url")))
     # m4 breadth
@@ -642,7 +666,7 @@ def market_board(soft, ai_tiles):
                                 ("pandemic_cyber_disaster", "Pandemic, cyberattack, disaster", "No warning possible; red only when it happens.")]:
         s, ev, _ = soft_line(soft, key)
         if not soft:
-            ev = "Not checked this run (no Claude key)."
+            ev = "Not checked this run: " + (SOFT_ERROR or "no Claude key") + "."
         if key == "financial_accident":
             try:
                 jpy = fred("DEXJPUS", limit=60); move = (jpy[0][1] / (fred_ago(jpy, 30) or jpy[0][1]) - 1) * 100
@@ -726,7 +750,7 @@ def taiwan_board(soft):
         st, ev, url = soft_line(soft, key)
         d = soft.get(key, {}) if soft else {}
         val = d.get(value_key) if value_key else None
-        reading = ev if soft else "Not checked this run (no Claude key)."
+        reading = ev if soft else "Not checked this run: " + (SOFT_ERROR or "no Claude key") + "."
         T.append(tile(id, G, group, tag, name, question, trip, st if soft else default_status, reading, evidence_note, source,
                       value=float(val) if isinstance(val, (int, float)) else None, url=url))
     # Reason
@@ -914,7 +938,7 @@ def plumbing_board(soft):
         st, ev, url = soft_line(soft, key)
         d = soft.get(key, {}) if soft else {}
         val = d.get(value_key) if value_key else None
-        reading = ev if soft else "Not checked this run (no Claude key)."
+        reading = ev if soft else "Not checked this run: " + (SOFT_ERROR or "no Claude key") + "."
         T.append(tile(id, G, group, tag, name, question, trip, st if soft else default_status, reading, evidence_note, source,
                       value=float(val) if isinstance(val, (int, float)) else None, url=url))
 
@@ -1153,7 +1177,7 @@ def fiscal_board(soft, plumbing_gate_obj):
         st, ev, url = soft_line(soft, key)
         d = soft.get(key, {}) if soft else {}
         val = d.get(value_key) if value_key else None
-        reading = ev if soft else "Not checked this run (no Claude key)."
+        reading = ev if soft else "Not checked this run: " + (SOFT_ERROR or "no Claude key") + "."
         T.append(tile(id, G, group, tag, name, question, trip, st if soft else default_status, reading, evidence_note, source,
                       value=float(val) if isinstance(val, (int, float)) else None, url=url))
 
