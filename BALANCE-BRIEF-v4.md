@@ -4,7 +4,7 @@
 
 Repo: `rawesley-png/tripwires` (GitHub Pages at https://rawesley-png.github.io/tripwires/). Work on a branch, open a PR, do not touch the existing boards' tiles or their IDs.
 
-v4 changes vs v3: §6 now states the **basis of every seed** (fetched this session vs. estimate from memory) and adds the **unverified rule** — no estimate carries full weight on the public page until a sourced value replaces it; two `why` lines reworded to state a documented fact plus what the tile measures, instead of an inference about intent. v3 changes vs v2: Board K gains **h4 Fiscal-dominance step**, a mirror of the existing Fiscal board's staircase (0–4), and Board K's weight rises from 5 to 8. v2 changes vs v1: Board H is now **Swing suppliers and the South** (actor-level positioning, replaces the old Global South board); Board E gains **m5 corporate footprint** and **m6 industrial capacity**; two decisive-blow tiles added (b13 India chooses, b14 petro-yuan); seed check ranges updated.
+v4.1 amendments (2026-12-05, after the first seed check): m2 and k2 re-anchored as positions rather than uses; k1 and a1 removed from the supply-chain readings; **m7 manufactured intermediates** added (Board E w_all 15); §6 seed-check ranges replaced with what the corrected table yields. v4 changes vs v3: §6 now states the **basis of every seed** (fetched this session vs. estimate from memory) and adds the **unverified rule** — no estimate carries full weight on the public page until a sourced value replaces it; two `why` lines reworded to state a documented fact plus what the tile measures, instead of an inference about intent. v3 changes vs v2: Board K gains **h4 Fiscal-dominance step**, a mirror of the existing Fiscal board's staircase (0–4), and Board K's weight rises from 5 to 8. v2 changes vs v1: Board H is now **Swing suppliers and the South** (actor-level positioning, replaces the old Global South board); Board E gains **m5 corporate footprint** and **m6 industrial capacity**; two decisive-blow tiles added (b13 India chooses, b14 petro-yuan); seed check ranges updated.
 
 ---
 
@@ -92,15 +92,16 @@ Score mapping: piecewise-linear through the listed anchors, clipped to [−10, +
 | e3 | Power capacity additions, China ÷ US, trailing 12 months (GW) | US: EIA-860M monthly (https://www.eia.gov/electricity/data/eia860m/). China: NEA monthly statistics via **judgment** check (record GW) | 30 d | 2× → −1; 4× → −3; 6× → −5; 8× → −7 | 3 | 7 | 0.9 |
 | e4 | Brent (import-bill pressure on China; price support for US producers) | FRED `DCOILBRENTEU` | 1 d | $55 → −1; $75 → 0; $95 → +1; $120 → +2 | 2 | | |
 
-### Board E — Manufacturing, minerals, intermediates, corporate and labor (w_all 12)
+### Board E — Manufacturing, minerals, intermediates, corporate and labor (w_all 15)
 
 | id | Indicator | Source | Cadence | Anchors | w_all | w_sc | u |
 |---|---|---|---|---|---|---|---|
 | m1 | China's share of world manufacturing value added | World Bank API `NV.IND.MANF.CD` (CHN, WLD), annual | 90 d | 20% → −2; 30% → −5; 35% → −7 | 3 | 8 | 0.9 |
-| m2 | Chinese export controls in force on minerals/magnets/battery tech (count of controlled items and whether licensing is being used to deny US buyers) | **Judgment**: MOFCOM announcements, Reuters; record the list | 30 d | None → 0; licensing regime, no denials → −3; active denials to US → −6; embargo → −9 | 3 | 7 | 0.9 |
+| m2 | China's share of processing across the US critical-minerals list, with the West's substitution horizon (a position; the embargo event is b6) | **Judgment**: IEA Global Critical Minerals Outlook, USGS; MOFCOM/Reuters for the modifier | 30 d | Share ≥85% with horizon over 5 years → −7; 70% → −5; 50% → −2; under 35% → 0. Modifier −1 if licensing is currently being used to deny US buyers | 3 | 7 | 0.9 |
 | m3 | Ex-China substitution build-out: NdPr/magnet output ex-China (t/yr) and US battery+solar manufacturing investment (last 4 quarters) | MP Materials and Lynas quarterly figures via SEC EDGAR full-text search / ASX releases; Clean Investment Monitor data download (https://www.cleaninvestmentmonitor.org/) | 90 d | Magnets ex-China: 1,000 t → −2; 5,000 t → 0; 10,000 t → +2; 25,000 t → +4. Average with CIM manufacturing investment: falling y/y → −2; flat → 0; rising 25%+ → +2 | 2 | 7 | 0.9 |
 | m4 | Ships, ports, cranes: China's share of new-build tonnage; allied (Korea/Japan) yards building US-flag hulls | **Judgment**: Clarksons/BRS annual, Hanwha Philly, MASGA | 90 d | China >50% and no allied US program → −6; allied program delivering → −4; China <40% → −2 | 2 | 8 | 0.6 |
 | m5 | **Western corporate footprint in China** — MOFCOM "actual use of foreign capital" y/y; AmCham China and EU Chamber survey share planning to expand; Apple's China production share | **Judgment** (monthly MOFCOM figure; annual surveys; record all three) | 30 d | FDI falling >20% y/y and expansion intent at survey lows → +3 (corporates leaving); FDI flat, intent middling → 0; FDI rising and intent up → −3 (corporates deepening) | 2 | 5 | 0.9 |
+| m7 | **Manufactured intermediates** — China's average share of global production of lithium-ion cells, solar modules, NdFeB magnets, key pharmaceutical APIs, mature-node (28nm+) chips and small drones, with the West's substitution horizon | **Judgment**: IEA, BNEF, TrendForce, Adamas, FDA/USP | 90 d | Average ≥75% with horizon ≥10 years → −7; 60% → −5; 45% → −2; under 30% → 0 | 3 | 10 | 0.9 |
 | m6 | **Industrial capacity to build** — US manufacturing construction spending (12-mo, FRED `TLMFGCONS`) and manufacturing employment trend (FRED `MANEMP`); IFR robot density China ÷ US (annual) | FRED (hard); IFR via judgment annually | 30 d | Build score: spending ≥ $200B and employment rising → +2; spending falling y/y and employment falling → −2. Robot-density ratio: 1× → 0; 1.6× → −1; 2.5× → −2. Tile score = sum, clipped ±4 | 2 | 4 | 0.9 |
 
 ### Board F — Finance and the dollar (w_all 10)
@@ -117,7 +118,7 @@ Score mapping: piecewise-linear through the listed anchors, clipped to [−10, +
 
 | id | Indicator | Source | Cadence | Anchors | w_all | w_sc | u |
 |---|---|---|---|---|---|---|---|
-| a1 | Japan defense spending, % GDP | SIPRI milex data (annual xlsx) → MOF budget via judgment | 90 d | 1.0% → 0; 1.6% → +2; 2.0% → +3; 2.5% → +4 | 3 | 4 | 0.6 |
+| a1 | Japan defense spending, % GDP | SIPRI milex data (annual xlsx) → MOF budget via judgment | 90 d | 1.0% → 0; 1.6% → +2; 2.0% → +3; 2.5% → +4 | 3 | | |
 | a2 | US tariff posture toward allied supply chains (effective tariff rate on Japan, Korea, EU, Taiwan; Section 232 carve-outs) | **Judgment**: USTR, Federal Register, Yale Budget Lab effective-rate tracker | 30 d | Under 5% → +3; ~15% with carve-outs → 0; 25%+ or no carve-outs → −3 | 3 | 5 | 0.9 |
 | a3 | Russia–China bond: Power of Siberia 2 status, Russian crude share of China's imports, any US–Russia détente that pulls Moscow | **Judgment** | 60 d | PoS-2 signed and building, no détente → −3; stalled → −1; détente with movement → +2 | 2 | | |
 | a4 | Hedging signals from the core allies: Japan/Korea/Philippines/Australia official statements or basing decisions that discount the US guarantee | **Judgment** | 60 d | None → +2; one ally hedging → −1; two → −3; Japan → −5 | 2 | | |
@@ -168,8 +169,8 @@ Board H score = (Σ supply_weight × actor_score + 2 × g1 + 1 × g3) ÷ (Σ sup
 
 | id | Indicator | Source | Cadence | Anchors | w_all | w_sc | u |
 |---|---|---|---|---|---|---|---|
-| k1 | US export-control actions: BIS Federal Register documents mentioning China/Entity List, trailing 180 days | Federal Register API `documents.json?conditions[agencies][]=industry-and-security-bureau&conditions[term]=China` | 7 d | 0 → 0; 5 → +1; 15 → +2; 30+ → +3 | 2 | 4 | 0.8 |
-| k2 | US sea positions: Hormuz, Caribbean, Malacca — which chokepoints are under active US interdiction or allied inspection regimes | **Judgment** | 30 d | None → +3 (potential, unused); one active → +5; Malacca regime with Singapore/Indonesia → +8 | 3 | 15 | 0.2 |
+| k1 | US export-control actions: BIS Federal Register documents mentioning China/Entity List, trailing 180 days (activity; not in the supply-chain readings) | Federal Register API `documents.json?conditions[agencies][]=industry-and-security-bureau&conditions[term]=China` | 7 d | 0 → 0; 5 → +1; 15 → +2; 30+ → +3 | 2 | | |
+| k2 | Allied control of the chokepoints China's seaborne trade depends on (Malacca, Lombok/Sunda, Hormuz, Bab el-Mandeb, Suez, Panama), from geography, allied navies and basing | **Judgment** | 30 d | Baseline +7; +1 if an active interdiction regime is demonstrating the capability; −2 for each new Chinese escort or basing capability on those routes (Ream, Gwadar, Djibouti class); cap +8, floor +2 | 3 | 15 | 0.2 |
 
 ### Board K — Domestic health and institutions (w_all 8)
 
@@ -255,10 +256,11 @@ Write these into `balance.json` before the first live fetch so the page is never
 | e3 | ~6× | −5 | | g3 | dismantled | −2 |
 | e4 | ~$93 | +0.9 | | d1 | ~275k | +2 |
 | m1 | ~31% | −5.4 | | d2 | ~1.5M | +2.5 |
-| m2 | licensing regime, no denials to US | −3 | | d3 | ~9M | +2 |
+| m2 | ~90% processing share; 5–15-year horizon; licensing in force, no documented denials | −7 | | d3 | ~9M | +2 |
 | m3 | ex-China magnets ~2,000 t; CIM flat | −1 | | d4 | ~55% | +3 |
 | m4 | China >50%, allied program starting | −5 | | k1 | ~20 | +2.3 |
-| m5 | MOFCOM FDI down ~25% y/y; AmCham expansion intent at lows; Apple ~80% China | +2 | | k2 | Hormuz and Caribbean active | +5 |
+| m7 | ~78% average share | −6 | | | | |
+| m5 | MOFCOM FDI down ~25% y/y; AmCham expansion intent at lows; Apple ~80% China | +2 | | k2 | baseline +7; Hormuz and Caribbean interdiction active (+1) | +8 |
 | m6 | TLMFGCONS ~$210B and falling y/y; MANEMP flat; robot density ~1.6× | −1 | | h1 | ~100%, 4.2% | 0 |
 | | | | | h2 | mixed | 0 |
 | | | | | h3 | default | 0 |
@@ -269,13 +271,13 @@ Write these into `balance.json` before the first live fetch so the page is never
 
 Fetched from a dated source during the session that wrote this brief (fact, with URL to record in `source_url`): c1 (BenchLM, 2026-12-04), c2 and c3 (Epoch AI, Sept 2026), e2 volume (OIES, Nov 2026), e3 (BloombergNEF via Al Jazeera, May 2026), e4 (Brent, late Nov 2026), g1 (Newsweek, Oct 2026), d4 (MacroPolo via Al Jazeera), k2 (CBS/Wikipedia, Nov 2026), a4 and t4 (AEI, 20 Nov 2026), m4 share (Lowy/Clarksons, 2025).
 
-Estimates from memory, not verified in that session — treat as placeholders: c4, t2, t3, n1, e1, e2 dependence %, m1, m2, m3, m5, m6, f1 (likely ~56–57%, not 58%), f2, f3, f4, f5, a1, a2, a3, g3, d1, d2, d3, k1, h1, h2, s1, and every swing-actor sub-score in §3H.
+Estimates from memory, not verified in that session — treat as placeholders: m7, c4, t2, t3, n1, e1, e2 dependence %, m1, m2, m3, m5, m6, f1 (likely ~56–57%, not 58%), f2, f3, f4, f5, a1, a2, a3, g3, d1, d2, d3, k1, h1, h2, s1, and every swing-actor sub-score in §3H.
 
 **The unverified rule.** Every seed carries a `basis` field: `fetched` or `estimate`. An `estimate` tile shows an **Unverified** badge and counts at half weight until a fetch or a Claude check replaces it with a sourced value and date; the band widens accordingly. The first run must attempt every fetch and every judgment check regardless of cadence, so that the public page's first day carries as few estimates as possible. Print, in the PR body, the list of tiles still `estimate` after the first run.
 
 Seed history rows: `2016-01-01 overall +3.0`, `2021-01-01 overall +1.0` (both `seed: true`, `basis: judgment`, sub-dials null, shown only as ghost markers labelled "judgment seed"), and the computed 2026-12-05 row.
 
-**Check:** with these seeds the Overall reading should land between +0.9 and +1.7 (the exact figure depends on the Fiscal board's step at first run: step 1 leaves Overall near +1.4, step 2 near +1.3, step 3 near +1.1), Supply chains — peace between −1.5 and −0.6, Supply chains — war between +0.3 and +1.2. If not, print the per-indicator contributions and find the anchor that's off.
+**Check (v4.1):** with these seeds the Overall reading should land between +0.5 and +1.3, Supply chains — peace between −1.2 and −0.4, Supply chains — war between +0.2 and +0.9; Board H between −1.6 and −0.8. If a reading falls outside its range, print the per-indicator contributions and report it; do not tune anchors or weights to hit it — the table's answer stands and the range is changed.
 
 ---
 

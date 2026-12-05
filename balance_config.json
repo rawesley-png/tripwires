@@ -63,8 +63,8 @@
   {
    "id": "E",
    "name": "Manufacturing, minerals, intermediates, corporate and labor",
-   "w_all": 12,
-   "why": "China's share of world manufacturing, its export controls, ex-China substitution, shipbuilding, Western corporate investment, and US capacity to build."
+   "w_all": 15,
+   "why": "China's share of world manufacturing, minerals processing and manufactured intermediates, ex-China substitution, shipbuilding, Western corporate investment, and US capacity to build."
   },
   {
    "id": "F",
@@ -96,7 +96,7 @@
    "id": "J",
    "name": "Chokepoint leverage held by the US",
    "w_all": 5,
-   "why": "BIS export-control actions on China and which maritime chokepoints are under US or allied interdiction."
+   "why": "BIS export-control actions on China and allied control of the sea lanes China's trade depends on."
   },
   {
    "id": "K",
@@ -632,24 +632,24 @@
   {
    "id": "m2",
    "board": "E",
-   "short": "China export controls",
-   "name": "Chinese export controls on minerals, magnets and battery tech",
+   "short": "minerals processing",
+   "name": "China's share of critical-minerals processing and the substitution horizon",
    "kind": "judgment",
    "cadence_days": 30,
    "score_range": [
-    -9,
+    -8,
     0
    ],
-   "anchors_text": "None → 0; licensing regime, no denials → −3; active denials to US → −6; embargo → −9",
-   "question": "Which Chinese export controls on critical minerals, rare-earth magnets and battery technology are in force (MOFCOM announcements, Reuters)? Is licensing being used to deny US buyers? Record the list.",
+   "anchors_text": "China's share of processing across the US critical-minerals list, with the West's substitution horizon: share ≥85% with a horizon over 5 years → −7; 70% → −5; 50% → −2; under 35% → 0. Modifier: −1 if licensing is currently being used to deny US buyers (the embargo itself is blow b6)",
+   "question": "What share of processing across the US critical-minerals list does China hold (IEA Global Critical Minerals Outlook, USGS), and what is the West's substitution horizon in years? Is Chinese export licensing currently being used to deny US buyers (MOFCOM, Reuters)? Score with the anchors and the −1 modifier.",
    "w_all": 3,
    "w_sc": 7,
    "u": 0.9,
    "source": "Claude web check",
-   "why": "China's lever that works in peacetime.",
+   "why": "A position, not a policy: how much of the world's minerals processing China holds and how long the rest would take to replace it.",
    "seed": {
-    "value": "Licensing regime, no denials to US",
-    "score": -3,
+    "value": "~90% processing share; 5–15-year horizon; licensing regime in force, no documented denials",
+    "score": -7,
     "basis": "estimate"
    }
   },
@@ -767,6 +767,30 @@
    "seed": {
     "value": "TLMFGCONS ~$210B and falling y/y; MANEMP flat; robot density ~1.6×",
     "score": -1,
+    "basis": "estimate"
+   }
+  },
+  {
+   "id": "m7",
+   "board": "E",
+   "short": "manufactured intermediates",
+   "name": "Manufactured intermediates",
+   "kind": "judgment",
+   "cadence_days": 90,
+   "score_range": [
+    -7,
+    0
+   ],
+   "anchors_text": "China's average share of global production of lithium-ion cells, solar modules, NdFeB magnets, key pharmaceutical APIs, mature-node (28nm and up) chips and small drones, with the West's substitution horizon: average ≥75% with horizon ≥10 years → −7; 60% → −5; 45% → −2; under 30% → 0",
+   "question": "China's share of global production of lithium-ion cells, solar modules, NdFeB magnets, key pharmaceutical APIs, mature-node (28nm and up) chips and small drones, averaged, and the West's substitution horizon. Cite IEA, BNEF, TrendForce, Adamas Intelligence and FDA/USP data. Score with the anchors.",
+   "w_all": 3,
+   "w_sc": 10,
+   "u": 0.9,
+   "source": "IEA, BNEF, TrendForce, Adamas, FDA/USP via Claude web check",
+   "why": "The parts every factory and army now needs, and how much of each China makes.",
+   "seed": {
+    "value": "~78% average share",
+    "score": -6,
     "basis": "estimate"
    }
   },
@@ -999,8 +1023,8 @@
    "anchors_text": "1.0% → 0; 1.6% → +2; 2.0% → +3; 2.5% → +4",
    "question": "What is Japan's defense spending as a share of GDP (SIPRI milex, Japan MOF/MOD budget)? Value = percent.",
    "w_all": 3,
-   "w_sc": 4,
-   "u": 0.6,
+   "w_sc": 0,
+   "u": 0,
    "source": "SIPRI / Japan MOD via Claude web check",
    "source_url": "https://www.sipri.org/databases/milex",
    "why": "Japan is the ally that decides whether the first island chain holds.",
@@ -1325,8 +1349,8 @@
    ],
    "anchors_text": "0 → 0; 5 → +1; 15 → +2; 30+ → +3",
    "w_all": 2,
-   "w_sc": 4,
-   "u": 0.8,
+   "w_sc": 0,
+   "u": 0,
    "source": "Federal Register API (BIS documents mentioning China)",
    "source_url": "https://www.federalregister.gov/agencies/industry-and-security-bureau",
    "why": "How actively Washington is pulling the export-control lever.",
@@ -1339,24 +1363,24 @@
   {
    "id": "k2",
    "board": "J",
-   "short": "US sea positions",
-   "name": "US sea positions: Hormuz, Caribbean, Malacca",
+   "short": "sea-lane control",
+   "name": "Allied control of the chokepoints China's seaborne trade depends on",
    "kind": "judgment",
    "cadence_days": 30,
    "score_range": [
-    3,
+    2,
     8
    ],
-   "anchors_text": "None under active interdiction → +3 (potential, unused); one active → +5; Malacca regime with Singapore/Indonesia → +8",
-   "question": "Which maritime chokepoints (Hormuz, Caribbean, Malacca) are under active US interdiction or allied inspection regimes?",
+   "anchors_text": "Malacca, Lombok/Sunda, Hormuz, Bab el-Mandeb, Suez, Panama — from geography, allied navies and basing. Baseline +7; +1 if an active interdiction regime is demonstrating the capability; −2 for each new Chinese escort or basing capability on those routes (Ream, Gwadar, Djibouti class); cap +8, floor +2",
+   "question": "Which allied navies and bases control Malacca, Lombok/Sunda, Hormuz, Bab el-Mandeb, Suez and Panama; is an active US or allied interdiction regime demonstrating the capability (e.g. Hormuz, the Caribbean); and has China gained any new escort or basing capability on those routes (Ream, Gwadar, Djibouti class) beyond those already in place? Score with the anchors.",
    "w_all": 3,
    "w_sc": 15,
    "u": 0.2,
    "source": "Claude web check",
-   "why": "The navy's lever: decisive in a war, nearly unusable in peace.",
+   "why": "A position, not a use: who controls the straits China's seaborne trade must pass.",
    "seed": {
-    "value": "Hormuz and Caribbean active",
-    "score": 5,
+    "value": "Baseline +7; Hormuz and Caribbean interdiction active (+1)",
+    "score": 8,
     "basis": "fetched",
     "seed_source": "CBS/Wikipedia, Nov 2026"
    }
@@ -1879,5 +1903,23 @@
   "estimate_weight": 0.5,
   "_comment": "A seed with basis 'estimate' shows an Unverified badge and counts at this fraction of its weight until a fetch or a Claude check replaces it with a sourced value and date."
  },
- "blow_move_note": "Move points are estimates of how far each event would shift the Overall dial. They are informational: the dial is computed from indicators, and blows add nothing to it."
+ "blow_move_note": "Move points are estimates of how far each event would shift the Overall dial. They are informational: the dial is computed from indicators, and blows add nothing to it.",
+ "seed_check": {
+  "overall": [
+   0.5,
+   1.3
+  ],
+  "sc_peace": [
+   -1.2,
+   -0.4
+  ],
+  "sc_war": [
+   0.2,
+   0.9
+  ],
+  "board_H": [
+   -1.6,
+   -0.8
+  ]
+ }
 }

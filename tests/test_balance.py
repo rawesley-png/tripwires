@@ -79,9 +79,10 @@ class BalanceTest(unittest.TestCase):
         seed = next(h for h in hist if h["date"] == TODAY and h.get("seed"))
         full = seed
         print(f"\n  seed readings (full weight): overall {full['overall']:+.2f}, peace {full['sc_peace']:+.2f}, war {full['sc_war']:+.2f}; bands {seed['bands']}")
-        self.assertTrue(0.9 <= full["overall"] <= 1.7, full)
-        self.assertTrue(0.3 <= full["sc_war"] <= 1.2, full)
-        self.assertTrue(-1.6 <= seed["boards"]["H"] <= -0.8, seed["boards"]["H"])
+        rng = B.load_json(B.CONFIG_FILE, None)["seed_check"]
+        self.assertTrue(rng["overall"][0] <= full["overall"] <= rng["overall"][1], full)
+        self.assertTrue(rng["sc_war"][0] <= full["sc_war"] <= rng["sc_war"][1], full)
+        self.assertTrue(rng["board_H"][0] <= seed["boards"]["H"] <= rng["board_H"][1], seed["boards"]["H"])
         # peace is checked separately (see test_3b) so a miss there is reported, not hidden
         self.assertTrue(any(g.get("ghost") and g["date"] == "2016-01-01" for g in hist))
         # h4 = the Fiscal tab's step
@@ -111,7 +112,8 @@ class BalanceTest(unittest.TestCase):
         contrib = B.compute(cfg, st, TODAY)[2]["sc_peace"]
         top = sorted(contrib.items(), key=lambda x: -abs(x[1]))[:8]
         print("\n  peace seed (full weight) %+.2f; largest contributions: %s" % (seed["sc_peace"], ", ".join(f"{k} {v:+.2f}" for k, v in top)))
-        self.assertTrue(-1.5 <= seed["sc_peace"] <= -0.6, "peace seed outside −1.5…−0.6 — see contributions above")
+        lo, hi = cfg["seed_check"]["sc_peace"]
+        self.assertTrue(lo <= seed["sc_peace"] <= hi, f"peace seed outside {lo}…{hi} — see contributions above")
 
     # 4 ---------------------------------------------------------------------------------------------
     def test_4_network_down(self):
