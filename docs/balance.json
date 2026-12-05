@@ -1173,7 +1173,14 @@
  },
  "banner": null,
  "blow_notes": [],
- "judgment_calls": 8,
+ "judgment_calls": 2,
+ "judgment_error": {
+  "date": "2026-12-05",
+  "reason": "the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing)",
+  "failed": 2,
+  "calls": 2,
+  "due": 61
+ },
  "rows": [
   {
    "id": "c1",

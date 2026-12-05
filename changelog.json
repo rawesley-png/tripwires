@@ -3825,83 +3825,11 @@
     "board": "balance",
     "label": "Balance",
     "kind": "note",
-    "name": "Seeded",
-    "text": "Balance seeded: Overall +0.7 (band +0.4 to +1.3), supply chains — peace -0.7, war +0.5.",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "UN voting data",
-    "text": "UN General Assembly ideal points refreshed from IdealpointestimatesFP_2026FP.csv, 2025.",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-    "reading": ""
-   },
-   {
-    "board": "balance",
-    "label": "Balance",
-    "kind": "note",
-    "name": "Judgment check failed",
-    "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+    "name": "Judgment checks not run",
+    "text": "2 of 2 Claude call(s) failed — the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). 61 item(s) were due; the rest were skipped to save calls. Unverified tiles keep their seeds and the band stays wide until the checks run.",
     "reading": ""
    }
   ],
-  "summary": "Nothing moved. Balance: 10 entries."
+  "summary": "Nothing moved. Balance: 1 entry."
  }
 ]

@@ -1656,7 +1656,7 @@
      "question": "Are foreigners paying extra to borrow dollars through swaps?",
      "trip": "Amber past -30 basis points outside a quarter-end; red at -60 and beyond, the dealers refusing to extend balance sheet. March 2020 reached -150 on the yen.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "When the swap market seizes, foreign holders do not default — they sell Treasuries. An offshore funding problem becomes a Treasury problem in the same week.",
      "source": "Cross-currency basis via web check",
      "value": null,
@@ -2448,7 +2448,7 @@
      "question": "How much of the Treasury market is held on overnight money?",
      "trip": "Red when the trade unwinds — Treasury selling into a falling market with the futures basis blowing out. Amber standing while it exceeds $1 trillion.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Central clearing (December for cash trades, June 2027 for repo) will force margin on the trade, capping its leverage — safer after, riskier during the changeover.",
      "source": "OFR; CFTC via web check",
      "value": null,
@@ -2712,7 +2712,7 @@
      "question": "Will the plumbing survive its own repair?",
      "trip": "Red on a delay announced under pressure, a clearing-house margin call that cascades, or dealers dropping smaller counterparties in the run-up. Green once both deadlines have passed cleanly.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "The clearing house becomes the too-big-to-fail node: 2020 and the 2022 nickel blowup showed what a margin spiral looks like.",
      "source": "SEC; FICC via web check",
      "value": null,
@@ -2976,7 +2976,7 @@
      "question": "How large is the new money-fund lookalike with no backstop?",
      "trip": "Red on a large issuer trading below par for more than a day, or total supply falling 10% in a week. Amber standing.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "2022's Terra collapse and 2023's USDC break were the rehearsals, at a tenth of today's size.",
      "source": "Issuer attestations via web check",
      "value": null,
@@ -3240,7 +3240,7 @@
      "question": "Has the newest shadow bank closed its doors?",
      "trip": "Standing red while large funds gate redemptions; green after a full quarter of redemptions met in full.",
      "status": "RED",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "About $2 trillion of bank lending done outside banks, funded by insurers and bank credit lines, with no window. The decision lives on Standing Orders.",
      "source": "Fund filings via web check",
      "value": null,
@@ -4616,7 +4616,7 @@
      "question": "Are company profits still rising, and are forecasts still going up?",
      "trip": "Trips when forecasts for the next quarter start being cut, or growth falls below 10%.",
      "status": "AMBER",
-     "reading": "Not checked (no Claude key). ",
+     "reading": "Not checked: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). ",
      "evidence": "About half of this year's earnings growth comes from AI-infrastructure companies.",
      "source": "FactSet-style estimates via web check",
      "value": null,
@@ -5436,22 +5436,22 @@
       {
        "name": "China, Taiwan, the trade truce",
        "status": "AMBER",
-       "reading": "Not checked this run (no Claude key). Red if the chip and rare-earth rules snap back, a Chinese bank is sanctioned, or Taiwan sees a quarantine."
+       "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). Red if the chip and rare-earth rules snap back, a Chinese bank is sanctioned, or Taiwan sees a quarantine."
       },
       {
        "name": "A financial accident",
        "status": "AMBER",
-       "reading": "Not checked this run (no Claude key). Yen +1.5% in 30 days. Red on a Treasury-market seizure, a carry-trade unwind, or a large fund or lender failing."
+       "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). Yen +1.5% in 30 days. Red on a Treasury-market seizure, a carry-trade unwind, or a large fund or lender failing."
       },
       {
        "name": "Policy shock",
        "status": "AMBER",
-       "reading": "Not checked this run (no Claude key). Red on broad new tariffs, a Fed-independence fight, or a debt-ceiling standoff."
+       "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). Red on broad new tariffs, a Fed-independence fight, or a debt-ceiling standoff."
       },
       {
        "name": "Pandemic, cyberattack, disaster",
        "status": "AMBER",
-       "reading": "Not checked this run (no Claude key). No warning possible; red only when it happens."
+       "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). No warning possible; red only when it happens."
       }
      ],
      "url": null,
@@ -6836,7 +6836,7 @@
      "question": "Is the chip seller lending or investing in the companies that buy its chips?",
      "trip": "A structural condition, not a level — it stays lit until the circular deals unwind.",
      "status": "RED",
-     "reading": "Present as of September 2026: Nvidia stakes in OpenAI and the neoclouds; hyperscaler gains on AI-lab stakes flowing into reported profits. Not re-checked this run (no Claude key).",
+     "reading": "Present as of September 2026: Nvidia stakes in OpenAI and the neoclouds; hyperscaler gains on AI-lab stakes flowing into reported profits. Not re-checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Lucent and Nortel financed their own customers in 1999, a year before they collapsed.",
      "source": "Company disclosures",
      "value": 1,
@@ -9033,7 +9033,7 @@
      "question": "Has the Fed bought bonds under a financial-stability banner and kept buying after the episode ended?",
      "trip": "Red if purchases begun in an episode continue after the episode's own indicators (repo rates, auction results) have normalized.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Every crisis purchase since 1987 was justified as temporary; 2008's became permanent. The tell is the second month.",
      "source": "Fed statements; H.4.1 via web check",
      "value": null,
@@ -9297,7 +9297,7 @@
      "question": "Is the executive branch or the Treasury talking about long yields as something the Fed should manage?",
      "trip": "Red when the Treasury Secretary or the White House names the 10-year as a target in public, or when the Fed's independence is challenged in law.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "The 1951 Accord that freed the Fed from the Treasury followed exactly this pressure, run the other way.",
      "source": "Public statements via web check",
      "value": null,
@@ -9561,7 +9561,7 @@
      "question": "Has the Fed announced a cap on long yields?",
      "trip": "Red the day it is said. Amber if yield-curve control enters Fed speeches as an option.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Japan ran a ceiling from 2016; it held only while inflation stayed near zero and domestic savers had nowhere to go. The U.S. ran one from 1942 to 1951.",
      "source": "Fed communications via web check",
      "value": null,
@@ -10353,7 +10353,7 @@
      "question": "Are foreign official holders still showing up for Treasuries?",
      "trip": "Red on a badly tailed coupon auction attributed to foreign absence or a sharp fall in the indirect-bidder share; amber on a falling trend, central-bank gold buying, yuan oil settlement.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "When foreign demand fades, the Fed becomes the marginal buyer whether it wants to or not. That is step one becoming step two by default.",
      "source": "TIC; auction results via web check",
      "value": null,
@@ -11673,7 +11673,7 @@
      "question": "Is the Fed politically weaker than it needs to be to keep saying no?",
      "trip": "Red when the Fed's losses or independence become a legislative target, or a dissent for cuts appears from a governor appointed for that purpose.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "An institution that has to defend its own books is easier to pressure than one that doesn't. The deferred asset is about $230 billion.",
      "source": "Fed financials; Congress via web check",
      "value": null,
@@ -11983,7 +11983,7 @@
      "question": "Has Taiwan taken a formal step toward independence, or has the U.S. recognized it?",
      "trip": "Trips on a referendum, a constitutional change to name or territory, a declaration, U.S. recognition, or U.S. troops. The one thing that makes a Chinese move near-certain.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Written into China's 2005 Anti-Secession Law; every leader since has repeated it.",
      "source": "Web check",
      "value": null,
@@ -12247,7 +12247,7 @@
      "question": "Has Beijing stopped saying 'peaceful reunification', or declared peaceful means exhausted?",
      "trip": "Trips when Beijing invokes the Anti-Secession Law's third condition or drops the peaceful framing. Amber when the KMT route is failing.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "The third legal trigger is a judgment call Xi controls — which is exactly why he can wait.",
      "source": "Web check",
      "value": null,
@@ -12511,7 +12511,7 @@
      "question": "Is Xi's peaceful route — a KMT government in 2028 — still alive?",
      "trip": "Amber if the KMT is losing ground or Beijing's engagement backfires; a DPP win in January 2028 is the hinge.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "January 2028 is the face trap: if the KMT loses after Xi hosted its chair, the peaceful story loses its vehicle.",
      "source": "Web check; polls",
      "value": null,
@@ -12775,7 +12775,7 @@
      "question": "Does Washington look willing and able to fight for Taiwan?",
      "trip": "Amber when arms sales are paused, statements hedge, or carriers are elsewhere; red on an explicit statement of non-defense.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "The denial strategy is built for this fight; the president has said he made no commitment either way.",
      "source": "Web check",
      "value": null,
@@ -13039,7 +13039,7 @@
      "question": "Is the PLA's leadership settled and its amphibious force mature?",
      "trip": "Purges under way are a brake (green). Settled command plus maturing exercises is amber.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "You don't fire your commanders on the eve of a war you expect to win.",
      "source": "Web check",
      "value": null,
@@ -13303,7 +13303,7 @@
      "question": "Are China's oil, grain, and financial reserves being built or drawn down?",
      "trip": "Drawing down (as in 2026) closes the window: green. Refilling fast is amber.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "1.2–1.5 billion barrels bought in 2024–25 is what let China absorb the Iran and Venezuela cuts.",
      "source": "Web check; customs data",
      "value": null,
@@ -13567,7 +13567,7 @@
      "question": "Is China nearing the point where it can absorb a rupture, before the U.S. can?",
      "trip": "Amber as China nears chip sufficiency while U.S. magnet supply is unfinished; the window is 2028–2032.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "The side that finishes first gets to choose the break.",
      "source": "Web check",
      "value": null,
@@ -13831,7 +13831,7 @@
      "question": "How long could Taiwan last under a blockade, and is it getting longer?",
      "trip": "Red if LNG reserves shrink or the defense budget dies; green only when the clock is visibly lengthening.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Eleven days of gas is the most important number in this whole picture.",
      "source": "Web check",
      "value": null,
@@ -14095,7 +14095,7 @@
      "question": "Do the Taiwanese still say they would fight, and do they believe help is coming?",
      "trip": "Amber if willingness to resist falls below half or trust in the U.S. keeps falling.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Giving up is a function of dark cities and whether anyone believes help is coming.",
      "source": "Polls via web check",
      "value": null,
@@ -14359,7 +14359,7 @@
      "question": "Has China moved from exercises to actually stopping ships?",
      "trip": "Trips on any coast-guard boarding or inspection of Taiwan-bound shipping, or a declared quarantine. Drills alone stay green.",
      "status": "GREEN",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "Drills are cheap face; inspections are the first act of a blockade.",
      "source": "Web check; Taiwan MND",
      "value": null,
@@ -14623,7 +14623,7 @@
      "question": "Is China doing the things a country does in the months before it fights?",
      "trip": "Amber on preparatory steps (ferry requisition drills, reserve call-ups, mobilization-law changes); red on several at once.",
      "status": "AMBER",
-     "reading": "Not checked this run (no Claude key).",
+     "reading": "Not checked this run: the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing).",
      "evidence": "The mobilization-law revision of August 2026 is one; watch for the rest.",
      "source": "Web check",
      "value": null,
@@ -14887,7 +14887,7 @@
      "question": "Are money and insurers pricing a conflict?",
      "trip": "Amber on a 3% fall in the Taiwan dollar in a month, Taiwan stocks lagging the S&P by 8% in 60 sessions, or a sharp insurance move; red at 25% invasion odds or double those moves.",
      "status": "AMBER",
-     "reading": "Taiwan dollar +0.3% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -14.1%. Prediction markets: Will China invade Taiwan by end of 2026? 1%; Will China blockade Taiwan by December 31, 2026?? 2%; Will China invade Taiwan by June 30, 2027? 5%; Will China blockade Taiwan by June 30, 2027? 6%.",
+     "reading": "Taiwan dollar +0.3% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -14.1%. Prediction markets: Will China invade Taiwan by end of 2026? 2%; Will China blockade Taiwan by December 31, 2026?? 2%; Will China invade Taiwan by June 30, 2027? 5%; Will China blockade Taiwan by June 30, 2027? 6%.",
      "evidence": "Markets price the decision before governments announce it; they also panic for other reasons, so this confirms rather than triggers.",
      "source": "Yahoo Finance; Polymarket; web check",
      "value": 8.5,
@@ -16356,6 +16356,13 @@
       }
      ],
      "actor_inputs": "Security base = SIPRI 5-year arms-import split (+80 pts → +5) plus half of the UNGA ideal-point score (Bailey–Strezhnev–Voeten, fetched from Harvard Dataverse; 1.0 closer to the US → +2), clipped ±5. Trade base = trade share, US minus China, as points of total trade (+30 → +4): UN Comtrade when COMTRADE_API_KEY is set, otherwise the figure the actor's Claude check reports from Comtrade/WITS. SIPRI has no keyless API, so the arms split comes from the actor's Claude check citing SIPRI. Alignment moves (Claude check, 60 days) add −3…+3 to their track. Tracks clip to ±5; actor score = (security + trade) / 2 × 2. Until both bases are sourced, the actor keeps its seed tracks, shows Unverified, and counts at half its supply weight."
+    },
+    "judgment_error": {
+     "date": "2026-12-05",
+     "reason": "the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing)",
+     "failed": 2,
+     "calls": 2,
+     "due": 61
     },
     "indicators": [
      {
@@ -18286,80 +18293,8 @@
      "board": "balance",
      "label": "Balance",
      "kind": "note",
-     "name": "Seeded",
-     "text": "Balance seeded: Overall +0.7 (band +0.4 to +1.3), supply chains — peace -0.7, war +0.5.",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "UN voting data",
-     "text": "UN General Assembly ideal points refreshed from IdealpointestimatesFP_2026FP.csv, 2025.",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "name": "Judgment checks not run",
+     "text": "2 of 2 Claude call(s) failed — the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). 61 item(s) were due; the rest were skipped to save calls. Unverified tiles keep their seeds and the band stays wide until the checks run.",
      "reading": ""
     }
    ]
@@ -18374,84 +18309,12 @@
      "board": "balance",
      "label": "Balance",
      "kind": "note",
-     "name": "Seeded",
-     "text": "Balance seeded: Overall +0.7 (band +0.4 to +1.3), supply chains — peace -0.7, war +0.5.",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "UN voting data",
-     "text": "UN General Assembly ideal points refreshed from IdealpointestimatesFP_2026FP.csv, 2025.",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
-     "reading": ""
-    },
-    {
-     "board": "balance",
-     "label": "Balance",
-     "kind": "note",
-     "name": "Judgment check failed",
-     "text": "Claude API error 400: b'{\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. Please go to Plans & Billing to upgrade or purcha",
+     "name": "Judgment checks not run",
+     "text": "2 of 2 Claude call(s) failed — the Anthropic API account is out of credits (console.anthropic.com → Plans & Billing). 61 item(s) were due; the rest were skipped to save calls. Unverified tiles keep their seeds and the band stays wide until the checks run.",
      "reading": ""
     }
    ],
-   "summary": "Nothing moved. Balance: 10 entries."
+   "summary": "Nothing moved. Balance: 1 entry."
   },
   {
    "date": "2026-12-04",
