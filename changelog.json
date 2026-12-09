@@ -4093,5 +4093,138 @@
    }
   ],
   "summary": "7 status change(s), 0 gate change(s), 9 notable move(s)."
+ },
+ {
+  "date": "2026-12-09",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The buffer",
+    "old": 1.0,
+    "new": 0.0,
+    "reading": "Reverse-repo balance $0 billion (peak $2,550 billion); bank reserves $2,905 billion, +11 billion over 13 weeks. Every dollar of Treasury settlement now comes straight out of reserves."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The dollar shortage gauge",
+    "old": -18.0,
+    "new": -30.0,
+    "reading": "At Sep 30, 2026 quarter-end the JPY/USD 3-month basis hit -64bp (RED threshold breached); the EUR/USD 3-month basis hit -42bp; both have partially recovered since but remain wider than Q1 2026 levels of -25bp and -12bp r"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The basis trade",
+    "old": 0.9,
+    "new": 1.2,
+    "reading": "Morgan Stanley estimated the Treasury cash-futures basis trade at $1.2tn as of late Sep 2026, down from a $1.5tn January 2026 peak; a Fed June 2026 note put it at $830bn as of Sep 2025; OFR noted 75% of hedge-fund Treasu"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Private credit",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "BCRED (Blackstone, $42.8bn) has gated redemptions at the 5% cap for three consecutive quarters through Q3 2026; Apollo ADS gated in Q2 2026 at 16.8% request vs 5% cap; Morgan Stanley North Haven gated twice in three quar"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "High-yield spread 3.63% (+0.48 pts in 60 days); VIX 23.3."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Outside shock",
+    "old": 5,
+    "new": 4,
+    "reading": "1 red, 3 on watch, of five."
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "Chips are getting easier to get",
+    "old": 3.19,
+    "new": 2.96,
+    "reading": "Nvidia inventory +111% vs sales +106% (quarter ended 2026-07-26); inventory days 119. Ornn Compute Price Index settled H100 SXM at $2.96/GPU-hr on Dec 7, 2026; B200 settled at $8.92 on Dec 2, 2026; H100 neocloud median ~"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "Foreign demand",
+    "old": 70.21,
+    "new": 58.2,
+    "reading": "Eleven consecutive Treasury note/bond auctions through Nov 25 2026 had indirect bidder share below the 6-month average; the 5-year auction on Nov 24 saw indirect share of 54.3%, the lowest since March 2020; the 30-year o"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "No invasion condition present; 3 on watch",
+    "new": "No invasion condition present; 2 on watch",
+    "reading": ""
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Beijing's language",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "On Nov 12, 2026, Xi reiterated 'peaceful reunification and the policy of one country, two systems' at Beijing's Great Hall; made no mention of force, Anti-Secession Law, or exhausted peaceful path; Taiwan's MAC called th"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "PLA readiness",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "CSIS and Modern Diplomacy (Sep 30, 2026) confirm Xi expelled Zhang Youxia and Liu Zhenli; CMC reduced to two active members; commanders of PLA Air Force, Army, Navy, Rocket Force all serving in acting capacity; analysts "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "China's war chest",
+    "old": 1.46,
+    "new": 0.4,
+    "reading": "China entered 2026 with ~1.4 billion barrels crude in reserve but drew down an estimated ~1 billion barrels after Hormuz crisis (Feb-mid-2026), with reserves approaching operational minimums by Q3 2026; PBoC bought gold "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Taiwan's will",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Jan 2026 Academia Sinica survey: 58.7% willing to resist at all costs even without US help; trust in US as credible country fell from 45% (2021) to ~34% (2026), an 11-point drop since 2021; willingness to fight majority "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "From drills to inspections",
+    "old": 8.0,
+    "new": 6.7,
+    "reading": "Nov 30, 2026: Taiwan condemned a China Coast Guard patrol off east coast (at least 7 publicized patrols since June 2026); Taiwan officials say China is 'practising for a potential maritime blockade'; no actual cargo ship"
+   }
+  ],
+  "summary": "5 status change(s), 1 gate change(s), 8 notable move(s)."
  }
 ]

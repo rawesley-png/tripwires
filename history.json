@@ -254,6 +254,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 1.5
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 1.5
   }
  ],
  "t2": [
@@ -509,6 +514,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": 1
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": 1
   }
@@ -768,6 +778,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": 0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": 0
   }
  ],
  "t4": [
@@ -1025,6 +1040,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 3.19
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 2.96
   }
  ],
  "t5": [
@@ -1280,6 +1300,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "RED",
+   "value": 5.01
+  },
+  {
+   "date": "2026-12-09",
    "status": "RED",
    "value": 5.01
   }
@@ -1539,6 +1564,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 3.55
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 3.63
   }
  ],
  "t7": [
@@ -1796,6 +1826,11 @@
    "date": "2026-12-08",
    "status": "RED",
    "value": 130.87
+  },
+  {
+   "date": "2026-12-09",
+   "status": "RED",
+   "value": 129.86
   }
  ],
  "t8": [
@@ -2051,6 +2086,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": 98.28
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": 98.28
   }
@@ -2310,6 +2350,11 @@
    "date": "2026-12-08",
    "status": "RED",
    "value": 5.01
+  },
+  {
+   "date": "2026-12-09",
+   "status": "RED",
+   "value": 5.01
   }
  ],
  "m2": [
@@ -2565,6 +2610,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": 0.7
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": 0.7
   }
@@ -2824,6 +2874,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": 29.5
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": 29.5
   }
  ],
  "m4": [
@@ -3081,6 +3136,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": 42.2
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": 43.0
   }
  ],
  "m5": [
@@ -3338,6 +3398,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": 3.55
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 3.63
   }
  ],
  "m6": [
@@ -3595,6 +3660,11 @@
    "date": "2026-12-08",
    "status": "RED",
    "value": 5
+  },
+  {
+   "date": "2026-12-09",
+   "status": "RED",
+   "value": 4
   }
  ],
  "m7": [
@@ -3850,6 +3920,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": 4.0
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": 4.0
   }
@@ -4109,6 +4184,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 1
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 1
   }
  ],
  "m10": [
@@ -4366,6 +4446,11 @@
    "date": "2026-12-08",
    "status": "RED",
    "value": 4.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "RED",
+   "value": 4.0
   }
  ],
  "k1": [
@@ -4616,6 +4701,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": null
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": null
   }
@@ -4870,6 +4960,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": null
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": null
   }
  ],
  "k3": [
@@ -5120,6 +5215,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": null
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": null
   }
@@ -5374,6 +5474,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": null
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": null
   }
  ],
  "k5": [
@@ -5625,6 +5730,11 @@
   {
    "date": "2026-12-08",
    "status": "AMBER",
+   "value": null
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
    "value": null
   }
  ],
@@ -5878,6 +5988,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 1.46
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 0.4
   }
  ],
  "k7": [
@@ -6128,6 +6243,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": null
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": null
   }
@@ -6382,6 +6502,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 12.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 12.0
   }
  ],
  "k9": [
@@ -6633,6 +6758,11 @@
   {
    "date": "2026-12-08",
    "status": "GREEN",
+   "value": 58.7
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
    "value": 58.7
   }
  ],
@@ -6886,6 +7016,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 8.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 6.7
   }
  ],
  "k11": [
@@ -7136,6 +7271,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": null
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": null
   }
@@ -7390,6 +7530,11 @@
    "date": "2026-12-08",
    "status": "RED",
    "value": 8.5
+  },
+  {
+   "date": "2026-12-09",
+   "status": "RED",
+   "value": 8.5
   }
  ],
  "r1": [
@@ -7640,6 +7785,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": 1.0
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": 1.0
   }
@@ -7894,6 +8044,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 0.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 0.1
   }
  ],
  "r3": [
@@ -8146,6 +8301,11 @@
    "date": "2026-12-08",
    "status": "RED",
    "value": 1.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "RED",
+   "value": 0.0
   }
  ],
  "r4": [
@@ -8398,6 +8558,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": 7
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": 6
   }
  ],
  "r5": [
@@ -8648,6 +8813,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": 94.0
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": 94.0
   }
@@ -8902,6 +9072,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 9.1
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 9.1
   }
  ],
  "e1": [
@@ -9154,6 +9329,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": -18.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": -30.0
   }
  ],
  "e2": [
@@ -9404,6 +9584,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": 0.1
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": 0.1
   }
@@ -9658,6 +9843,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 160.4
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 160.8
   }
  ],
  "n1": [
@@ -9910,6 +10100,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 0.9
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 1.2
   }
  ],
  "n2": [
@@ -10160,6 +10355,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": null
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": null
   }
@@ -10414,6 +10614,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 275.1
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 275.1
   }
  ],
  "n4": [
@@ -10666,6 +10871,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": null
+  },
+  {
+   "date": "2026-12-09",
+   "status": "RED",
+   "value": null
   }
  ],
  "q1": [
@@ -10916,6 +11126,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": 0
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": 0
   }
@@ -11170,6 +11385,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 0
   }
  ],
  "s1": [
@@ -11420,6 +11640,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": 1.0
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": 1.0
   }
@@ -11674,6 +11899,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": null
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": null
   }
  ],
  "s3": [
@@ -11924,6 +12154,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": null
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": null
   }
@@ -12178,6 +12413,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": null
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": null
   }
  ],
  "v1": [
@@ -12428,6 +12668,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": 2.13
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": 2.13
   }
@@ -12682,6 +12927,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": 3805.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": 3788.0
   }
  ],
  "v3": [
@@ -12934,6 +13184,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 70.21
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 58.2
   }
  ],
  "v4": [
@@ -13184,6 +13439,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "AMBER",
+   "value": 5.37
+  },
+  {
+   "date": "2026-12-09",
    "status": "AMBER",
    "value": 5.37
   }
@@ -13438,6 +13698,11 @@
    "date": "2026-12-08",
    "status": "GREEN",
    "value": 124.6
+  },
+  {
+   "date": "2026-12-09",
+   "status": "GREEN",
+   "value": 124.6
   }
  ],
  "p1": [
@@ -13688,6 +13953,11 @@
   },
   {
    "date": "2026-12-08",
+   "status": "GREEN",
+   "value": -1.01
+  },
+  {
+   "date": "2026-12-09",
    "status": "GREEN",
    "value": -1.01
   }
@@ -13942,6 +14212,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 0
   }
  ],
  "p3": [
@@ -14194,6 +14469,11 @@
    "date": "2026-12-08",
    "status": "AMBER",
    "value": 230.0
+  },
+  {
+   "date": "2026-12-09",
+   "status": "AMBER",
+   "value": 236.0
   }
  ]
 }
