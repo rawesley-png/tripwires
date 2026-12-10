@@ -4226,5 +4226,191 @@
    }
   ],
   "summary": "5 status change(s), 1 gate change(s), 8 notable move(s)."
+ },
+ {
+  "date": "2026-12-10",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "Stage 0 of 4 — the buffer is gone; no drain day near, no event",
+    "new": "Stage 0 of 4 — every ingredient, no event: the buffer is gone and a drain day is near",
+    "reading": ""
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "SOFR against the Fed's rate",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "SOFR 3.91% on 2026-12-08, -24 bp against the rate on reserves (4.15%); ceiling 4.00%. Worst spread in the last five sessions +9 bp."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The Fed's repo window",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Fed overnight repo lending $0.0 billion on 2026-12-09; peak in the last ten sessions $22.8 billion. Nov 27–Dec 1 2026, SRF usage ran $23–41.7bn/day across three consecutive non-month-end business days, with $41.7bn on No"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The drain calendar",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Next drain: Tuesday Dec 15 (mid-month coupon settlement and corporate tax date), 5 days away. Upcoming: Dec 15 (mid-month coupon settlement and corporate tax date); Dec 31 (quarter-end); Jan 15 (mid-month coupon settleme"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "Treasury market function",
+    "old": 94.0,
+    "new": 89.0,
+    "reading": "MOVE index 89. Nov 12 2026 10-yr auction tailed by largest margin since February with bid-to-cover 2.46x; Dec 8 2026 10-yr reopening BTC recovered to 2.64x at 4.977% yield with 73.4% indirect share; Nov 25 7-yr tailed 1b"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Bank stress",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Discount-window primary credit $9.1 billion (week of 2026-12-02). No discount-window draws or deposit-flight alerts found; JPMorgan 5-yr senior CDS was ~142.5bp as of Nov 23 2026 per SEC filing, within normal range; larg"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The dollar shortage gauge",
+    "old": -30.0,
+    "new": -25.0,
+    "reading": "JPY/USD 3M FX swap points were -121.4 to -122.3 pips (Dec 8-9 2026, spot ~160.7) implying a 3M xccy basis of approximately -25bp, well inside the -64bp RED level seen in September 2026 quarter-end; EUR/USD 3M basis widen"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Stocks yield no more than bonds",
+    "old": 0.7,
+    "new": 0.74,
+    "reading": "Forward P/E 17.4 → earnings yield 5.75% against a 10-year at 5.01%: premium +0.74 points."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Earnings stop growing",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Next-quarter S&P 500 earnings growth estimate 15.0%; revisions flat. As of Dec 4 2026, S&P 500 forward 12-month P/E was ~17.4x on operating earnings per StreetStats (index at 7,295.77); GuruFocus 'as-reported' forward P/"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "High-yield spread 3.60% (+0.49 pts in 60 days); VIX 21.8."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Outside shock",
+    "old": 4,
+    "new": 5,
+    "reading": "1 red, 4 on watch, of five."
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "High-yield spread 3.60% (+0.49 pts in 60 days). No rounds delayed or downsized in the last 30 days; Nvidia confirmed a $10B cornerstone stake in Anthropic's November 2026 IPO; OpenAI's $122B round (Mar 2026) and Anthropi"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Oil",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Brent $101 on 2026-12-08."
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "A stated ceiling",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "No Fed official speech, FOMC minutes, or press conference in the last 30 days (Nov 10–Dec 10, 2026) has mentioned yield-curve control, yield caps, or unlimited purchases; Chair Warsh's Dec 9, 2026 post-FOMC press confere"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "Foreign demand",
+    "old": 58.2,
+    "new": 73.4,
+    "reading": "The Nov 10, 2026 10-year auction saw indirect bidders fall to 61.2% (lowest since Oct 2023, biggest single-auction drop since 2016); the Nov 12 30-year tailed with indirect share at 68.1% vs 72.3% prior; the Nov 24 5-yea"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "China's war chest",
+    "old": 0.4,
+    "new": 1.46,
+    "reading": "China holds an estimated 1.46 billion barrels of crude (Q3-2026 est., Visual Capitalist), down ~81 million barrels from Q1-2026 peak but above pre-Iran-war levels; as of Dec 1, 2026 China has resumed crude stockpile rebu"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Taiwan's will",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Academia Sinica 'American Portrait' survey (Jan 2026, n=1,206): 58.7% of Taiwanese said they would resist at all costs even without US troops; 78.4% reject the idea that Taiwan is part of China; willingness is slowly tre"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "From drills to inspections",
+    "old": 6.7,
+    "new": 8.0,
+    "reading": "Over the 30 days to Dec 3, 2026 the PLA averaged ~8.0 aircraft sorties/day with 149 median line crossings (62% crossing rate); on Dec 5, 2026 alone Taiwan tracked 23 PLA aircraft with 18 median line crossings; Nov 2026 s"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Markets smell it",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "Taiwan dollar +0.2% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -13.9%. Prediction markets: Will China invade Taiwan by end of 2026? 1%; Will China blockade Taiwan by December 31, 2026?? 1%; Will China inva"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Board B +0.6",
+    "text": "Balance: board B (The Taiwan theater) +0.6",
+    "reading": "Now -2.6, was -3.2."
+   }
+  ],
+  "summary": "11 status change(s), 1 gate change(s), 7 notable move(s). Balance: 1 entry."
  }
 ]
