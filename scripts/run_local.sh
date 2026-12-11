@@ -11,8 +11,9 @@ export PATH="/opt/homebrew/bin:/usr/local/bin:$HOME/.claude/local:$HOME/.local/b
 log() { printf '%s %s\n' "$(date '+%Y-%m-%d %H:%M:%S')" "$*" | tee -a "$LOG"; }
 
 log "---- tripwires local run start ----"
-if [ -f "$ENV_FILE" ]; then set -a; . "$ENV_FILE"; set +a; else log "no env file at $ENV_FILE (FRED key and alert settings missing; hard-data tiles that need them will show as not fetched)"; fi
+if [ -f "$ENV_FILE" ]; then set -a; . "$ENV_FILE"; set +a; elif [ ! -f "$REPO/.env" ]; then log "no keys found: create $REPO/.env (the engine reads it) or $ENV_FILE — see scripts/env.example"; fi
 export SOFT_BACKEND=claude-cli
+export CLAUDE_CLI_MODEL="${CLAUDE_CLI_MODEL:-sonnet}"   # same tier the API path used; override in the env file
 unset ANTHROPIC_API_KEY            # never bill the API from this machine
 command -v claude >/dev/null 2>&1 || log "WARNING: claude CLI not on PATH; Claude checks will be skipped (set CLAUDE_CLI in $ENV_FILE)"
 

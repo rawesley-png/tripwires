@@ -183,13 +183,14 @@ The Claude checks are the only thing that costs money. Run locally, they go thro
 
 ```bash
 git clone https://github.com/rawesley-png/tripwires ~/tripwires   # or wherever you keep it
-cp ~/tripwires/scripts/env.example ~/.config/tripwires/env         # then fill in FRED_API_KEY and any alert settings
+# keys: the repo's .env (gitignored) is read by the engine; if it already has FRED_API_KEY, skip this
+# cp ~/tripwires/scripts/env.example ~/tripwires/.env
 bash ~/tripwires/scripts/install_launchd.sh                        # weekdays 8:45 a.m.; runs at next wake if the Mac was asleep
 bash ~/tripwires/scripts/run_local.sh                              # run once now to check it works
 ```
 
 - `scripts/run_local.sh` pulls, runs the engine with `SOFT_BACKEND=claude-cli`, commits `docs/` and the history files, and pushes. Log: `~/Library/Logs/tripwires/run.log`.
-- The CLI must be signed in (`claude` once, interactively). Checks run in an empty temporary folder, so no project settings or hooks load; web search is pre-approved with `--allowedTools "WebSearch,WebFetch"`.
+- The CLI must be signed in (`claude` once, interactively). Checks run in an empty temporary folder, so no project CLAUDE.md or hooks load (your user-level `~/.claude` settings still apply); web search is pre-approved with `--allowedTools "WebSearch,WebFetch"`.
 - Set `CLAUDE_CLI_MODEL=sonnet` in the env file to keep the checks light on your plan's usage.
-- To stop the GitHub Actions schedule once the Mac is running it, comment out the `schedule:` block in `.github/workflows/tripwires.yml` and push; `workflow_dispatch` keeps working for a manual run.
+- The GitHub Actions schedule is commented out in `.github/workflows/tripwires.yml` (so the two never push at once); the Actions **Run workflow** button still works for a one-off cloud run, which uses the API key.
 - Uninstall: `launchctl bootout gui/$(id -u)/com.tripwires.daily && rm ~/Library/LaunchAgents/com.tripwires.daily.plist`.

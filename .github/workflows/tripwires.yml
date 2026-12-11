@@ -1,7 +1,9 @@
 name: Tripwires
 on:
-  schedule:
-    - cron: "45 13 * * 1-5"    # 9:45am EDT / 8:45am EST on weekdays, after the 8:30 data releases; Monday sends the digest
+  # The daily run moved to the Mac (scripts/run_local.sh via launchd) on 2026-12-11 so the Claude checks
+  # bill the subscription instead of API credits. Uncomment to move it back to GitHub Actions:
+  # schedule:
+  #   - cron: "45 13 * * 1-5"    # 9:45am EDT / 8:45am EST on weekdays, after the 8:30 data releases; Monday sends the digest
   workflow_dispatch:
 permissions:
   contents: write
