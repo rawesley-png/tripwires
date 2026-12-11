@@ -604,7 +604,7 @@ def run_judgments(E, cfg, st, today, log, force=False):
             queue.append((r.get("checked") or "", "blow", b["id"]))
     if not queue:
         return 0
-    if not os.environ.get("ANTHROPIC_API_KEY"):
+    if not os.environ.get("ANTHROPIC_API_KEY") and getattr(E, "SOFT_BACKEND", "api") != "claude-cli":
         st["judgment_error"] = {"date": today, "reason": "no Claude key (ANTHROPIC_API_KEY not set)", "failed": 0, "calls": 0, "due": len(queue)}
         log.append(("note", "Judgment checks not run", f"{len(queue)} item(s) due; ANTHROPIC_API_KEY not set. Unverified and stale tiles keep widening the band.", ""))
         return 0

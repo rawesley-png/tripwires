@@ -176,3 +176,20 @@ Some tiles can't be sourced automatically — a figure that only exists in a Chi
 ```
 
 A manual entry is scored with the tile's anchors, counts as sourced (no Unverified badge), is applied every run until you remove it, and the Claude check skips that tile while the entry is in place. `balance_overrides.example.json` shows the shape.
+
+## Run it on your Mac instead of GitHub Actions
+
+The Claude checks are the only thing that costs money. Run locally, they go through the Claude Code command line (`claude -p`), which bills your Claude subscription instead of API credits; the hard-data fetches and the publish to GitHub Pages work the same.
+
+```bash
+git clone https://github.com/rawesley-png/tripwires ~/tripwires   # or wherever you keep it
+cp ~/tripwires/scripts/env.example ~/.config/tripwires/env         # then fill in FRED_API_KEY and any alert settings
+bash ~/tripwires/scripts/install_launchd.sh                        # weekdays 8:45 a.m.; runs at next wake if the Mac was asleep
+bash ~/tripwires/scripts/run_local.sh                              # run once now to check it works
+```
+
+- `scripts/run_local.sh` pulls, runs the engine with `SOFT_BACKEND=claude-cli`, commits `docs/` and the history files, and pushes. Log: `~/Library/Logs/tripwires/run.log`.
+- The CLI must be signed in (`claude` once, interactively). Checks run in an empty temporary folder, so no project settings or hooks load; web search is pre-approved with `--allowedTools "WebSearch,WebFetch"`.
+- Set `CLAUDE_CLI_MODEL=sonnet` in the env file to keep the checks light on your plan's usage.
+- To stop the GitHub Actions schedule once the Mac is running it, comment out the `schedule:` block in `.github/workflows/tripwires.yml` and push; `workflow_dispatch` keeps working for a manual run.
+- Uninstall: `launchctl bootout gui/$(id -u)/com.tripwires.daily && rm ~/Library/LaunchAgents/com.tripwires.daily.plist`.

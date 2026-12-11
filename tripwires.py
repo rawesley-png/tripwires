@@ -312,10 +312,63 @@ def plain_api_error(code, raw):
     return f"API error {code}: {m.group(1) if m else s[:160]}"
 
 
+SOFT_BACKEND = os.environ.get("SOFT_BACKEND", "api").strip().lower()   # "api" (Anthropic API key) or "claude-cli" (Claude Code on this machine, billed to the subscription)
+
+
+def claude_cli_text(prompt):
+    """Run one web-search check through the Claude Code command line (`claude -p`), which uses the
+    machine's Claude subscription login rather than API credits. Returns the model's final text.
+    Runs in an empty temporary folder so no project CLAUDE.md, hooks or MCP servers are loaded."""
+    import subprocess, tempfile, shutil
+    exe = os.environ.get("CLAUDE_CLI", "claude")
+    timeout = int(os.environ.get("CLAUDE_CLI_TIMEOUT", "900"))
+    base = [exe, "-p", "--output-format", "json", "--allowedTools", "WebSearch,WebFetch", "--max-turns", "40"]
+    model = os.environ.get("CLAUDE_CLI_MODEL", "").strip()
+    if model:
+        base += ["--model", model]
+    tmp = tempfile.mkdtemp(prefix="tripwires-claude-")
+    env = dict(os.environ)
+    env.pop("ANTHROPIC_API_KEY", None)          # make sure the CLI bills the subscription, not a key
+    env.setdefault("CLAUDE_CODE_DISABLE_BACKGROUND_TASKS", "1")
+    try:
+        for flags in (["--permission-prompts", "none"], []):   # the flag needs Claude Code ≥ 2.1.259; retry without it on an older CLI
+            try:
+                p = subprocess.run(base + flags, input=prompt, capture_output=True, text=True, cwd=tmp, env=env, timeout=timeout)
+            except FileNotFoundError:
+                raise RuntimeError(f"Claude Code CLI not found ({exe}); set CLAUDE_CLI to its path")
+            except subprocess.TimeoutExpired:
+                raise RuntimeError(f"claude -p timed out after {timeout}s")
+            if p.returncode != 0 and flags and ("unknown option" in (p.stderr or "").lower() or "unknown option" in (p.stdout or "").lower()):
+                continue
+            break
+        out = (p.stdout or "").strip()
+        try:
+            data = json.loads(out[out.find("{"):out.rfind("}") + 1]) if out else {}
+        except Exception:
+            data = {}
+        if isinstance(data, dict) and "result" in data:
+            if data.get("is_error"):
+                raise RuntimeError(f"claude -p reported an error: {str(data.get('result'))[:200]}")
+            return str(data.get("result") or "")
+        if p.returncode != 0:
+            raise RuntimeError(f"claude -p exit {p.returncode}: {(p.stderr or p.stdout or '')[:200]}")
+        return out
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)
+
+
 def soft_signals(prompt=None, keys=None):
     global SOFT_ERROR
     prompt = prompt or SOFT_PROMPT
     keys = keys or SOFT_KEYS
+    if SOFT_BACKEND == "claude-cli":
+        try:
+            text = claude_cli_text(prompt.format(today=TODAY))
+        except Exception as e:
+            SOFT_ERROR = f"Claude Code CLI check failed ({str(e)[:160]})"
+            return None, f"Claude check not run: {SOFT_ERROR}"
+        SOFT_ERROR = None
+        return parse_soft(text, keys)
     key = os.environ.get("ANTHROPIC_API_KEY")
     if not key:
         SOFT_ERROR = "no Claude key (ANTHROPIC_API_KEY not set)"
@@ -334,6 +387,10 @@ def soft_signals(prompt=None, keys=None):
         return None, f"Claude check not run: {SOFT_ERROR}"
     SOFT_ERROR = None
     text = "".join(b.get("text", "") for b in resp.get("content", []) if b.get("type") == "text")
+    return parse_soft(text, keys)
+
+
+def parse_soft(text, keys):
     try:
         data = json.loads(text[text.find("{"):text.rfind("}") + 1])
     except Exception:
