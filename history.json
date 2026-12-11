@@ -811,7 +811,7 @@
   },
   {
    "date": "2026-12-11",
-   "status": "AMBER",
+   "status": "GREEN",
    "value": 0
   }
  ],
@@ -1083,8 +1083,8 @@
   },
   {
    "date": "2026-12-11",
-   "status": "GREEN",
-   "value": 3.92
+   "status": "AMBER",
+   "value": 3.5
   }
  ],
  "t5": [
@@ -1627,7 +1627,7 @@
   },
   {
    "date": "2026-12-11",
-   "status": "AMBER",
+   "status": "GREEN",
    "value": 3.65
   }
  ],
@@ -3804,7 +3804,7 @@
   {
    "date": "2026-12-11",
    "status": "AMBER",
-   "value": 4
+   "value": 3
   }
  ],
  "m7": [
@@ -4619,7 +4619,7 @@
   },
   {
    "date": "2026-12-11",
-   "status": "RED",
+   "status": "AMBER",
    "value": 4.0
   }
  ],
@@ -6756,7 +6756,7 @@
   {
    "date": "2026-12-11",
    "status": "AMBER",
-   "value": 11.0
+   "value": 12.0
   }
  ],
  "k9": [
@@ -7290,7 +7290,7 @@
   {
    "date": "2026-12-11",
    "status": "AMBER",
-   "value": 7.5
+   "value": 11.0
   }
  ],
  "k11": [
@@ -8090,8 +8090,8 @@
   },
   {
    "date": "2026-12-11",
-   "status": "GREEN",
-   "value": -24.0
+   "status": "RED",
+   "value": 0.0
   }
  ],
  "r2": [
@@ -9692,7 +9692,7 @@
   },
   {
    "date": "2026-12-11",
-   "status": "AMBER",
+   "status": "GREEN",
    "value": null
   }
  ],
@@ -10494,7 +10494,7 @@
   {
    "date": "2026-12-11",
    "status": "AMBER",
-   "value": 0.83
+   "value": 1.2
   }
  ],
  "n2": [
@@ -11027,8 +11027,8 @@
   },
   {
    "date": "2026-12-11",
-   "status": "GREEN",
-   "value": 278.1
+   "status": "AMBER",
+   "value": 282.17
   }
  ],
  "n4": [
@@ -12095,7 +12095,7 @@
   },
   {
    "date": "2026-12-11",
-   "status": "AMBER",
+   "status": "GREEN",
    "value": 2.0
   }
  ],
@@ -12896,7 +12896,7 @@
   },
   {
    "date": "2026-12-11",
-   "status": "GREEN",
+   "status": "AMBER",
    "value": null
   }
  ],
@@ -13431,7 +13431,7 @@
   {
    "date": "2026-12-11",
    "status": "GREEN",
-   "value": 3762.0
+   "value": 3752.0
   }
  ],
  "v3": [
@@ -13697,8 +13697,8 @@
   },
   {
    "date": "2026-12-11",
-   "status": "AMBER",
-   "value": 61.2
+   "status": "GREEN",
+   "value": 70.8
   }
  ],
  "v4": [
@@ -15033,7 +15033,7 @@
   {
    "date": "2026-12-11",
    "status": "AMBER",
-   "value": 233.0
+   "value": null
   }
  ]
 }
