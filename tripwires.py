@@ -900,6 +900,8 @@ current level of any number asked for. For each key give: "status" (GREEN = calm
    is not a month-end; RED at $50bn+ or use on consecutive ordinary days. Field "srf_bn" (latest daily amount).
 2. "auction_results": recent Treasury coupon auctions and buybacks: tails, bid-to-cover, dealer share, any sign of
    dealers refusing balance sheet or bid-ask widening. RED on a failed or badly tailed auction. Field "tail_bp".
+   Take each auction's date from the article text or treasurydirect.gov, never from a URL (URL dates may be
+   day-month), and name the security (10-year, 30-year) with its date.
 3. "bank_stress": large-bank CDS moves, discount-window use, deposit flight to money funds. RED on a CDS spike or a bank
    drawing the window at size.
 4. "xccy_basis": the 3-month cross-currency basis for yen and euro against the dollar. AMBER beyond -30bp outside a
