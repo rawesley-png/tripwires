@@ -1,14 +1,14 @@
 {
  "updated": "2026-12-11",
  "readings": {
-  "overall": 0.46,
+  "overall": 0.49,
   "sc_peace": -0.82,
   "sc_war": 0.43
  },
  "bands": {
   "overall": [
-   0.46,
-   0.46
+   0.49,
+   0.49
   ],
   "sc_peace": [
    -0.82,
@@ -51,7 +51,7 @@
   "H": -0.76,
   "I": 1.61,
   "J": 5.32,
-  "K": -0.5,
+  "K": -0.12,
   "S": 2.3
  },
  "contributions": {
@@ -95,7 +95,7 @@
    "h1": -0.0354,
    "h2": 0.0,
    "h3": 0.0,
-   "h4": 0.0
+   "h4": 0.0265
   },
   "sc_peace": {
    "H": -0.0799,
@@ -207,7 +207,7 @@
   },
   "t1": {
    "value": 5,
-   "display": "5 of 6 opening tiles off green (k4, k6, k7, k8, k9)",
+   "display": "5 of 6 opening tiles off green (k4, k5, k7, k8, k9)",
    "score": -6.0,
    "asof": "2026-12-11",
    "checked": "2026-12-11",
@@ -745,9 +745,9 @@
    "evidence_asof": "2026-12-05"
   },
   "h4": {
-   "value": 1.0,
-   "display": "Fed on step one",
-   "score": 0.0,
+   "value": 0.0,
+   "display": "Fed on none of the four steps",
+   "score": 1.0,
    "asof": "2026-12-11",
    "checked": "2026-12-11",
    "stale": false,
@@ -1405,7 +1405,7 @@
    "short": "Taiwan opening",
    "kind": "mirror",
    "value": 5,
-   "display": "5 of 6 opening tiles off green (k4, k6, k7, k8, k9)",
+   "display": "5 of 6 opening tiles off green (k4, k5, k7, k8, k9)",
    "unit": "tiles",
    "score": -6.0,
    "asof": "2026-12-11",
@@ -2484,10 +2484,10 @@
    "name": "Fiscal-dominance step",
    "short": "fiscal-dominance step",
    "kind": "mirror",
-   "value": 1.0,
-   "display": "Fed on step one",
+   "value": 0.0,
+   "display": "Fed on none of the four steps",
    "unit": "step",
-   "score": 0.0,
+   "score": 1.0,
    "asof": "2026-12-11",
    "checked": "2026-12-11",
    "stale": false,
