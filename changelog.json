@@ -4412,5 +4412,236 @@
    }
   ],
   "summary": "11 status change(s), 1 gate change(s), 7 notable move(s). Balance: 1 entry."
+ },
+ {
+  "date": "2026-12-11",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The Fed's repo window",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "Fed overnight repo lending $0.0 billion on 2026-12-10; peak in the last ten sessions $22.8 billion. SRF peaked at $41.7bn on Nov 30, 2026, with consecutive daily draws of $23bn+ over Nov 27–Dec 1 (four-day total $101bn),"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "Treasury market function",
+    "old": 89.0,
+    "new": 86.0,
+    "reading": "MOVE index 86. Dec 10 $22bn 30-year re-opening tailed 1.1bp (largest since June 2026), the seventh tail in nine auctions; Dec 8 10-year tailed 4.7bp (largest since Feb), though BTC of 2.57 and dealer share of 8.1% show a"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The dollar shortage gauge",
+    "old": -25.0,
+    "new": -30.0,
+    "reading": "JPY/USD 3M FX swap points at -121 pips (Dec 8) imply a basis of approximately -30bp, recovering from -64bp at Sept 2026 quarter-end; EUR/USD 3M basis estimated near -10bp, well inside AMBER threshold."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Stablecoins",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Total stablecoin supply was $280.2bn on Dec 9 per DefiLlama/The Block, down ~5% over 30 days from ~$295bn but rebounding $2.7bn from Dec 6 trough; no major issuer depeg observed."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "2 of the three bear-market conditions are present",
+    "new": "No condition present; 2 on watch",
+    "reading": ""
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Borrowing costs have jumped",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "4.92% on 2026-12-09; 0 consecutive readings at or above 5%."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Stocks yield no more than bonds",
+    "old": 0.74,
+    "new": 0.79,
+    "reading": "Forward P/E 17.5 → earnings yield 5.71% against a 10-year at 4.92%: premium +0.79 points."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Earnings stop growing",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Next-quarter S&P 500 earnings growth estimate 29.5%; revisions up. FactSet Dec 4, 2026: S&P 500 forward 12-month P/E is 17.5, below 5-yr avg of 19.7; Q4 2026 estimated earnings growth 29.5% YoY, revised up from 27.6% at "
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "The average stock is already falling",
+    "old": 43.4,
+    "new": 49.4,
+    "reading": "S&P 500 7,047 vs 200-day 7,373 (5 closes below). 49% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.2%. As of Dec 9, 2026, 56.88% of S&P 500 stocks are above the"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Outside shock",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "0 red, 5 on watch, of five."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The Fed",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "Fed funds target (upper) 4.00%, up from 3.75% 90 days ago. FOMC voted 12-0 on Dec 9, 2026 to hike 25bps to 4.00-4.25%; dot plot shifted 2027 median to 4.6% (from 4.1%), signaling two more hikes in 2027; Chair Warsh vowed"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Interest rates keep rising",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "4.92% on 2026-12-09; 0 consecutive readings at or above 5%."
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "High-yield spread 3.65% (+0.54 pts in 60 days). OpenAI raised ~$11B in Nov 2026 at $1.25T valuation but its Q3 adjusted operating loss hit $10.9B; CoreWeave had to sweeten a $2.6B leveraged loan by up to 125bps in Jul 20"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "The stock is acting wrong",
+    "old": 132.82,
+    "new": 125.57,
+    "reading": "$126 vs 200-day average $201; 26 closes below it; -42% over 30 sessions."
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "The Fed has taken none of the four steps",
+    "new": "The Fed is on step one of four — pressure building toward step three",
+    "reading": ""
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Reserve purchases outgrow reserves",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Fed total assets $6,743 billion, +2 billion over 13 weeks; bank reserves +1 billion over the same period. As of the Nov 16–Dec 11, 2026 NY Fed schedule, the Desk is conducting ~$14 bn in neutral T-bill reinvestment purch"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "Gold against real yields",
+    "old": 3809.0,
+    "new": 3684.0,
+    "reading": "Gold $3,684 (52-week high $5,318); 30-year TIPS real yield 3.18% (+0.20 over three months)."
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "Foreign demand",
+    "old": 73.4,
+    "new": 70.8,
+    "reading": "The Nov 10, 2026 benchmark 10-year auction saw indirect bidders plunge to 61.2% — the lowest since Oct 2023 and a 19.1 pp drop from Oct's 80.3%, the biggest one-auction fall since July 2016 — signaling a possible foreign"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "The arithmetic",
+    "old": -1.01,
+    "new": -1.1,
+    "reading": "Nominal GDP growth 6.0% over the year to 2026-07-01; 10-year yield 4.92%; federal interest running at $1,329 billion a year."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Taiwan's politics",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Nov 28 2026 local elections: DPP won 8-10 of 22 posts and 48% of the popular vote vs 47% KMT+TPP combined, nearly doubling its seat count from 2022; KMT holds Taipei and New Taipei but lost Taichung, weakening its 2028 f"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "China's war chest",
+    "old": 1.46,
+    "new": 1.4,
+    "reading": "China's crude oil imports surged 24% in Nov 2026 to 12.2 million bpd (9-month high) and visible inventories rose ~27 million barrels since mid-October; total crude stockpile estimated at ~1.4 bn barrels entering 2026 (EI"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Taiwan's own clock",
+    "old": 12.0,
+    "new": 10.0,
+    "reading": "Taiwan holds approximately 8-12 days of LNG reserves and ~49 days of coal reserves as of mid-2026; Taiwan's legislature passed a $24.8 bn 8-year special defense budget in May 2026 (38% below the executive's proposal), an"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Taiwan's will",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "An Academia Sinica survey (Jan 2026, n=1,206) found 58.7% of Taiwanese willing to resist at all costs even without US military intervention; however, trust in the US has fallen from 45% in 2021 to ~34% in 2026, a continu"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Markets smell it",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Taiwan dollar +0.6% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -17.7%. Prediction markets: Will China invade Taiwan by end of 2026? 1%; Will China blockade Taiwan by December 31, 2026?? 1%; Will China inva"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Board B -0.5",
+    "text": "Balance: board B (The Taiwan theater) -0.5",
+    "reading": "Now -3.1, was -2.6."
+   }
+  ],
+  "summary": "12 status change(s), 2 gate change(s), 10 notable move(s). Balance: 1 entry."
  }
 ]
