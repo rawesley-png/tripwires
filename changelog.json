@@ -4590,5 +4590,237 @@
    }
   ],
   "summary": "10 status change(s), 2 gate change(s), 7 notable move(s)."
+ },
+ {
+  "date": "2026-12-14",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "Stage 1 of 4 — a spike: overnight rates have jumped",
+    "new": "Stage 0 of 4 — every ingredient, no event: the buffer is gone and a drain day is near",
+    "reading": ""
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "SOFR against the Fed's rate",
+    "old": "RED",
+    "new": "GREEN",
+    "reading": "SOFR 4.13% on 2026-12-11, -2 bp against the rate on reserves (4.15%); ceiling 4.25%. Worst spread in the last five sessions +1 bp."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The buffer",
+    "old": 3.0,
+    "new": 0.0,
+    "reading": "Reverse-repo balance $0 billion (peak $2,550 billion); bank reserves $2,992 billion, +1 billion over 13 weeks. Every dollar of Treasury settlement now comes straight out of reserves."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Treasury market function",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "MOVE index 88. The 30-year reopening on 2026-12-10 tailed 1.1bp with 2.57 bid-to-cover and about 8.1% dealer share, and the 10-year on 12-08 stopped 0.9bp through with 2.64 cover (tails come from one aggregator, Helious,"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Bank stress",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Discount-window primary credit $8.9 billion (week of 2026-12-09). The regional bank ETF KRE fell for 10 straight sessions to 2026-12-11, while discount-window primary credit was a modest $8.86bn on 12-09 and no current b"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The dollar shortage gauge",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "No current 3-month yen basis was found, so this AMBER marks a data gap rather than a measured breach; the only recent reading is a CME euro index of -2.56bp on 2026-11-27, which is built differently from a dealer quote."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The basis trade",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "No unwind was found and CFTC data for 2026-12-08 imply a leveraged-fund 10-year futures net short of about 2.6 million contracts, up on the week; the $0.9tn size is a Morgan Stanley estimate published 09-23, older than 3"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Stablecoins",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Total supply was $282.86bn on 2026-12-14, up 0.89% on the week after a 12-06 low of about $275bn, and no depeg was reported."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Stocks yield no more than bonds",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Forward P/E 16.6 → earnings yield 6.02% against a 10-year at 4.93%: premium +1.09 points."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The average stock is already falling",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "S&P 500 7,066 vs 200-day 7,374 (6 closes below). 51% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.4%. I found no December reading. The latest I found is 63% of"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "High-yield spread 3.76% (+0.65 pts in 60 days); VIX 26.2."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Outside shock",
+    "old": 3,
+    "new": 4,
+    "reading": "0 red, 4 on watch, of five."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The AI-cycle bell",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Not rung. Spending growth: Green; chips easier: Green."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "The Fed",
+    "old": 4.0,
+    "new": 4.25,
+    "reading": "Fed funds target (upper) 4.25%, up from 3.75% 90 days ago. On 9 Dec 2026 the Fed raised rates 25bp on a unanimous 12-0 vote, to a 4.00–4.25% target range and 4.15% on reserve balances. Chair Warsh said inflation 'remaine"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Chips are getting easier to get",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. Late-2026 on-demand readings are about $4.20/hr for an H100 SXM and $8.19/hr for a B200 (Uvik index, 7 Oct). Silicon Data had the B200"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "Lenders are getting nervous",
+    "old": 3.65,
+    "new": 3.76,
+    "reading": "High-yield spread 3.76% (+0.65 pts in 60 days). I found no delayed, downsized or cancelled round or contract in the last 30 days. The latest items are CoreWeave's multi-year Anthropic compute deal and its Meta deal, fund"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "A stated ceiling",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "I found no Fed mention of yield caps, yield-curve control or unlimited purchases in the last 30 days; excerpts of the Oct 27-28 minutes show a few participants distinguishing market-functioning purchases from policy acco"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Foreign demand",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "The latest TIC data (September) show foreign official Treasury holdings down to $3,674.7 billion from $3,755.6 billion and China at $563.9 billion, although indirect bidders took 70.8% of the Dec 10 30-year auction (68.1"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "The Fed's own position",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "The deferred asset was $229.6 billion on Dec 9, slightly smaller than $230.8 billion on Nov 18, and I found no new legislation aimed at the Fed, leadership change or political campaign over its losses in the last 30 days"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "No invasion condition present; 3 on watch",
+    "new": "No invasion condition present; 1 on watch",
+    "reading": ""
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Beijing's language",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Xi's Nov 12 speech (just outside the 30-day window) kept 'peaceful reunification', and I found no new timeline, Anti-Secession Law invocation or new designation list, though the Taiwan Affairs Office attacked Lai on Dec "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "The substitution race",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "A SMIC co-founder said around Dec 13 that China trails TSMC by five to six years and I found no EUV breakthrough, while Trump said on about Dec 10 that the trade truce expiring Jan 10, 2027 will be extended (no new date "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Taiwan's own clock",
+    "old": 12.0,
+    "new": 11.0,
+    "reading": "Taiwan's 2027 defense budget cleared first-round committee review on Dec 3 with over NT$21.45bn frozen and 59 items unresolved, the special budget stays cut to NT$780bn, and the LNG figure of 11 days is the 2026 legal mi"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Taiwan's will",
+    "old": 60.0,
+    "new": 66.0,
+    "reading": "A poll fielded Oct 31 to Nov 3 for pro-independence groups found about two-thirds willing to defend Taiwan (approximate and sponsor-linked), while the amber rests on older distrust data, an April poll in which 57% doubte"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "From drills to inspections",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "I found no boarding, inspection or quarantine of Taiwan-bound shipping, and PLA sorties totaled 178 from Nov 15 to Dec 14 (5.9 a day), down from 321 in the previous 30 days, after an unannounced 100-plus-ship deployment "
+   }
+  ],
+  "summary": "17 status change(s), 2 gate change(s), 6 notable move(s)."
  }
 ]
