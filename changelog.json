@@ -5266,5 +5266,173 @@
    }
   ],
   "summary": "12 status change(s), 3 gate change(s), 6 notable move(s). Balance: 1 entry."
+ },
+ {
+  "date": "2026-12-17",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "SOFR against the Fed's rate",
+    "old": 5.0,
+    "new": 3.0,
+    "reading": "SOFR 4.18% on 2026-12-16, +3 bp against the rate on reserves (4.15%); ceiling 4.25%. Worst spread in the last five sessions +5 bp."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Treasury market function",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "MOVE index 87. Auctions cleared normally (30-year on Dec 10 tailed 1.1bp with 2.57 cover and 8.1% dealer share; 10-year on Dec 8 stopped 0.9bp through), but the Dec 2 buyback drew a record $75.8bn of offers against a $6b"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The basis trade",
+    "old": 1.2,
+    "new": 0.9,
+    "reading": "My rough proxy from the CFTC report labelled as of Dec 14 puts leveraged funds' Treasury futures at about $1.14tn gross short and $0.86tn net short in face value, which is not a direct measure of the basis trade; I found"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Stablecoins",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Total supply was $282.9bn on Dec 14, up 0.9% on the week (trackers differ, with some near $273bn to $281bn), and I found no report of a large issuer losing its peg."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Stocks yield no more than bonds",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Forward P/E 16.6 → earnings yield 6.02% against a 10-year at 4.84%: premium +1.18 points."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The Fed",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Fed funds target (upper) 4.25%, up from 4.00% 90 days ago. The Fed raised rates 25bp to 4.00%-4.25% on December 9 in a 12-0 vote with projections pointing to more hikes in 2027, and markets on December 16 put about 80% o"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "Chips are getting easier to get",
+    "old": 3.92,
+    "new": 3.19,
+    "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. Silicon Data's neo-cloud indexes (not an on-demand median) stood at $3.19 for H100 and $7.55 for B200 on December 16, up about 21% and"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "High-yield spread 3.91% (+0.60 pts in 60 days). Lenders are more cautious, with STT GDC's $2.4B data-center loan deadline pushed from December 4 to 18, Nscale's Anthropic-linked Monarch campus reported paused on December"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "The stock is acting wrong",
+    "old": 119.22,
+    "new": 123.28,
+    "reading": "$123 vs 200-day average $199; 30 closes below it; -40% over 30 sessions."
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Oil",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Brent $83 on 2026-12-15."
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Foreign demand",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Foreigners were net sellers of $13.3bn of Treasuries in October and China's holdings fell to $558.7bn (data released about Dec 15), although indirect bidders took 73.4% of the Dec 8 10-year and 70.8% of the Dec 10 30-yea"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "The Fed's own position",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "The Fed's deferred asset was about $229.6bn on Dec 9, 2026, and I found no new legislation, leadership change or political attack aimed at its losses in the last 30 days."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "The substitution race",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "The December 15, 2026 dinner left the truce and rare-earth pause, which expire January 10, 2027, without a written extension; the amber reflects that deadline and the large U.S. magnet gap rather than a Chinese chip brea"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Taiwan's will",
+    "old": 58.7,
+    "new": 66.4,
+    "reading": "A poll taken October 31 to November 3, 2026 for pro-independence groups found 66.4% willing to bear risks to defend Taiwan, but trust in the U.S. as credible was about 34% in Academia Sinica's March 2026 data, down from "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "From drills to inspections",
+    "old": 9.8,
+    "new": 7.2,
+    "reading": "I found no boarding, inspection or quarantine, but China Coast Guard patrols east of Taiwan on November 30 and December 9, 2026 and incursions at Pratas and Kinmen continued the pressure, while PLA sorties fell 30% to 21"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Mobilization signs",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "A PLA drill at Dacheng Bay first seen November 1, 2026 linked civilian vessels into a roughly 800-metre landing bridge, a preparatory step, and I found no reports of blood drives, hoarding orders, leave cancellations or "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Markets smell it",
+    "old": 7.5,
+    "new": 6.5,
+    "reading": "Taiwan dollar +0.6% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -27.3%. Prediction markets: Will China invade Taiwan by end of 2026? 0%; Will China blockade Taiwan by December 31, 2026?? 0%; Will China inva"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Board B -0.5",
+    "text": "Balance: board B (The Taiwan theater) -0.5",
+    "reading": "Now -3.1, was -2.6."
+   }
+  ],
+  "summary": "10 status change(s), 0 gate change(s), 7 notable move(s). Balance: 1 entry."
  }
 ]
