@@ -5434,5 +5434,201 @@
    }
   ],
   "summary": "10 status change(s), 0 gate change(s), 7 notable move(s). Balance: 1 entry."
+ },
+ {
+  "date": "2026-12-18",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "SOFR against the Fed's rate",
+    "old": 3.0,
+    "new": 2.0,
+    "reading": "SOFR 4.17% on 2026-12-17, +2 bp against the rate on reserves (4.15%); ceiling 4.25%. Worst spread in the last five sessions +5 bp."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The buffer",
+    "old": 10.0,
+    "new": 20.0,
+    "reading": "Reverse-repo balance $20 billion (peak $2,550 billion); bank reserves $2,996 billion, -18 billion over 13 weeks. Every dollar of Treasury settlement now comes straight out of reserves."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Treasury market function",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "MOVE index 88. The $22bn 30-year bond reopening on Dec 10, 2026 tailed 1.1bp with a 2.57 bid-to-cover (prior auction: 0.4bp tail, 2.36x); the 10-year note had a 2.64 bid-to-cover and 73.4% indirect share, but sources con"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The basis trade",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Estimates run from about $0.8tn (Fed note of June 2026, Sept 2025 data) to about $1.2tn (Morgan Stanley, with leveraged positions reportedly down about a fifth this year), and OFR put hedge funds' long cash Treasury hold"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Private credit",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "A Nov 24, 2026 commentary says investors still cannot get out of non-traded private-credit funds, and Q1 2026 redemption requests at the 12 largest non-traded BDCs averaged 12.1% against a typical 5% gating threshold; I "
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Stocks yield no more than bonds",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Forward P/E 17.7 → earnings yield 5.65% against a 10-year at 4.90%: premium +0.75 points."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The average stock is already falling",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "S&P 500 7,197 vs 200-day 7,377 (10 closes below). 53% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.4%. The share of S&P 500 stocks above their 200-day average "
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Outside shock",
+    "old": 4,
+    "new": 2,
+    "reading": "0 red, 2 on watch, of five."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The Fed",
+    "old": "RED",
+    "new": "AMBER",
+    "reading": "Fed funds target (upper) 4.25%, up from 4.00% 90 days ago. On Dec 9 the Fed raised rates 25bp to 4.00-4.25% on a unanimous 12-0 vote, its second hike this year, and the median dot projects 4.6% at end-2027, implying abou"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "Chips are getting easier to get",
+    "old": 3.19,
+    "new": 4.2,
+    "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. The latest median on-demand index reading I found (October) was $4.20/hr for the H100 and $8.19/hr for the B200, and a Silicon Data B2"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "High-yield spread 3.89% (+0.58 pts in 60 days). CoreWeave announced more than $9.5B of new capital on Dec 7 and closed a $4.3B investment-grade delayed-draw term loan on Dec 14, so financing is flowing. I found no delaye"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "The stock is acting wrong",
+    "old": 123.28,
+    "new": 137.77,
+    "reading": "$138 vs 200-day average $199; 31 closes below it; -31% over 30 sessions."
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "The Fed has taken none of the four steps",
+    "new": "The Fed is on step one of four — pressure building toward step three",
+    "reading": ""
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Reserve purchases outgrow reserves",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Fed total assets $6,750 billion, +3 billion over 13 weeks; bank reserves -18 billion over the same period. On 2026-12-11 the NY Fed restarted reserve management purchases of Treasury bills, about $10bn from Dec 14 to Jan"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Foreign demand",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "The Nov 10 10-year auction tailed, with the indirect share at about 61% against 80.3% in October, the largest drop between 10-year auctions since 2016. The Nov 25 7-year auction also tailed, with indirect bidders at 58.2"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "The arithmetic",
+    "old": -1.18,
+    "new": -1.12,
+    "reading": "Nominal GDP growth 6.0% over the year to 2026-07-01; 10-year yield 4.90%; federal interest running at $1,329 billion a year."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "PLA readiness",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "The Zhang Youxia and Liu Zhenli purge in Jan 2026 left the Central Military Commission with two members, which acts as a brake. Against that, ISW/AEI judges the PLA is preparing to use civilian vessels in an amphibious i"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "China's war chest",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "My searches found no December 2026 data on China's crude or grain stockpiles, gold buying or Treasury selling, so I rate this GREEN by default with no supporting evidence."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Taiwan's own clock",
+    "old": 11.0,
+    "new": 12.0,
+    "reading": "Taiwan's legal LNG minimum is 11 days, with stocks reported at about 12 to 14 days and a plan to raise the minimum to 14. The legislature passed a scaled-back special defense budget of TWD780bn (about US$24.8bn) on 8 May"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Taiwan's will",
+    "old": 66.4,
+    "new": 41.0,
+    "reading": "One poll reported by SCMP had 40.8% willing to give their lives to defend Taiwan and 52.2% unwilling, but I could not date it. Other surveys show 74-81% saying they would fight, and a spring 2026 poll showed deep doubts "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "From drills to inspections",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Taiwan's military said on 2 Dec 2026 it saw no sign of large PLA drills, after new China Coast Guard patrols east of Taiwan. There were 203 ADIZ incursions in Nov, and PLA aircraft sorties from 1 Jan to 12 Dec 2026 total"
+   }
+  ],
+  "summary": "12 status change(s), 1 gate change(s), 8 notable move(s)."
  }
 ]
