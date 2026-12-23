@@ -5630,5 +5630,254 @@
    }
   ],
   "summary": "12 status change(s), 1 gate change(s), 8 notable move(s)."
+ },
+ {
+  "date": "2026-12-23",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "The buffer",
+    "old": 20.0,
+    "new": 0.0,
+    "reading": "Reverse-repo balance $0 billion (peak $2,550 billion); bank reserves $2,996 billion, -18 billion over 13 weeks. Every dollar of Treasury settlement now comes straight out of reserves."
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "value",
+    "name": "Treasury market function",
+    "old": 88.0,
+    "new": 84.0,
+    "reading": "MOVE index 84. The 10-year note sold Dec 8, 2026 with bid-to-cover 2.64 (previous 2.46) and a high yield of 4.977%, against a when-issued yield of 4.982%. The 30-year bond reopening sold Dec 10, 2026 with a 1.1bp tail an"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The basis trade",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Hedge funds' cash Treasury holdings hit a record of about $2.0tn (7% of marketable debt) per the OFR in August 2026. Morgan Stanley estimates leveraged basis positions fell to about $900bn from roughly $1.26tn at the sta"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Private credit",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Redemption requests at the 10 largest non-traded BDCs averaged 13% of net assets in Q1 2026 and 14% in Q2, far above the 5% gating threshold, and seven large funds capped withdrawals at 5% earlier in 2026. A Nov 24, 2026"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "No condition present; 2 on watch",
+    "new": "One of the three bear-market conditions is present, 1 on watch",
+    "reading": ""
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Borrowing costs have jumped",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "5.02% on 2026-12-21; 1 consecutive readings at or above 5%."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Stocks yield no more than bonds",
+    "old": 0.75,
+    "new": 0.9,
+    "reading": "Forward P/E 16.9 → earnings yield 5.92% against a 10-year at 5.02%: premium +0.90 points."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "The average stock is already falling",
+    "old": 53.0,
+    "new": 47.0,
+    "reading": "S&P 500 7,343 vs 200-day 7,385 (13 closes below). 47% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.5%. On Dec 2, 2026 the S&P 500 closed back above its 200-day"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "High-yield spread 3.57% (+0.17 pts in 60 days); VIX 17.4."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The AI-cycle bell",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Half-lit. Spending growth: Amber; chips easier: Green."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "The Fed",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Fed funds target (upper) 4.25%, up from 4.00% 90 days ago. On Dec 9, 2026 the FOMC hiked 25bp to 4.00-4.25% on a 12-0 vote, and the median dot implies about 50bp more hikes in 2027. Warsh's guidance leans toward further "
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Spending growth is slowing",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Trailing-year capex growth: Microsoft +97% (was +80%); Amazon +79% (was +61%); Alphabet +105% (was +98%); Meta +66% (was +71%). Latest guidance I found is from the Q2 round (about Aug 3, 2026): Amazon ~$220B and Meta $13"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "Chips are getting easier to get",
+    "old": 4.2,
+    "new": 3.97,
+    "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. Dec 1, 2026 median on-demand list prices were $3.97/hr for H100 SXM (46 providers) and $7.99/hr for B200 (32 providers). H100 rents ro"
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Interest rates keep rising",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "5.02% on 2026-12-21; 1 consecutive readings at or above 5%."
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "status",
+    "name": "Lenders are getting nervous",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "High-yield spread 3.57% (+0.17 pts in 60 days). A Dec 16, 2026 roundup says OpenAI has closed only $11B of a round of up to $20B, headlined 'OpenAI Round Stalls', and that Anthropic is seeking a ~$17B chip loan with an N"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "The Fed is on step one of four — pressure building toward step three",
+    "new": "The Fed has taken none of the four steps",
+    "reading": ""
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Reserve purchases outgrow reserves",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Fed total assets $6,750 billion, +3 billion over 13 weeks; bank reserves -18 billion over the same period. On 2026-12-11 the New York Fed said it would restart reserve-management Treasury bill purchases of about $10bn fo"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Foreign demand",
+    "old": "RED",
+    "new": "GREEN",
+    "reading": "The 2026-12-08 10-year auction had indirect bidders at 73.4%, against 61.2% at the prior auction, and the 12-10 30-year auction had 70.8%, against an average of about 68.4%. Foreign-linked buyers took their smallest shar"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "value",
+    "name": "The arithmetic",
+    "old": -1.12,
+    "new": -1.03,
+    "reading": "Nominal GDP growth 6.1% over the year to 2026-07-01; 10-year yield 5.02%; federal interest running at $1,329 billion a year."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "No invasion condition present; 2 on watch",
+    "new": "No invasion condition present; 3 on watch",
+    "reading": ""
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Beijing's language",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "The China Coast Guard ran a new round of 'law enforcement patrols' east of Taiwan on 1 Dec 2026, after the elections. I found no dated report that Beijing dropped 'peaceful reunification', invoked the Anti-Secession Law "
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "PLA readiness",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Zhang Youxia and Liu Zhenli were removed in Jan 2026, after He Weidong in Oct 2025. Only Xi and Zhang Shengmin were left on the CMC, and a PLA Daily commentary called 2026 the 'year of decisive battle' against graft. The"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Taiwan's will",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "I found no new poll on willingness to resist or trust in the U.S. in the last 30 days. No change is assumed, and the figure is unknown."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "From drills to inspections",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "On 22 Dec 2026 Taiwan's MND reported PLA sorties, with 11 of 14 aircraft crossing the median line or entering the ADIZ during joint air-sea training; one aggregator source. The China Coast Guard ran east-of-Taiwan patrol"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Mobilization signs",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "I found no report in the last 30 days of RO-RO requisitions, reserve call-ups, leave cancellations, evacuation advisories or sanctions-proofing steps."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "value",
+    "name": "Markets smell it",
+    "old": 6.5,
+    "new": 7.5,
+    "reading": "Taiwan dollar +0.6% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -31.9%. Prediction markets: Will China invade Taiwan by end of 2026? 0%; Will China blockade Taiwan by December 31, 2026?? 0%; Will China inva"
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Board B +0.9",
+    "text": "Balance: board B (The Taiwan theater) +0.9",
+    "reading": "Now -2.2, was -3.1."
+   }
+  ],
+  "summary": "16 status change(s), 3 gate change(s), 7 notable move(s). Balance: 1 entry."
  }
 ]
