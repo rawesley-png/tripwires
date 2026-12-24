@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "soft_checked": true,
  "site_url": "https://rawesley-png.github.io/tripwires/",
  "boards": [
@@ -7,7 +7,7 @@
    "key": "plumbing",
    "label": "Plumbing",
    "title": "Plumbing tripwires",
-   "summary": "2 tripped, 6 on watch, of 15. Stage 0 of 4 — the buffer is gone; no drain day near, no event.",
+   "summary": "1 tripped, 9 on watch, of 15. Stage 0 of 4 — the buffer is gone; no drain day near, no event.",
    "gate": {
     "kind": "stages",
     "rung": false,
@@ -72,13 +72,13 @@
      "question": "Is overnight cash costing more than the Fed pays banks to hold it?",
      "trip": "Red at +25 basis points over the rate on reserves outside a month-end, or SOFR above the Fed's standing-repo ceiling on any day. A spike that does not come back down the next day is the real thing.",
      "status": "GREEN",
-     "reading": "SOFR 4.17% on 2026-12-22, +2 bp against the rate on reserves (4.15%); ceiling 4.25%. Worst spread in the last five sessions +3 bp.",
+     "reading": "SOFR 4.19% on 2026-12-23, +4 bp against the rate on reserves (4.15%); ceiling 4.25%. Worst spread in the last five sessions +4 bp.",
      "evidence": "September 2019: 2% to 8% in a morning, the day after a tax date and a Treasury settlement drained cash together.",
      "source": "FRED: SOFR, IORB, DFEDTARU",
-     "value": 2.0,
+     "value": 4.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -374,6 +374,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 2.0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 4.0
       }
      ]
     },
@@ -386,13 +391,13 @@
      "question": "Are banks borrowing from the Fed because private lenders won't lend?",
      "trip": "Red at $50 billion or more, or any sustained use on ordinary days. Amber at $10 billion on a day that isn't month-end.",
      "status": "AMBER",
-     "reading": "Fed overnight repo lending $0.0 billion on 2026-12-22; peak in the last ten sessions $0.0 billion. Banks drew about $64.8bn from the Fed's standing repo facility across Nov 27 and Nov 30, 2026, the largest two-day draw since the end of 2025. That was a month-end, so it doesn't meet the RED test. I found no December daily figures, and year-end (Dec 31) is the next test.",
+     "reading": "Fed overnight repo lending $0.0 billion on 2026-12-23; peak in the last ten sessions $0.0 billion. The Fed's standing repo facility took $41.7bn on one early-December day (the largest of 2026) after $23.2bn the prior Friday, but sources disagree on the exact dates and whether they were month-end. Usage was back near zero by Dec 8-9, and I found no Fed SRF data for Dec 18-24.",
      "evidence": "The window is a ceiling only if banks will use it; stigma has kept it under-used, which is why spikes get past it.",
      "source": "FRED: RPONTSYD; web check",
      "value": 0.0,
      "subs": null,
-     "url": "https://247wallst.com/investing/2026/12/01/banks-just-pulled-65-billion-from-the-feds-standing-repo-facility-in-2-days/",
-     "checked": "2026-12-23",
+     "url": "https://fattail.ai/standing-repo-facility-417bn-largest-2026/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -688,6 +693,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 0.0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 0.0
       }
      ]
     },
@@ -700,13 +710,13 @@
      "question": "Is there spare cash left to absorb a shock?",
      "trip": "This lamp is the standing condition, not the event. It stays red while the reverse-repo buffer is gone, until the Fed's balance sheet is growing with the economy on purpose or the repo window is open to everyone.",
      "status": "RED",
-     "reading": "Reverse-repo balance $0 billion (peak $2,550 billion); bank reserves $2,996 billion, -18 billion over 13 weeks. Every dollar of Treasury settlement now comes straight out of reserves.",
+     "reading": "Reverse-repo balance $1 billion (peak $2,550 billion); bank reserves $2,996 billion, -18 billion over 13 weeks. Every dollar of Treasury settlement now comes straight out of reserves.",
      "evidence": "Nobody knows where scarcity begins; the Fed found it by accident in 2019.",
      "source": "FRED: RRPONTSYD, WRESBAL",
-     "value": 0.0,
+     "value": 1.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -1002,6 +1012,11 @@
        "date": "2026-12-23",
        "status": "RED",
        "value": 0.0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "RED",
+       "value": 1.0
       }
      ]
     },
@@ -1014,13 +1029,13 @@
      "question": "Is a day coming when cash leaves the banks all at once?",
      "trip": "Amber inside five business days of a quarter-end, month-end settlement, or tax date; the lamp is a calendar, not a reading. Red only in combination with the SOFR or window tiles.",
      "status": "GREEN",
-     "reading": "Next drain: Thursday Dec 31 (quarter-end), 8 days away. Upcoming: Dec 31 (quarter-end); Jan 15 (mid-month coupon settlement); Jan 31 (month-end settlement); Feb 15 (mid-month coupon settlement).",
+     "reading": "Next drain: Thursday Dec 31 (quarter-end), 7 days away. Upcoming: Dec 31 (quarter-end); Jan 15 (mid-month coupon settlement); Jan 31 (month-end settlement); Feb 15 (mid-month coupon settlement).",
      "evidence": "2019's spike and every quarter-end pop since late 2025 landed on these dates. Seizures do not happen on a random Tuesday.",
      "source": "Treasury settlement and tax calendars",
-     "value": 8,
+     "value": 7,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -1316,6 +1331,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 8
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 7
       }
      ]
     },
@@ -1327,14 +1347,14 @@
      "name": "Treasury market function",
      "question": "Can the basis trade be unwound without breaking the market?",
      "trip": "Red on a failed or badly tailed coupon auction, dealers refusing balance sheet, bond volatility (MOVE) above 140, or bid-ask spreads widening the way they did in March 2020. Amber with MOVE above 100.",
-     "status": "GREEN",
-     "reading": "MOVE index 84. The 10-year note sold Dec 8, 2026 with bid-to-cover 2.64 (previous 2.46) and a high yield of 4.977%, against a when-issued yield of 4.982%. The 30-year bond reopening sold Dec 10, 2026 with a 1.1bp tail and bid-to-cover 2.57, which is average. Neither auction was a fail or a bad tail. I found no dealer share or buyback data.",
+     "status": "AMBER",
+     "reading": "MOVE index 84. The $22bn 30-year bond reopening on Dec 10, 2026 cleared at 5.300% with a 2.57 bid-to-cover and an 8.1% dealer share, but tailed 1.1bp, the largest tail since June. The 10-year note on Dec 8 stopped through at 4.977% with a 2.64 bid-to-cover and 4.0% to dealers, and the 20-year on Dec 22 cleared at 5.440% with a 2.80 bid-to-cover and a 0.1bp tail. These come from secondary sources and I did not check them against treasurydirect.gov.",
      "evidence": "March 2020: repo tightened, the basis trade could not roll, Treasuries were dumped, and the Fed bought $75 billion a day. Ten days start to finish.",
      "source": "Yahoo Finance ^MOVE; auction results via web check",
      "value": 84.0,
      "subs": null,
-     "url": "https://www.newsquawk.com/headlines/us-sells-usd-22bln-of-30-year-bonds-tail-11bps",
-     "checked": "2026-12-23",
+     "url": "https://www.tokenpost.com/news/investing/72879",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -1630,6 +1650,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 84.0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 84.0
       }
      ]
     },
@@ -1641,14 +1666,14 @@
      "name": "Bank stress",
      "question": "Are the lenders worried about each other?",
      "trip": "Red on a spike in a large bank's default-insurance cost or discount-window borrowing above $50 billion. Amber above $10 billion, or if uninsured deposits start moving to money funds again.",
-     "status": "GREEN",
-     "reading": "Discount-window primary credit $8.9 billion (week of 2026-12-16). I found no reports of bank CDS spikes or sizeable discount-window borrowing in the last 30 days. The Fed's Nov 2026 Financial Stability Report puts money-market-fund assets at about $7.9tn, and its Dec 15, 2026 FEDS Note says large banks' short-term wholesale funding has become less risky. This is an absence of evidence rather than a confirmed calm.",
+     "status": "AMBER",
+     "reading": "Discount-window primary credit $8.9 billion (week of 2026-12-16). I found no December 2026 data on bank CDS, discount-window borrowing or money-fund inflows. The only discount-window datapoint is the primary credit rate of 4.25% (Fed H.15, Dec 16-22), which says nothing about use.",
      "evidence": "March 2023: $42 billion left one bank in a day through an app. The next run will be as fast.",
      "source": "FRED: WLCFLPCL; bank CDS via web check",
      "value": 8.9,
      "subs": null,
-     "url": "https://www.federalreserve.gov/publications/2026-november-financial-stability-report-funding-risks.htm",
-     "checked": "2026-12-23",
+     "url": "https://www.federalreserve.gov/releases/h15/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -1944,6 +1969,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 8.9
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 8.9
       }
      ]
     },
@@ -1956,13 +1986,13 @@
      "question": "Are foreigners paying extra to borrow dollars through swaps?",
      "trip": "Amber past -30 basis points outside a quarter-end; red at -60 and beyond, the dealers refusing to extend balance sheet. March 2020 reached -150 on the yen.",
      "status": "AMBER",
-     "reading": "I could not find a published 3-month yen or euro basis level for December 2026, so status is a judgement and the AMBER reflects that gap. Spot USD/JPY was about 161.4 on Dec 14, 2026 per the BOJ, and a stronger dollar tends to go with a wider basis. Check Bloomberg or Refinitiv for the actual quote.",
+     "reading": "I found no published 3-month yen or euro cross-currency basis for December 2026. USD/JPY was about 161.9 on Dec 24, which is context only and not a measure of the basis.",
      "evidence": "When the swap market seizes, foreign holders do not default — they sell Treasuries. An offshore funding problem becomes a Treasury problem in the same week.",
      "source": "Cross-currency basis via web check",
      "value": null,
      "subs": null,
-     "url": "https://www.boj.or.jp/en/statistics/market/forex/fxdaily/fxlist/fx261214.pdf",
-     "checked": "2026-12-23",
+     "url": "https://tradingeconomics.com/japan/currency",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -2258,6 +2288,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -2276,7 +2311,7 @@
      "value": 0.1,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -2572,6 +2607,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 0.1
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 0.1
       }
      ]
     },
@@ -2584,13 +2624,13 @@
      "question": "Is the largest source of swapped dollars being pulled home?",
      "trip": "Red on a yen move of more than 5% in a week against the dollar, or a surprise Bank of Japan hike. Amber at 3%, or while the hiking cycle runs.",
      "status": "AMBER",
-     "reading": "Yen 161.9 per dollar, +0.1% on the week (negative = yen surging). On Dec 18, 2026 the BOJ raised its policy rate 25bp to 1.5%, the highest since 1995, in a 7-2 vote; this was the expected move, not a surprise. USD/JPY stayed weak near 161, so there is no sign of a yen carry-trade unwind or a 5% weekly yen move. The next meeting is Jan 21-22, 2027.",
+     "reading": "Yen 161.9 per dollar, -0.1% on the week (negative = yen surging). The BoJ raised its policy rate 25bp to 1.5% on Dec 18, 2026 (7-2 vote, highest since 1995), as expected. USD/JPY stayed near 161 afterward, so there was no surprise hike or 5% weekly yen move.",
      "evidence": "August 2024: the yen jumped and U.S. stocks fell 8% in three days on no American news.",
      "source": "Yahoo Finance JPY=X; BoJ via web check",
      "value": 161.9,
      "subs": null,
-     "url": "https://babypips.com/news/headline-boj-hiked-150-ueda-mum-future-tightening-2026-12-18",
-     "checked": "2026-12-23",
+     "url": "https://www.upi.com/Top_News/World-News/2026/12/18/japan-Bank-of-Japan-interest-rates/1411797623571/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -2886,6 +2926,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 161.9
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 161.9
       }
      ]
     },
@@ -2898,13 +2943,13 @@
      "question": "How much of the Treasury market is held on overnight money?",
      "trip": "Red when the trade unwinds — Treasury selling into a falling market with the futures basis blowing out. Amber standing while it exceeds $1 trillion.",
      "status": "AMBER",
-     "reading": "Hedge funds' cash Treasury holdings hit a record of about $2.0tn (7% of marketable debt) per the OFR in August 2026. Morgan Stanley estimates leveraged basis positions fell to about $900bn from roughly $1.26tn at the start of 2026, which is a scale-back and not a stress unwind. Estimates range from $0.8tn to $1.2tn depending on method, and the OFR and Morgan Stanley items are older than 30 days, so the size is the latest I could find.",
+     "reading": "Morgan Stanley estimates the hedge-fund Treasury basis trade has shrunk about 20% this year to roughly $1.2tn. That would be an orderly pullback, not a disorderly unwind, but the source is secondary and I found no December-dated OFR or CFTC figure. A June 2026 Fed note put it at about $830bn in Sept 2025.",
      "evidence": "Central clearing (December for cash trades, June 2027 for repo) will force margin on the trade, capping its leverage — safer after, riskier during the changeover.",
      "source": "OFR; CFTC via web check",
-     "value": 0.9,
+     "value": 1.2,
      "subs": null,
-     "url": "https://hedgeweek.com/news/hedge-funds-scale-back-treasury-basis-trade-as-arbitrage-gaps-narrow",
-     "checked": "2026-12-23",
+     "url": "https://thecompanychronicle.com/story/hedge-funds-treasury-basis-trade-shrinks-20-percent-1-2-trillion-who-buys-treasuries",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -3200,6 +3245,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 0.9
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 1.2
       }
      ]
     },
@@ -3212,13 +3262,13 @@
      "question": "Will the plumbing survive its own repair?",
      "trip": "Red on a delay announced under pressure, a clearing-house margin call that cascades, or dealers dropping smaller counterparties in the run-up. Green once both deadlines have passed cleanly.",
      "status": "AMBER",
-     "reading": "I found no December 2026 reports of delays, margin changes or dealers dropping counterparties. The SEC's implementation page lists approval of a FICC rule on trade submission dated Nov 25, 2026, which I could not verify. The cash-trade deadline and the June 2027 repo deadline are not confirmed in my sources.",
+     "reading": "Compliance dates are unchanged: Dec 31, 2026 for cash trades and June 30, 2027 for repo. I found no new delay, though the deadline is a week away. CME Securities Clearing was targeting a Dec 7, 2026 cash-clearing go-live pending approvals, and I could not confirm that it went live.",
      "evidence": "The clearing house becomes the too-big-to-fail node: 2020 and the 2022 nickel blowup showed what a margin spiral looks like.",
      "source": "SEC; FICC via web check",
      "value": null,
      "subs": null,
-     "url": "https://www.sec.gov/securities-topics/treasury-clearing-implementation",
-     "checked": "2026-12-23",
+     "url": "https://business.bofa.com/en-us/content/ust-and-repo-clearing.html",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -3512,6 +3562,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": null
       }
@@ -3526,13 +3581,13 @@
      "question": "How large is the new money-fund lookalike with no backstop?",
      "trip": "Red on a large issuer trading below par for more than a day, or total supply falling 10% in a week. Amber standing.",
      "status": "GREEN",
-     "reading": "Total stablecoin supply was $282.86bn on Dec 14, 2026, up 0.89% on the week and up $2.49bn. That is still about 10% below the May 17, 2026 peak of $313.8bn. I found no issuer depeg in the last 30 days.",
+     "reading": "Total stablecoin supply was about $277.1bn on Dec 24, 2026 (DefiLlama), down about 0.5% over 7 days and 0.9% over 30 days, and about 12% below the May 17 peak of $314.4bn. I found no report of a depeg.",
      "evidence": "2022's Terra collapse and 2023's USDC break were the rehearsals, at a tenth of today's size.",
      "source": "Issuer attestations via web check",
-     "value": 282.86,
+     "value": 277.1,
      "subs": null,
-     "url": "https://stablecoininsider.org/stablecoin-supply-snapshot-2026-12-14/",
-     "checked": "2026-12-23",
+     "url": "https://defillama.com/stablecoins",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -3828,6 +3883,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 282.86
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 277.1
       }
      ]
     },
@@ -3839,14 +3899,14 @@
      "name": "Private credit",
      "question": "Has the newest shadow bank closed its doors?",
      "trip": "Standing red while large funds gate redemptions; green after a full quarter of redemptions met in full.",
-     "status": "RED",
-     "reading": "Redemption requests at the 10 largest non-traded BDCs averaged 13% of net assets in Q1 2026 and 14% in Q2, far above the 5% gating threshold, and seven large funds capped withdrawals at 5% earlier in 2026. A Nov 24, 2026 commentary says investors still can't get out. I found no December gating news or current median discount; the latest figure is a 20.4% median discount as of Apr 24, 2026.",
+     "status": "AMBER",
+     "reading": "I found no December 2026 reports on gating or BDC discounts. The latest data are from the first half of 2026: redemption requests at the 12 largest non-traded BDCs averaged 12.1% against a 5% cap in Q1, with only 53.4% honoured. Listed BDCs traded at roughly a 15-26% discount to NAV in March-April. Whether large funds are still gating is unconfirmed (RED if they are), and the sources are mostly blogs.",
      "evidence": "About $2 trillion of bank lending done outside banks, funded by insurers and bank credit lines, with no window. The decision lives on Standing Orders.",
      "source": "Fund filings via web check",
      "value": null,
      "subs": null,
-     "url": "https://www.advisorperspectives.com/commentaries/2026/11/24/private-credit-redemptions-why-investors-still-cant-get-out",
-     "checked": "2026-12-23",
+     "url": "https://www.tigzig.com/post/private-credit-bdc-stress-regulators-jun2026",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -4141,6 +4201,11 @@
       {
        "date": "2026-12-23",
        "status": "RED",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
        "value": null
       }
      ]
@@ -4154,13 +4219,13 @@
      "question": "Has the seizure reached the markets — Treasuries and stocks falling together, the dollar jumping?",
      "trip": "Red when 10-year Treasury prices and the S&P 500 fall together for three sessions with the dollar index up. Amber on the first such day.",
      "status": "GREEN",
-     "reading": "Current streak of sessions with yields up, stocks down and the dollar up: 0. 10-year 5.02% on 2026-12-21.",
+     "reading": "Current streak of sessions with yields up, stocks down and the dollar up: 0. 10-year 5.02% on 2026-12-22.",
      "evidence": "In 2019 the spike never left the repo desks; the Fed lent within 48 hours. In 2020 it reached the Treasury market in ten days and every margin call in the world landed the same week.",
      "source": "FRED: DGS10, DTWEXBGS; Yahoo SPY",
      "value": 0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -4454,6 +4519,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "GREEN",
+       "value": 0
+      },
+      {
+       "date": "2026-12-24",
        "status": "GREEN",
        "value": 0
       }
@@ -4468,13 +4538,13 @@
      "question": "Once a seizure starts, how fast does the Fed lend — and does it stop when the episode ends?",
      "trip": "Red if a seizure (SOFR 25 bp over the floor for three sessions) runs with no Fed operations. Amber while operations run; green when they end. Purchases that continue after the episode normalizes are step two on the fiscal dominance board.",
      "status": "AMBER",
-     "reading": "Fed operations under way. On Dec 11, 2026 the New York Fed restarted reserve-management bill purchases of about $10bn for Dec 14 to Jan 14, ending a roughly four-month pause, alongside about $12.4bn of reinvestments. This came shortly after the Nov 27-30 repo-facility draw. I could not confirm whether the purchases are a stress response or routine reserve maintenance.",
+     "reading": "Fed operations under way. On Dec 11, 2026 the New York Fed said it would restart reserve management purchases of about $10bn of Treasury bills from Dec 14 to Jan 14, 2027, citing year-end funding pressure. This follows a four-month pause. The purchases are planned and have not been reported as an emergency response. I found no reports of emergency repo operations beyond the SRF spike above.",
      "evidence": "The precedents are days: 48 hours in 2019, ten days in 2020, a weekend in 2023. The Fed has never failed to act on a repo seizure since 1987; the only way this goes red is if it is stopped from acting.",
      "source": "FRED: SOFR, IORB, RPONTSYD; web check",
      "value": 0,
      "subs": null,
-     "url": "https://political.org/2026/12/11/new-york-fed-restarts-reserve-management-purchases-ending-four-month-pause-with-10-billion-in-treasury-bill-buying/",
-     "checked": "2026-12-23",
+     "url": "https://www.bloomberg.com/news/articles/2026-12-11/fed-starts-reserve-management-buying-for-first-time-since-august",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -4770,6 +4840,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 0
       }
      ]
     }
@@ -4779,37 +4854,46 @@
      "board": "plumbing",
      "label": "Plumbing",
      "kind": "value",
-     "name": "The buffer",
-     "old": 20.0,
-     "new": 0.0,
-     "reading": "Reverse-repo balance $0 billion (peak $2,550 billion); bank reserves $2,996 billion, -18 billion over 13 weeks. Every dollar of Treasury settlement now comes straight out of reserves."
-    },
-    {
-     "board": "plumbing",
-     "label": "Plumbing",
-     "kind": "value",
-     "name": "Treasury market function",
-     "old": 88.0,
-     "new": 84.0,
-     "reading": "MOVE index 84. The 10-year note sold Dec 8, 2026 with bid-to-cover 2.64 (previous 2.46) and a high yield of 4.977%, against a when-issued yield of 4.982%. The 30-year bond reopening sold Dec 10, 2026 with a 1.1bp tail an"
+     "name": "SOFR against the Fed's rate",
+     "old": 2.0,
+     "new": 4.0,
+     "reading": "SOFR 4.19% on 2026-12-23, +4 bp against the rate on reserves (4.15%); ceiling 4.25%. Worst spread in the last five sessions +4 bp."
     },
     {
      "board": "plumbing",
      "label": "Plumbing",
      "kind": "status",
-     "name": "The basis trade",
+     "name": "Treasury market function",
      "old": "GREEN",
      "new": "AMBER",
-     "reading": "Hedge funds' cash Treasury holdings hit a record of about $2.0tn (7% of marketable debt) per the OFR in August 2026. Morgan Stanley estimates leveraged basis positions fell to about $900bn from roughly $1.26tn at the sta"
+     "reading": "MOVE index 84. The $22bn 30-year bond reopening on Dec 10, 2026 cleared at 5.300% with a 2.57 bid-to-cover and an 8.1% dealer share, but tailed 1.1bp, the largest tail since June. The 10-year note on Dec 8 stopped throug"
+    },
+    {
+     "board": "plumbing",
+     "label": "Plumbing",
+     "kind": "status",
+     "name": "Bank stress",
+     "old": "GREEN",
+     "new": "AMBER",
+     "reading": "Discount-window primary credit $8.9 billion (week of 2026-12-16). I found no December 2026 data on bank CDS, discount-window borrowing or money-fund inflows. The only discount-window datapoint is the primary credit rate "
+    },
+    {
+     "board": "plumbing",
+     "label": "Plumbing",
+     "kind": "value",
+     "name": "The basis trade",
+     "old": 0.9,
+     "new": 1.2,
+     "reading": "Morgan Stanley estimates the hedge-fund Treasury basis trade has shrunk about 20% this year to roughly $1.2tn. That would be an orderly pullback, not a disorderly unwind, but the source is secondary and I found no Decemb"
     },
     {
      "board": "plumbing",
      "label": "Plumbing",
      "kind": "status",
      "name": "Private credit",
-     "old": "AMBER",
-     "new": "RED",
-     "reading": "Redemption requests at the 10 largest non-traded BDCs averaged 13% of net assets in Q1 2026 and 14% in Q2, far above the 5% gating threshold, and seven large funds capped withdrawals at 5% earlier in 2026. A Nov 24, 2026"
+     "old": "RED",
+     "new": "AMBER",
+     "reading": "I found no December 2026 reports on gating or BDC discounts. The latest data are from the first half of 2026: redemption requests at the 12 largest non-traded BDCs averaged 12.1% against a 5% cap in Q1, with only 53.4% h"
     }
    ]
   },
@@ -4817,7 +4901,7 @@
    "key": "market",
    "label": "Market",
    "title": "US market tripwires",
-   "summary": "3 tripped, 3 on watch, of 9. One of the three bear-market conditions is present, 1 on watch.",
+   "summary": "2 tripped, 2 on watch, of 9. One of the three bear-market conditions is present, 1 on watch.",
    "gate": {
     "kind": "gate",
     "rung": false,
@@ -4865,13 +4949,13 @@
      "question": "Is the 10-year Treasury yield holding above 5%?",
      "trip": "Trips when the 10-year holds above 5% for more than a few days.",
      "status": "RED",
-     "reading": "5.02% on 2026-12-21; 1 consecutive readings at or above 5%.",
+     "reading": "5.02% on 2026-12-22; 2 consecutive readings at or above 5%.",
      "evidence": "Rates, not earnings, are what has moved this year.",
      "source": "FRED",
      "value": 5.02,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -5172,6 +5256,11 @@
        "date": "2026-12-23",
        "status": "RED",
        "value": 5.02
+      },
+      {
+       "date": "2026-12-24",
+       "status": "RED",
+       "value": 5.02
       }
      ]
     },
@@ -5183,14 +5272,14 @@
      "name": "Stocks yield no more than bonds",
      "question": "Does the market pay you anything extra for owning stocks instead of Treasuries?",
      "trip": "Trips when the earnings yield falls to or below the 10-year yield.",
-     "status": "AMBER",
-     "reading": "Forward P/E 16.9 → earnings yield 5.92% against a 10-year at 5.02%: premium +0.90 points.",
+     "status": "GREEN",
+     "reading": "Forward P/E 16.6 → earnings yield 6.02% against a 10-year at 5.02%: premium +1.00 points.",
      "evidence": "Expensive markets don't fall because they're expensive; they fall when a trigger hits, and valuation decides how far.",
      "source": "FactSet-style estimate via web check; FRED",
-     "value": 0.9,
+     "value": 1.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -5491,6 +5580,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 0.9
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 1.0
       }
      ]
     },
@@ -5503,13 +5597,13 @@
      "question": "Are company profits still rising, and are forecasts still going up?",
      "trip": "Trips when forecasts for the next quarter start being cut, or growth falls below 10%.",
      "status": "GREEN",
-     "reading": "Next-quarter S&P 500 earnings growth estimate None%; revisions none. FactSet's Dec 18, 2026 forward 12-month P/E is 16.9, below the 5-year average of 19.7 and 10-year average of 19.1. It was 17.7 on Nov 5, and 22.0 at the end of 2025. I couldn't extract next-quarter growth or the revision direction from the snippet.",
+     "reading": "Next-quarter S&P 500 earnings growth estimate None%; revisions up. FactSet's Dec 11 report put the S&P 500 forward 12-month P/E at 16.6 (down from 17.5 on Dec 4 and 19.0 at Sept 30). The index is down 7.9% since Sept 30 while the forward EPS estimate rose 5.1%, so the multiple is compressing while estimates rise. A search snippet showed 16.9, which may be a later reading. I did not retrieve next-quarter growth, so that field is null.",
      "evidence": "About half of this year's earnings growth comes from AI-infrastructure companies.",
      "source": "FactSet-style estimates via web check",
      "value": null,
      "subs": null,
-     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121826.pdf",
-     "checked": "2026-12-23",
+     "url": "https://advantage.factset.com/hubfs/Website/Resources%20Section/Research%20Desk/Earnings%20Insight/EarningsInsight_121126.pdf",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -5810,6 +5904,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -5821,14 +5920,14 @@
      "name": "The average stock is already falling",
      "question": "Is the index rising on a few giant companies while most stocks fall?",
      "trip": "Watch at half the members below their own 200-day average; red at two-thirds, or when the index itself breaks its 200-day average.",
-     "status": "RED",
-     "reading": "S&P 500 7,343 vs 200-day 7,385 (13 closes below). 47% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.5%. On Dec 2, 2026 the S&P 500 closed back above its 200-day average (~7,360), but by Dec 7 it was back below. Breadth is weak: an undated reading showed ~47% of components above their 200-day average, and I couldn't confirm the current figure.",
+     "status": "GREEN",
+     "reading": "S&P 500 7,413 vs 200-day 7,391 (0 closes below). 45% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.7%. The S&P 500 went back above its 200-day average (about 7,360) on Dec 2 for the first time since Nov 16, then was back below it the week of Dec 7. An undated Benzinga item put about 47% of members above their 200-day average. I could not confirm that date or find a current Barchart reading, so the number is approximate.",
      "evidence": "Narrow leadership is how the last two bear markets began.",
      "source": "Yahoo Finance, all constituents; web check as fallback",
-     "value": 47.0,
+     "value": 45.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -6129,6 +6228,11 @@
        "date": "2026-12-23",
        "status": "RED",
        "value": 47.0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 45.0
       }
      ]
     },
@@ -6141,13 +6245,13 @@
      "question": "Are bond investors demanding more to lend to risky companies?",
      "trip": "Trips on spreads above 5%, a 1.5-point jump in 60 days, or a VIX that stays above 30.",
      "status": "GREEN",
-     "reading": "High-yield spread 3.57% (+0.17 pts in 60 days); VIX 17.4.",
+     "reading": "High-yield spread 3.58% (+0.20 pts in 60 days); VIX 15.7.",
      "evidence": "Credit usually cracks after rates and before earnings.",
      "source": "FRED",
-     "value": 3.57,
+     "value": 3.58,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -6448,6 +6552,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 3.57
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 3.58
       }
      ]
     },
@@ -6460,39 +6569,39 @@
      "question": "Has anything from outside the market hit hard enough to force earnings down or rates up?",
      "trip": "Trips the moment any one of the five below goes red.",
      "status": "AMBER",
-     "reading": "0 red, 2 on watch, of five.",
+     "reading": "0 red, 3 on watch, of five.",
      "evidence": "The market treats every oil rise as a rate rise; the financial-accident row matters most while every one of its ingredients is present.",
      "source": "FRED; web check",
-     "value": 2,
+     "value": 3,
      "subs": [
       {
        "name": "Energy",
        "status": "AMBER",
-       "reading": "Brent $83 (2026-12-15); CPI 3.7% y/y (2026-11-01). Red at $120 or inflation above 4%."
+       "reading": "Brent $93 (2026-12-22); CPI 3.7% y/y (2026-11-01). Red at $120 or inflation above 4%."
       },
       {
        "name": "China, Taiwan, the trade truce",
-       "status": "GREEN",
-       "reading": "I found no snap-back of the Busan truce (Oct 2025, with a later extension), no Chinese bank sanctioned, and no Taiwan quarantine in the last 30 days. The Taiwan and Hormuz searches returned only Dec 2025 drills, so coverage is thin and the rare-earth military-use issue remains unresolved. Red if the chip and rare-earth rules snap back, a Chinese bank is sanctioned, or Taiwan sees a quarantine."
+       "status": "AMBER",
+       "reading": "On Dec 18, China confirmed it is working with the US to extend the trade truce before its Jan 10 expiry, and Trump said on Dec 10 that the US will extend it. Rare-earth deliveries are reportedly falling short of promises. A sidebar headline mentions a Hormuz crisis, and diesel is reported above $6, but I got no detail on the Hormuz or Taiwan military situation. Red if the chip and rare-earth rules snap back, a Chinese bank is sanctioned, or Taiwan sees a quarantine."
       },
       {
        "name": "A financial accident",
        "status": "GREEN",
-       "reading": "I found no December 2026 reports of a Treasury auction tail, funding stress, or a fund or private-credit failure. The latest yen carry-trade stress I found was the US-Japan yen intervention in Aug 2026. Yen +1.5% in 30 days. Red on a Treasury-market seizure, a carry-trade unwind, or a large fund or lender failing."
+       "reading": "My searches found no December 2026 Treasury auction failure, funding stress, yen carry unwind or private-credit failure. The auction-tail results were undated or older, so this is based on absence of evidence. Yen +1.5% in 30 days. Red on a Treasury-market seizure, a carry-trade unwind, or a large fund or lender failing."
       },
       {
        "name": "Policy shock",
        "status": "AMBER",
-       "reading": "The Fed under Chair Warsh hiked on Dec 9 over Trump's opposition, so Fed-independence friction is live. Tariffs are in flux after the Feb 20 Supreme Court IEEPA ruling and the temporary Section 122 tariff, and I couldn't confirm what replaced it. I found no new event in the last 30 days. Red on broad new tariffs, a Fed-independence fight, or a debt-ceiling standoff."
+       "reading": "The Fed raised rates again on Dec 9, the second hike of 2026, and projects more in 2027. One Yahoo live-blog headline mentions Warsh and Trump's email, which hints at a Fed-independence storyline I did not verify. I found no new broad tariffs, debt-ceiling standoff or contested election. Red on broad new tariffs, a Fed-independence fight, or a debt-ceiling standoff."
       },
       {
        "name": "Pandemic, cyberattack, disaster",
        "status": "GREEN",
-       "reading": "My searches surfaced no pandemic, major infrastructure or market cyberattack, or national-scale disaster in the last 30 days. Coverage was thin, so this is a default. No warning possible; red only when it happens."
+       "reading": "I found no pandemic, major infrastructure or market cyberattack, or national-scale disaster in the last 30 days. The search was not exhaustive, so this is the default. No warning possible; red only when it happens."
       }
      ],
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -6793,6 +6902,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 2
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 3
       }
      ]
     },
@@ -6805,13 +6919,13 @@
      "question": "Is a recession starting?",
      "trip": "Trips when unemployment rises half a point from its low (the Sahm rule), or claims jump.",
      "status": "GREEN",
-     "reading": "Unemployment 4.0% (2026-11-01), low 4.0%; Sahm indicator -0.03; jobless claims 4-week average 187,000 vs 52-week low 181,000.",
+     "reading": "Unemployment 4.0% (2026-11-01), low 4.0%; Sahm indicator -0.03; jobless claims 4-week average 184,500 vs 52-week low 181,000.",
      "evidence": "Strong demand is why the Fed keeps raising.",
      "source": "FRED",
      "value": 4.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -7110,6 +7224,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "GREEN",
+       "value": 4.0
+      },
+      {
+       "date": "2026-12-24",
        "status": "GREEN",
        "value": 4.0
       }
@@ -7124,13 +7243,13 @@
      "question": "Has the AI spending boom started to turn? (Mirrors the AI board.)",
      "trip": "Trips when the AI board's bell rings: spending growth slowing and rental prices falling at the same time.",
      "status": "AMBER",
-     "reading": "Half-lit. Spending growth: Amber; chips easier: Green.",
+     "reading": "Half-lit. Spending growth: Green; chips easier: Amber.",
      "evidence": "Because AI companies supply half of index earnings growth, that bell is the likeliest trigger for the earnings tile.",
      "source": "AI board",
      "value": 1,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -7431,6 +7550,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 1
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 1
       }
      ]
     },
@@ -7443,13 +7567,13 @@
      "question": "Is the central bank tightening into a stretched market?",
      "trip": "Trips on a hike while the 10-year is above 5%, or a surprise at the next meeting.",
      "status": "RED",
-     "reading": "Fed funds target (upper) 4.25%, up from 4.00% 90 days ago. On Dec 9, 2026 the FOMC hiked 25bp to 4.00-4.25% on a 12-0 vote, and the median dot implies about 50bp more hikes in 2027. Warsh's guidance leans toward further hikes. Odds for a January hike are unclear, with sources ranging from ~50% to ~75%.",
+     "reading": "Fed funds target (upper) 4.25%, up from 4.00% 90 days ago. On Dec 9 the Fed raised rates 25bp to 4.00-4.25% in a 12-0 vote, the second hike of 2026. The median dot implies a year-end 2027 rate of about 4.6%, or two more hikes, so guidance leans toward more hikes. The next meeting is likely Jan 26-27, 2027. That date is from memory and not verified, and I did not retrieve market-implied odds. One outlier site claimed a hold, which contradicts all other sources.",
      "evidence": "The last hiking cycle coincided with a 20%+ decline.",
      "source": "FRED; Fed communications via web check",
      "value": 4.25,
      "subs": null,
-     "url": "https://www.newsquawk.com/headlines/fed-hikes-rates-by-25bps-as-expected-to-400-425-decision-was-unanimous-median-2027-dot-plot-pencils-in-50bps-of-hikes",
-     "checked": "2026-12-23",
+     "url": "https://economics.td.com/us-fomc-statement",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -7750,6 +7874,11 @@
        "date": "2026-12-23",
        "status": "RED",
        "value": 4.25
+      },
+      {
+       "date": "2026-12-24",
+       "status": "RED",
+       "value": 4.25
       }
      ]
     }
@@ -7758,65 +7887,29 @@
     {
      "board": "market",
      "label": "Market",
-     "kind": "gate",
-     "name": "Gate",
-     "old": "No condition present; 2 on watch",
-     "new": "One of the three bear-market conditions is present, 1 on watch",
-     "reading": ""
-    },
-    {
-     "board": "market",
-     "label": "Market",
      "kind": "status",
-     "name": "Borrowing costs have jumped",
-     "old": "AMBER",
-     "new": "RED",
-     "reading": "5.02% on 2026-12-21; 1 consecutive readings at or above 5%."
-    },
-    {
-     "board": "market",
-     "label": "Market",
-     "kind": "value",
      "name": "Stocks yield no more than bonds",
-     "old": 0.75,
-     "new": 0.9,
-     "reading": "Forward P/E 16.9 → earnings yield 5.92% against a 10-year at 5.02%: premium +0.90 points."
-    },
-    {
-     "board": "market",
-     "label": "Market",
-     "kind": "value",
-     "name": "The average stock is already falling",
-     "old": 53.0,
-     "new": 47.0,
-     "reading": "S&P 500 7,343 vs 200-day 7,385 (13 closes below). 47% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.5%. On Dec 2, 2026 the S&P 500 closed back above its 200-day"
-    },
-    {
-     "board": "market",
-     "label": "Market",
-     "kind": "status",
-     "name": "Lenders are getting nervous",
      "old": "AMBER",
      "new": "GREEN",
-     "reading": "High-yield spread 3.57% (+0.17 pts in 60 days); VIX 17.4."
+     "reading": "Forward P/E 16.6 → earnings yield 6.02% against a 10-year at 5.02%: premium +1.00 points."
     },
     {
      "board": "market",
      "label": "Market",
      "kind": "status",
-     "name": "The AI-cycle bell",
-     "old": "GREEN",
-     "new": "AMBER",
-     "reading": "Half-lit. Spending growth: Amber; chips easier: Green."
+     "name": "The average stock is already falling",
+     "old": "RED",
+     "new": "GREEN",
+     "reading": "S&P 500 7,413 vs 200-day 7,391 (0 closes below). 45% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.7%. The S&P 500 went back above its 200-day average (about 7,"
     },
     {
      "board": "market",
      "label": "Market",
-     "kind": "status",
-     "name": "The Fed",
-     "old": "AMBER",
-     "new": "RED",
-     "reading": "Fed funds target (upper) 4.25%, up from 4.00% 90 days ago. On Dec 9, 2026 the FOMC hiked 25bp to 4.00-4.25% on a 12-0 vote, and the median dot implies about 50bp more hikes in 2027. Warsh's guidance leans toward further "
+     "kind": "value",
+     "name": "Outside shock",
+     "old": 2,
+     "new": 3,
+     "reading": "0 red, 3 on watch, of five."
     }
    ]
   },
@@ -7833,11 +7926,11 @@
     "parts": [
      {
       "name": "Spending growth is slowing",
-      "status": "AMBER"
+      "status": "GREEN"
      },
      {
       "name": "Chips are getting easier to get",
-      "status": "GREEN"
+      "status": "AMBER"
      }
     ]
    },
@@ -7874,7 +7967,7 @@
      "value": 1.5,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -8173,6 +8266,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": 1.5
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": 1.5
       }
@@ -8187,13 +8285,13 @@
      "question": "Is the chip seller lending or investing in the companies that buy its chips?",
      "trip": "A structural condition, not a level — it stays lit until the circular deals unwind.",
      "status": "AMBER",
-     "reading": "Dec 16, 2026 reporting says Nvidia would guarantee up to 25% of residual value on a ~$17B Anthropic chip loan. In July, Axios reported Nvidia exploring backstops for OpenAI data-center financing, which soured the debt market. This is new vendor credit support, and I found no unwind.",
+     "reading": "Oracle disclosed about $25B of vendor financing and a $15.7B committed facility from an unnamed vendor in its Dec 14 results. That is ongoing vendor financing, not an unwind. I found no new Nvidia-to-customer stake or any unwinding in the last 30 days.",
      "evidence": "Lucent and Nortel financed their own customers in 1999, a year before they collapsed.",
      "source": "Company disclosures",
      "value": 1,
      "subs": null,
-     "url": "https://fourweekmba.com/ai-daily-roundup-16-dec-2026-anthropic-openai/",
-     "checked": "2026-12-23",
+     "url": "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -8492,6 +8590,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": 1
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": 1
       }
@@ -8505,14 +8608,14 @@
      "name": "Spending growth is slowing",
      "question": "Are the big buyers still raising next year's spending forecasts, or starting to talk about 'digestion'?",
      "trip": "Trips on the first cut to the growth rate — not the level — or the word 'digestion' on a call.",
-     "status": "AMBER",
-     "reading": "Trailing-year capex growth: Microsoft +97% (was +80%); Amazon +79% (was +61%); Alphabet +105% (was +98%); Meta +66% (was +71%). Latest guidance I found is from the Q2 round (about Aug 3, 2026): Amazon ~$220B and Meta $130-145B for 2026, with Microsoft attributing ~$25B of its budget to memory cost inflation. I found no cut or digestion language, but I also found nothing from the last 30 days. The amber reflects rising component costs and staleness, not a turn. Q3 2026 reports (late Oct, older than 30 days) put Azure growth at ~48%, Google Cloud at ~103% on $30.7B, AWS at ~39% with a ~$578B backlog, and Microsoft RPO at ~$627-677B. Sources conflict on several of these figures, and none show deceleration.",
+     "status": "GREEN",
+     "reading": "Trailing-year capex growth: Microsoft +97% (was +80%); Amazon +79% (was +61%); Alphabet +105% (was +98%); Meta +66% (was +71%). Trackers show combined 2026 capex guidance of about $720-745B (Amazon about $220B reaffirmed Oct 29, Alphabet $195-205B, Meta $135-145B, Microsoft about $170B). I found no cut or digestion language in the last 30 days. Guidance dates conflict across these sources, and the next calls are in late January. Oracle's fiscal Q2 report around Dec 14 showed revenue up 38% to $22.1B and RPO of about $638B, with roughly half reportedly tied to OpenAI. I found no new Azure, AWS or Google Cloud growth data in the last 30 days.",
      "evidence": "This is the bell. Historically it rings one to two quarters before the guidance cut everyone waits for.",
      "source": "SEC filings; earnings calls",
      "value": 0,
      "subs": null,
-     "url": "https://www.fool.com/investing/2026/08/03/microsoft-and-amazon-won-the-ai-spending-week/",
-     "checked": "2026-12-23",
+     "url": "https://introl.com/blog/hyperscaler-capex-690-billion-microsoft-azure-power-bottleneck-2026",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -8813,6 +8916,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 0
       }
      ]
     },
@@ -8824,14 +8932,14 @@
      "name": "Chips are getting easier to get",
      "question": "Are rental prices for AI computing falling, waitlists disappearing, inventory piling up?",
      "trip": "Trips on a sustained 20–30% drop in rental prices, or Nvidia inventory growing 25 points faster than sales.",
-     "status": "GREEN",
-     "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. Dec 1, 2026 median on-demand list prices were $3.97/hr for H100 SXM (46 providers) and $7.99/hr for B200 (32 providers). H100 rents rose ~22% in the month to Sep 7, but I couldn't verify the 90-day change, and indexes diverge from list prices. TrendForce expects HBM contract prices to surge in 2027 on tight DRAM supply, with HBM4 negotiations underway. I found no sign of softening, but its latest dated data is mid-2026. I found no reports of H100 or B200 appearing on resale markets in volume. Rental prices rose through autumn, which points to tight supply.",
+     "status": "AMBER",
+     "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. On Dec 18, Crusoe and Nebius listed H100 at $4.50/hr on demand, and Lambda listed B200 at $7.69/hr. An October index put the medians at $4.20 (H100) and $8.19 (B200), and a Nov 28 neocloud average was $3.78 (H100) and $8.83 (B200). Cheaper providers list H100 from $2.00-2.86. Price dispersion is wide, and the 90-day change is my estimate from these mixed sources, not a measured series. On Dec 17, SK hynix said its contract prices, including long-term agreements, have barely moved even as DDR5 spot prices fell (32GB spot down 37.5% over a similar period). TrendForce projects conventional DRAM contract prices up 10-15% QoQ in Q4. HBM supply for 2026 is reported as locked in. Falling spot prices are a minor watch item. My searches found no reports of H100 or B200 appearing on resale markets in volume in the last 30 days. This is an absence of evidence, not a confirmed negative.",
      "evidence": "In 2000 Cisco's inventory outran its sales two quarters before the crash — visible in the public filings.",
      "source": "SEC filings; GPU rental indexes",
-     "value": 3.97,
+     "value": 3.8,
      "subs": null,
-     "url": "https://fourweekmba.com/ai-how-much-does-it-cost-to-rent-an-h100-or-b200-gpu-per-hour/",
-     "checked": "2026-12-23",
+     "url": "https://aliteq.com/gpu-cloud-rental-pricing-coreweave-nebius-lambda-crusoe",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -9132,6 +9240,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 3.97
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 3.8
       }
      ]
     },
@@ -9144,13 +9257,13 @@
      "question": "Is the 10-year Treasury yield holding above 5%?",
      "trip": "Amber at 4.75%; trips at 5% sustained.",
      "status": "RED",
-     "reading": "5.02% on 2026-12-21; 1 consecutive readings at or above 5%.",
+     "reading": "5.02% on 2026-12-22; 2 consecutive readings at or above 5%.",
      "evidence": "Higher rates make the borrowing in tile 1 more expensive and expensive stocks worth less on paper.",
      "source": "Federal Reserve (FRED)",
      "value": 5.02,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -9451,6 +9564,11 @@
        "date": "2026-12-23",
        "status": "RED",
        "value": 5.02
+      },
+      {
+       "date": "2026-12-24",
+       "status": "RED",
+       "value": 5.02
       }
      ]
     },
@@ -9463,13 +9581,13 @@
      "question": "Are bond investors demanding more to lend to the AI borrowers, and are the labs still raising money easily?",
      "trip": "Trips on spreads above 5%, a 1.5-point jump in 60 days, or a delayed or downsized AI-lab round.",
      "status": "AMBER",
-     "reading": "High-yield spread 3.57% (+0.17 pts in 60 days). A Dec 16, 2026 roundup says OpenAI has closed only $11B of a round of up to $20B, headlined 'OpenAI Round Stalls', and that Anthropic is seeking a ~$17B chip loan with an Nvidia residual-value guarantee. This comes from a single secondary source. I found nothing on CoreWeave or xAI from the last 30 days.",
+     "reading": "High-yield spread 3.58% (+0.20 pts in 60 days). WSJ reported that OpenAI missed key revenue targets last quarter (cited in Dec 2026 coverage of Oracle). Two OpenAI-linked projects, in New Mexico and Wisconsin, have been delayed by permitting and construction. Oracle is deferring about $110B of upfront cash outlays through prepayments, customer-supplied hardware and vendor financing. I found no confirmed cancelled contract or downsized round.",
      "evidence": "Watch Oracle- and CoreWeave-type borrowers first; they are the leveraged link between the labs and Nvidia.",
      "source": "FRED; financing headlines",
-     "value": 3.57,
+     "value": 3.58,
      "subs": null,
-     "url": "https://fourweekmba.com/ai-daily-roundup-16-dec-2026-anthropic-openai/",
-     "checked": "2026-12-23",
+     "url": "https://thenextweb.com/news/oracle-results-q2-cash-30-8bn-capex-abilene-microsoft-gpus",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -9770,6 +9888,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 3.57
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 3.58
       }
      ]
     },
@@ -9782,13 +9905,13 @@
      "question": "Has Nvidia broken below its one-year average price, or gone vertical?",
      "trip": "Trips on 10 straight closes below the 200-day average, or +35% in 30 sessions.",
      "status": "RED",
-     "reading": "$136 vs 200-day average $199; 34 closes below it; -24% over 30 sessions.",
+     "reading": "$143 vs 200-day average $198; 36 closes below it; -18% over 30 sessions.",
      "evidence": "Picks-and-shovels stocks peak before their customers' spending does.",
      "source": "Yahoo Finance",
-     "value": 135.97,
+     "value": 142.7,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -10089,6 +10212,11 @@
        "date": "2026-12-23",
        "status": "RED",
        "value": 135.97
+      },
+      {
+       "date": "2026-12-24",
+       "status": "RED",
+       "value": 142.7
       }
      ]
     },
@@ -10101,13 +10229,13 @@
      "question": "Is Brent crude high enough to force more rate hikes?",
      "trip": "Watch at $100, amber at $110, trips at $120.",
      "status": "GREEN",
-     "reading": "Brent $83 on 2026-12-15.",
+     "reading": "Brent $93 on 2026-12-22.",
      "evidence": "Oil is the reason rates are rising.",
      "source": "FRED",
-     "value": 83.33,
+     "value": 93.05,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-24",
@@ -10408,6 +10536,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 83.33
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 93.05
       }
      ]
     }
@@ -10418,36 +10551,36 @@
      "label": "AI cycle",
      "kind": "status",
      "name": "Spending growth is slowing",
+     "old": "AMBER",
+     "new": "GREEN",
+     "reading": "Trailing-year capex growth: Microsoft +97% (was +80%); Amazon +79% (was +61%); Alphabet +105% (was +98%); Meta +66% (was +71%). Trackers show combined 2026 capex guidance of about $720-745B (Amazon about $220B reaffirmed"
+    },
+    {
+     "board": "ai",
+     "label": "AI cycle",
+     "kind": "status",
+     "name": "Chips are getting easier to get",
      "old": "GREEN",
      "new": "AMBER",
-     "reading": "Trailing-year capex growth: Microsoft +97% (was +80%); Amazon +79% (was +61%); Alphabet +105% (was +98%); Meta +66% (was +71%). Latest guidance I found is from the Q2 round (about Aug 3, 2026): Amazon ~$220B and Meta $13"
+     "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. On Dec 18, Crusoe and Nebius listed H100 at $4.50/hr on demand, and Lambda listed B200 at $7.69/hr. An October index put the medians a"
     },
     {
      "board": "ai",
      "label": "AI cycle",
      "kind": "value",
-     "name": "Chips are getting easier to get",
-     "old": 4.2,
-     "new": 3.97,
-     "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. Dec 1, 2026 median on-demand list prices were $3.97/hr for H100 SXM (46 providers) and $7.99/hr for B200 (32 providers). H100 rents ro"
+     "name": "The stock is acting wrong",
+     "old": 135.97,
+     "new": 142.7,
+     "reading": "$143 vs 200-day average $198; 36 closes below it; -18% over 30 sessions."
     },
     {
      "board": "ai",
      "label": "AI cycle",
-     "kind": "status",
-     "name": "Interest rates keep rising",
-     "old": "AMBER",
-     "new": "RED",
-     "reading": "5.02% on 2026-12-21; 1 consecutive readings at or above 5%."
-    },
-    {
-     "board": "ai",
-     "label": "AI cycle",
-     "kind": "status",
-     "name": "Lenders are getting nervous",
-     "old": "GREEN",
-     "new": "AMBER",
-     "reading": "High-yield spread 3.57% (+0.17 pts in 60 days). A Dec 16, 2026 roundup says OpenAI has closed only $11B of a round of up to $20B, headlined 'OpenAI Round Stalls', and that Anthropic is seeking a ~$17B chip loan with an N"
+     "kind": "value",
+     "name": "Oil",
+     "old": 83.33,
+     "new": 93.05,
+     "reading": "Brent $93 on 2026-12-22."
     }
    ]
   },
@@ -10455,7 +10588,7 @@
    "key": "fiscal",
    "label": "Fiscal",
    "title": "Fiscal dominance tripwires",
-   "summary": "0 tripped, 3 on watch, of 12. The Fed has taken none of the four steps.",
+   "summary": "0 tripped, 4 on watch, of 12. The Fed has taken none of the four steps.",
    "gate": {
     "kind": "steps",
     "rung": false,
@@ -10507,13 +10640,13 @@
      "question": "Is the Fed buying more than the plumbing needs?",
      "trip": "Red when the balance sheet grows more than $100 billion beyond the growth in bank reserves over 13 weeks, or when the Fed buys coupons rather than bills. Amber while bill purchases run.",
      "status": "GREEN",
-     "reading": "Fed total assets $6,750 billion, +3 billion over 13 weeks; bank reserves -18 billion over the same period. On 2026-12-11 the New York Fed said it would restart reserve-management Treasury bill purchases of about $10bn for Dec 14 to Jan 14, after a four-month pause. Reports say reinvestment buying runs alongside at about $12.4bn. Only bills are being bought, and they are described as reserve management. I found no coupon purchases. These figures come from secondary sources and I did not check them against the New York Fed's own pages.",
+     "reading": "Fed total assets $6,750 billion, +3 billion over 13 weeks; bank reserves -18 billion over the same period. After a four-month pause, the NY Fed reportedly restarted reserve-management bill purchases of about $10bn for Dec 14 to Jan 14 (single secondary source, not checked against the NY Fed site), far below the $40bn/month launch pace in Dec 2025, and no coupon purchases were found.",
      "evidence": "Compare the Fed's total assets with bank reserve balances, both weekly on the H.4.1. Buying that outruns reserves is buying for the Treasury.",
      "source": "FRED: WALCL, WRESBAL; web check",
      "value": 3.0,
      "subs": null,
      "url": "https://political.org/2026/12/11/new-york-fed-restarts-reserve-management-purchases-ending-four-month-pause-with-10-billion-in-treasury-bill-buying/",
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -10807,6 +10940,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "GREEN",
+       "value": 3.0
+      },
+      {
+       "date": "2026-12-24",
        "status": "GREEN",
        "value": 3.0
       }
@@ -10821,13 +10959,13 @@
      "question": "Has the Fed bought bonds under a financial-stability banner and kept buying after the episode ended?",
      "trip": "Red if purchases begun in an episode continue after the episode's own indicators (repo rates, auction results) have normalized.",
      "status": "GREEN",
-     "reading": "I found no stability-driven purchase program still running in the last 30 days. The December bill buying is described as reserve management, and it follows a four-month pause (checked as of 2026-12-23).",
+     "reading": "I found no stress-episode purchase program still running; the only program found is the reserve-management bill buying, which was paused from August to November 2026 and has since resumed at a small scale.",
      "evidence": "Every crisis purchase since 1987 was justified as temporary; 2008's became permanent. The tell is the second month.",
      "source": "Fed statements; H.4.1 via web check",
      "value": null,
      "subs": null,
-     "url": "https://www.newyorkfed.org/markets/opolicy/operating_policy_251210a",
-     "checked": "2026-12-23",
+     "url": "https://news.bgov.com/banking-law/fed-extends-halt-to-reserve-management-purchases-to-mid-december",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -11121,6 +11259,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "GREEN",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "GREEN",
        "value": null
       }
@@ -11135,13 +11278,13 @@
      "question": "Is the executive branch or the Treasury talking about long yields as something the Fed should manage?",
      "trip": "Red when the Treasury Secretary or the White House names the 10-year as a target in public, or when the Fed's independence is challenged in law.",
      "status": "AMBER",
-     "reading": "The latest coverage I found is from mid-November 2026, not December. It says Trump publicly argued that Fed Chair Warsh would be wrong to raise rates and that the Fed should cut instead. Earlier in 2026 Bessent named the 10-year yield as his focus, and Trump threatened to fire Governor Cook. I found nothing in the last 30 days that has the executive publicly naming a yield target, so this stays short of RED.",
+     "reading": "Searches returned nothing dated within the last 30 days; the latest found (Aug 2026) show Bessent publicly targeting a sub-4% 10-year yield (10-year then 4.75%) and reports of strain over Fed independence under Chair Warsh, while the Fed raised rates 25bp on Dec 9 despite Trump's push for lower rates.",
      "evidence": "The 1951 Accord that freed the Fed from the Treasury followed exactly this pressure, run the other way.",
      "source": "Public statements via web check",
      "value": null,
      "subs": null,
-     "url": "https://theedgemalaysia.com/node/826038",
-     "checked": "2026-12-23",
+     "url": "https://www.thestar.com.my/business/insight/2026/08/13/surging-bond-yields-reveals-trumps-dilemma",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -11435,6 +11578,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": null
       }
@@ -11449,13 +11597,13 @@
      "question": "Has the Fed announced a cap on long yields?",
      "trip": "Red the day it is said. Amber if yield-curve control enters Fed speeches as an option.",
      "status": "GREEN",
-     "reading": "I found no Fed speech or minutes in the last 30 days that raise yield-curve control, yield caps or unlimited purchases. The search results were old, mostly from 2019 to 2022.",
+     "reading": "I found no mention of yield-curve control, yield caps or unlimited purchases in the Dec 8-9, 2026 FOMC materials I could see (the Dec minutes are not yet out); the Fed hiked and Warsh set up a balance-sheet task force aimed at shrinking holdings.",
      "evidence": "Japan ran a ceiling from 2016; it held only while inflation stayed near zero and domestic savers had nowhere to go. The U.S. ran one from 1942 to 1951.",
      "source": "Fed communications via web check",
      "value": null,
      "subs": null,
-     "url": "https://www.federalreserve.gov/monetarypolicy/files/fomcminutes20260429.pdf",
-     "checked": "2026-12-23",
+     "url": "https://www.centralbanking.com/node/7978186",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -11751,6 +11899,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -11763,13 +11916,13 @@
      "question": "Do bond investors expect inflation to stay near 2%?",
      "trip": "Red when 5-year-forward breakevens pass 3%; amber at 2.6%. That is the market naming the policy before the Fed does.",
      "status": "GREEN",
-     "reading": "5-year, 5-year-forward breakeven 2.16%; 10-year breakeven 2.16% (2026-12-22).",
+     "reading": "5-year, 5-year-forward breakeven 2.16%; 10-year breakeven 2.17% (2026-12-23).",
      "evidence": "Breakevens are the cleanest reading of whether the anchor holds; they stayed anchored through 2021 until they didn't.",
      "source": "FRED: T5YIFR, T10YIE",
      "value": 2.16,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -12065,6 +12218,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 2.16
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 2.16
       }
      ]
     },
@@ -12077,13 +12235,13 @@
      "question": "Is the world buying the one asset that isn't a promise, even while promises pay well?",
      "trip": "Amber when gold is within 3% of its 52-week high while 30-year real yields sit above 2%. Red when gold makes a new high while real yields rise — the referendum going against the pyramid with the odds still in its favor.",
      "status": "GREEN",
-     "reading": "Gold $3,601 (52-week high $5,318); 30-year TIPS real yield 3.26% (+0.24 over three months).",
+     "reading": "Gold $3,649 (52-week high $5,318); 30-year TIPS real yield 3.25% (+0.21 over three months).",
      "evidence": "Gold has outrun TIPS since 2022 while breakevens stayed flat. It is hedging the regime, not the index.",
      "source": "Yahoo GC=F; FRED DFII30",
-     "value": 3601.0,
+     "value": 3649.0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -12379,6 +12537,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 3601.0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 3649.0
       }
      ]
     },
@@ -12391,13 +12554,13 @@
      "question": "Are foreign official holders still showing up for Treasuries?",
      "trip": "Red on a badly tailed coupon auction attributed to foreign absence or a sharp fall in the indirect-bidder share; amber on a falling trend, central-bank gold buying, yuan oil settlement.",
      "status": "GREEN",
-     "reading": "The 2026-12-08 10-year auction had indirect bidders at 73.4%, against 61.2% at the prior auction, and the 12-10 30-year auction had 70.8%, against an average of about 68.4%. Foreign-linked buyers took their smallest share of a 3-year sale in 15 months on 11-09, which is just outside the 30-day window. I found no December TIC release.",
+     "reading": "Indirect bidders took 73.4% of the Dec 8, 2026 10-year auction (61.2% at the prior one), though the Dec 22 20-year reopening drew 61.6%, 2.4 points below average, and no December TIC data turned up.",
      "evidence": "When foreign demand fades, the Fed becomes the marginal buyer whether it wants to or not. That is step one becoming step two by default.",
      "source": "TIC; auction results via web check",
      "value": 73.4,
      "subs": null,
      "url": "https://www.morningstar.com/news/dow-jones/202612086572/us-10-year-treasury-auction-shows-strong-demand",
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -12693,6 +12856,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 73.4
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 73.4
       }
      ]
     },
@@ -12705,13 +12873,13 @@
      "question": "Is the market charging more to hold the government's longest promises?",
      "trip": "Red when the 30-year holds above 5.5% with breakevens unchanged: the premium blowing out on supply alone. Amber above 5%.",
      "status": "AMBER",
-     "reading": "30-year 5.41% on 2026-12-21; 10-year breakeven +0.04 over three months — a supply premium, not an inflation premium.",
+     "reading": "30-year 5.41% on 2026-12-22; 10-year breakeven +0.02 over three months — a supply premium, not an inflation premium.",
      "evidence": "A long end rising while expected inflation is flat is the market's own yield-curve control, run against the Treasury.",
      "source": "FRED: DGS30, T10YIE",
      "value": 5.41,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -13007,6 +13175,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 5.41
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 5.41
       }
      ]
     },
@@ -13025,7 +13198,7 @@
      "value": 125.9,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -13321,6 +13494,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": 125.9
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": 125.9
       }
      ]
     },
@@ -13339,7 +13517,7 @@
      "value": -1.03,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -13635,6 +13813,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": -1.03
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": -1.03
       }
      ]
     },
@@ -13653,7 +13836,7 @@
      "value": 0,
      "subs": null,
      "url": null,
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -13949,6 +14132,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": 0
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 0
       }
      ]
     },
@@ -13960,14 +14148,14 @@
      "name": "The Fed's own position",
      "question": "Is the Fed politically weaker than it needs to be to keep saying no?",
      "trip": "Red when the Fed's losses or independence become a legislative target, or a dissent for cuts appears from a governor appointed for that purpose.",
-     "status": "GREEN",
-     "reading": "I found no December 2026 reporting or Fed H.4.1 figure for a deferred asset, operating losses, or legislation aimed at the Fed. Warsh has been chair since spring 2026, and I saw no new leadership change in the last 30 days. The deferred asset is unverified, so the number below is null.",
+     "status": "AMBER",
+     "reading": "Warsh has launched a balance-sheet task force and is pushing to shrink the roughly $6.74tn balance sheet (late Nov 2026), but I could not find a current deferred-asset figure or any legislation aimed at the Fed in the last 30 days.",
      "evidence": "An institution that has to defend its own books is easier to pressure than one that doesn't. The deferred asset is about $230 billion.",
      "source": "Fed financials; Congress via web check",
      "value": null,
      "subs": null,
-     "url": "https://www.federalreserve.gov/feeds/H41.html",
-     "checked": "2026-12-23",
+     "url": "https://wolfstreet.com/2026/12/03/warsh-promised-regime-change-at-the-fed-here-is-the-obese-balance-sheet-that-needs-a-regime-change/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -14263,6 +14451,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": null
       }
      ]
     }
@@ -14271,38 +14464,11 @@
     {
      "board": "fiscal",
      "label": "Fiscal",
-     "kind": "gate",
-     "name": "Gate",
-     "old": "The Fed is on step one of four — pressure building toward step three",
-     "new": "The Fed has taken none of the four steps",
-     "reading": ""
-    },
-    {
-     "board": "fiscal",
-     "label": "Fiscal",
      "kind": "status",
-     "name": "Reserve purchases outgrow reserves",
-     "old": "AMBER",
-     "new": "GREEN",
-     "reading": "Fed total assets $6,750 billion, +3 billion over 13 weeks; bank reserves -18 billion over the same period. On 2026-12-11 the New York Fed said it would restart reserve-management Treasury bill purchases of about $10bn fo"
-    },
-    {
-     "board": "fiscal",
-     "label": "Fiscal",
-     "kind": "status",
-     "name": "Foreign demand",
-     "old": "RED",
-     "new": "GREEN",
-     "reading": "The 2026-12-08 10-year auction had indirect bidders at 73.4%, against 61.2% at the prior auction, and the 12-10 30-year auction had 70.8%, against an average of about 68.4%. Foreign-linked buyers took their smallest shar"
-    },
-    {
-     "board": "fiscal",
-     "label": "Fiscal",
-     "kind": "value",
-     "name": "The arithmetic",
-     "old": -1.12,
-     "new": -1.03,
-     "reading": "Nominal GDP growth 6.1% over the year to 2026-07-01; 10-year yield 5.02%; federal interest running at $1,329 billion a year."
+     "name": "The Fed's own position",
+     "old": "GREEN",
+     "new": "AMBER",
+     "reading": "Warsh has launched a balance-sheet task force and is pushing to shrink the roughly $6.74tn balance sheet (late Nov 2026), but I could not find a current deferred-asset figure or any legislation aimed at the Fed in the la"
     }
    ]
   },
@@ -14310,7 +14476,7 @@
    "key": "taiwan",
    "label": "Taiwan",
    "title": "Taiwan tripwires",
-   "summary": "1 tripped, 6 on watch, of 12. No invasion condition present; 3 on watch.",
+   "summary": "1 tripped, 7 on watch, of 12. No invasion condition present; 3 on watch.",
    "gate": {
     "kind": "gate",
     "rung": false,
@@ -14358,13 +14524,13 @@
      "question": "Has Taiwan taken a formal step toward independence, or has the U.S. recognized it?",
      "trip": "Trips on a referendum, a constitutional change to name or territory, a declaration, U.S. recognition, or U.S. troops. The one thing that makes a Chinese move near-certain.",
      "status": "GREEN",
-     "reading": "I found no referendum, constitutional change, declaration, U.S. recognition, defense treaty or permanent U.S. troop deployment in the last 30 days. Lai's DPP did better in the 28 Nov 2026 local elections, but that is not a formal step toward independence.",
+     "reading": "I found no referendum, constitutional change on name or territory, independence declaration, U.S. recognition, defense treaty or permanent U.S. troops in the last 30 days. After the 28 Nov 2026 local elections, President Lai only praised the democratic process.",
      "evidence": "Written into China's 2005 Anti-Secession Law; every leader since has repeated it.",
      "source": "Web check",
      "value": null,
      "subs": null,
-     "url": "https://focustaiwan.tw/politics/202611290010",
-     "checked": "2026-12-23",
+     "url": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -14658,6 +14824,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "GREEN",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "GREEN",
        "value": null
       }
@@ -14672,13 +14843,13 @@
      "question": "Has Beijing stopped saying 'peaceful reunification', or declared peaceful means exhausted?",
      "trip": "Trips when Beijing invokes the Anti-Secession Law's third condition or drops the peaceful framing. Amber when the KMT route is failing.",
      "status": "AMBER",
-     "reading": "The China Coast Guard ran a new round of 'law enforcement patrols' east of Taiwan on 1 Dec 2026, after the elections. I found no dated report that Beijing dropped 'peaceful reunification', invoked the Anti-Secession Law or changed Xi's timeline. Treat as unconfirmed.",
+     "reading": "I found no evidence this month that Beijing dropped 'peaceful reunification', formally declared the peaceful path exhausted, or changed Xi's timeline. The Dec 2025 'Justice Mission' blockade drills (29-31 Dec 2025) show harder rhetoric and action, but my searches turned up no new language shift in the last 30 days.",
      "evidence": "The third legal trigger is a judgment call Xi controls — which is exactly why he can wait.",
      "source": "Web check",
      "value": null,
      "subs": null,
-     "url": "https://focustaiwan.tw/politics/202612010012",
-     "checked": "2026-12-23",
+     "url": "https://news.usni.org/2025/12/31/china-wraps-justice-mission-taiwan-blockade-drills",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -14972,6 +15143,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": null
       }
@@ -14986,13 +15162,13 @@
      "question": "Is Xi's peaceful route — a KMT government in 2028 — still alive?",
      "trip": "Amber if the KMT is losing ground or Beijing's engagement backfires; a DPP win in January 2028 is the hinge.",
      "status": "AMBER",
-     "reading": "In the 28 Nov 2026 local elections the KMT kept Taipei (Chiang Wan-an beat DPP's Puma Shen) and stayed largest nationwide. The DPP flipped Taichung and other seats, and DPP council seats rose by 31 to 309. Sources disagree on the seat tally. KMT chair Cheng Li-wun admitted a weaker showing, and analysts said her pro-China stance hurt the KMT with centrist voters. I found no 2028 presidential poll figure.",
+     "reading": "In the 28 Nov 2026 local elections the KMT held Taipei (Chiang Wan-an re-elected) and stayed ahead on council seats (344 vs DPP 309, a DPP gain of 31). The DPP flipped Taichung and won more council seats in the six special municipalities, and KMT chair Cheng Li-wun admitted a worse result than in 2022. Reports tie her pro-Beijing stance to difficulty winning centrist voters. Mayoral tallies conflict between sources and I found no 2028 presidential polling.",
      "evidence": "January 2028 is the face trap: if the KMT loses after Xi hosted its chair, the peaceful story loses its vehicle.",
      "source": "Web check; polls",
      "value": null,
      "subs": null,
-     "url": "https://rfa.org/english/china/2026/11/30/taiwan-local-election-mixed-signals-china/",
-     "checked": "2026-12-23",
+     "url": "https://focustaiwan.tw/politics/202611290010",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -15286,6 +15462,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": null
       }
@@ -15300,13 +15481,13 @@
      "question": "Does Washington look willing and able to fight for Taiwan?",
      "trip": "Amber when arms sales are paused, statements hedge, or carriers are elsewhere; red on an explicit statement of non-defense.",
      "status": "AMBER",
-     "reading": "The U.S. notified Congress of an $11.1bn arms package in Dec 2025, and Taiwan's legislature passed a scaled-back NT$780bn special budget on 8 May 2026. I found no explicit U.S. statement that it will not defend Taiwan, and no December 2026 data on carrier positions or presidential statements. AMBER because of the unverified commitment and the delays.",
+     "reading": "The US approved an arms package of about $11.1bn on 18 Dec 2025, and Taiwan's legislature passed a scaled-back special budget of NT$780bn (about US$24.8bn) on 8 May 2026. I found no new December 2026 sale, no explicit U.S. refusal to defend Taiwan, and no carrier-posture data. Middle East and Hormuz disruption continues to compete for U.S. attention.",
      "evidence": "The denial strategy is built for this fight; the president has said he made no commitment either way.",
      "source": "Web check",
      "value": null,
      "subs": null,
-     "url": "https://www.janes.com/defence-intelligence-insights/defence-news/weapons/special-report-taiwan-passes-scaled-back-defence-spending-bill",
-     "checked": "2026-12-23",
+     "url": "https://www.aljazeera.com/news/2025/12/18/us-approves-11bn-in-arms-sales-to-taiwan-in-deal-likely-to-anger-china",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -15600,6 +15781,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": null
       }
@@ -15614,13 +15800,13 @@
      "question": "Is the PLA's leadership settled and its amphibious force mature?",
      "trip": "Purges under way are a brake (green). Settled command plus maturing exercises is amber.",
      "status": "GREEN",
-     "reading": "Zhang Youxia and Liu Zhenli were removed in Jan 2026, after He Weidong in Oct 2025. Only Xi and Zhang Shengmin were left on the CMC, and a PLA Daily commentary called 2026 the 'year of decisive battle' against graft. The purge continues, which acts as a brake. I found no new December data on amphibious or RO-RO capacity.",
+     "reading": "The PLA purge is still running. Zhang Youxia and Liu Zhenli were investigated in Jan 2026 and removed from the State Central Military Commission in Aug 2026, leaving only two active CMC members, which acts as a brake. I found nothing newer on the 2027 benchmark or RO-RO capacity.",
      "evidence": "You don't fire your commanders on the eve of a war you expect to win.",
      "source": "Web check",
      "value": null,
      "subs": null,
-     "url": "https://jamestown.org/xi-purges-six-more-pla-generals/",
-     "checked": "2026-12-23",
+     "url": "https://www.opb.org/article/2026/01/24/china-s-top-general-under-investigation-in-latest-military-purge/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -15916,6 +16102,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -15927,14 +16118,14 @@
      "name": "China's war chest",
      "question": "Are China's oil, grain, and financial reserves being built or drawn down?",
      "trip": "Drawing down (as in 2026) closes the window: green. Refilling fast is amber.",
-     "status": "GREEN",
-     "reading": "My searches returned no current data on China's crude or grain stockpiles, gold buying, Treasury selling or capital controls. Rated GREEN for lack of new signal, not because the data is confirmed.",
+     "status": "AMBER",
+     "reading": "China's Nov 2026 crude imports were about 12.24m bpd (50.31m tons), up 24% from October, and Kpler puts stocks at 1.146bn barrels as of 30 Nov, up about 27m barrels from a mid-October low. Analysts call this commercial restocking rather than a government drive, and Jan-Nov imports are still 14% below 2025. I did not check gold, grain, Treasury or capital-control data.",
      "evidence": "1.2–1.5 billion barrels bought in 2024–25 is what let China absorb the Iran and Venezuela cuts.",
      "source": "Web check; customs data",
-     "value": null,
+     "value": 1.146,
      "subs": null,
-     "url": "",
-     "checked": "2026-12-23",
+     "url": "https://hydrocarbonprocessing.com/news/2026/12/chinas-crude-oil-storage-surged-in-november-but-may-ease/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -16230,6 +16421,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": 1.146
       }
      ]
     },
@@ -16242,13 +16438,13 @@
      "question": "Is China nearing the point where it can absorb a rupture, before the U.S. can?",
      "trip": "Amber as China nears chip sufficiency while U.S. magnet supply is unfinished; the window is 2028–2032.",
      "status": "AMBER",
-     "reading": "The Atlantic Council (17 Nov 2026) said China extended its suspension of broader rare-earth export curbs through 10 Jan 2027. The U.S.-China truce is still fragile, with chip export disputes ongoing. This rests on a single source, and I found no EUV or SMIC node update.",
+     "reading": "The one-year US-China truce from Oct-Nov 2025 suspended China's rare-earth export controls, and a late-2026 expiry is implied but no date was confirmed. Military-use rare earths such as samarium stay unresolved. I found no late-2026 data on EUV, SMIC nodes or non-Chinese magnet capacity.",
      "evidence": "The side that finishes first gets to choose the break.",
      "source": "Web check",
      "value": null,
      "subs": null,
-     "url": "https://www.atlanticcouncil.org/?p=961235",
-     "checked": "2026-12-23",
+     "url": "https://www.tomshardware.com/tech-industry/semiconductors/china-suspends-rare-earth-export-control-measures-easing-key-flashpoint-in-us-china-trade-war-one-year-reprieve-allows-for-trade-talks-with-the-u-s-to-continue",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -16542,6 +16738,11 @@
       },
       {
        "date": "2026-12-23",
+       "status": "AMBER",
+       "value": null
+      },
+      {
+       "date": "2026-12-24",
        "status": "AMBER",
        "value": null
       }
@@ -16556,13 +16757,13 @@
      "question": "How long could Taiwan last under a blockade, and is it getting longer?",
      "trip": "Red if LNG reserves shrink or the defense budget dies; green only when the clock is visibly lengthening.",
      "status": "AMBER",
-     "reading": "The legislature passed a scaled-back special defense budget of NT$780bn on 8 May 2026, against the Cabinet's NT$1.25tn request. The opposition blocked the original bill at least eight times, and drone and air-defense funds remain unpassed. I found no current LNG reserve figure or Han Kuang result.",
+     "reading": "The special defense budget was cut from the Cabinet's NT$1.25tn (about US$39.6bn) to NT$780bn (about US$24.8bn) when it passed on 8 May 2026, so it did not die. AIT urged passage of the remaining funds for drones and integrated air and missile defense. I found no current LNG-days, coal, oil, conscription or Han Kuang figures.",
      "evidence": "Eleven days of gas is the most important number in this whole picture.",
      "source": "Web check",
      "value": null,
      "subs": null,
      "url": "https://www.taipeitimes.com/News/front/archives/2026/05/10/2003857057",
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -16858,6 +17059,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -16870,13 +17076,13 @@
      "question": "Do the Taiwanese still say they would fight, and do they believe help is coming?",
      "trip": "Amber if willingness to resist falls below half or trust in the U.S. keeps falling.",
      "status": "GREEN",
-     "reading": "I found no new poll on willingness to resist or trust in the U.S. in the last 30 days. No change is assumed, and the figure is unknown.",
+     "reading": "I found no new willingness-to-resist or trust-in-U.S. poll in the last 30 days. Nothing was reported to be below 50%, so this status reflects missing data.",
      "evidence": "Giving up is a function of dark cities and whether anyone believes help is coming.",
      "source": "Polls via web check",
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -17172,6 +17378,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -17184,13 +17395,13 @@
      "question": "Has China moved from exercises to actually stopping ships?",
      "trip": "Trips on any coast-guard boarding or inspection of Taiwan-bound shipping, or a declared quarantine. Drills alone stay green.",
      "status": "AMBER",
-     "reading": "On 22 Dec 2026 Taiwan's MND reported PLA sorties, with 11 of 14 aircraft crossing the median line or entering the ADIZ during joint air-sea training; one aggregator source. The China Coast Guard ran east-of-Taiwan patrols on 1 Dec. Taiwan's military saw no sign of a major PLA exercise as of 1 Dec, and I found no boarding, inspection or quarantine. Last year's Justice Mission-2025 drills were in late Dec 2025. The 30-day average is not found.",
+     "reading": "Taiwan's defense ministry reported a joint combat patrol with 15 aircraft crossing the median line or its extension and 12 naval vessels, but the article is undated. A Sept 2026 report put about 60% of the ships around Taiwan in May-June (30 and 55 ships) as China Coast Guard. I found no boarding, inspection or quarantine of Taiwan-bound shipping, so this is not RED. I could not compute a 30-day aircraft average.",
      "evidence": "Drills are cheap face; inspections are the first act of a blockade.",
      "source": "Web check; Taiwan MND",
      "value": null,
      "subs": null,
-     "url": "https://defconlevel.com/alert/2026-12-22-taiwan-ministry-of-national-defense-14-pla-aircraft-sorties-detected-11-enter-taiwan-adiz",
-     "checked": "2026-12-23",
+     "url": "https://www.ctvnews.ca/world/article/taiwan-tracks-second-chinese-combat-patrol-in-a-week-sends-ships-and-jets-to-monitor/",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -17486,6 +17697,11 @@
        "date": "2026-12-23",
        "status": "AMBER",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "AMBER",
+       "value": null
       }
      ]
     },
@@ -17498,13 +17714,13 @@
      "question": "Is China doing the things a country does in the months before it fights?",
      "trip": "Amber on preparatory steps (ferry requisition drills, reserve call-ups, mobilization-law changes); red on several at once.",
      "status": "GREEN",
-     "reading": "I found no report in the last 30 days of RO-RO requisitions, reserve call-ups, leave cancellations, evacuation advisories or sanctions-proofing steps.",
+     "reading": "My searches found no RO-RO requisition drills, reserve call-ups, leave cancellations, evacuation advisories or sanctions-proofing surge in the last 30 days. These specific signs were not searched in depth.",
      "evidence": "The mobilization-law revision of August 2026 is one; watch for the rest.",
      "source": "Web check",
      "value": null,
      "subs": null,
      "url": "",
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -17800,6 +18016,11 @@
        "date": "2026-12-23",
        "status": "GREEN",
        "value": null
+      },
+      {
+       "date": "2026-12-24",
+       "status": "GREEN",
+       "value": null
       }
      ]
     },
@@ -17812,13 +18033,13 @@
      "question": "Are money and insurers pricing a conflict?",
      "trip": "Amber on a 3% fall in the Taiwan dollar in a month, Taiwan stocks lagging the S&P by 8% in 60 sessions, or a sharp insurance move; red at 25% invasion odds or double those moves.",
      "status": "RED",
-     "reading": "Taiwan dollar +0.6% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -31.9%. Prediction markets: Will China invade Taiwan by end of 2026? 0%; Will China blockade Taiwan by December 31, 2026?? 0%; Will China invade Taiwan by June 30, 2027? 4%; Will China blockade Taiwan by June 30, 2027? 4%. I found no report of a sharp move in Taiwan Strait war-risk premiums, Taiwan CDS, equity outflows or prediction markets in the last 30 days.",
+     "reading": "Taiwan dollar +0.1% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -30.8%. Prediction markets: Will China invade Taiwan by end of 2026? 0%; Will China blockade Taiwan by December 31, 2026?? 0%; Will China invade Taiwan by June 30, 2027? 4%; Will China blockade Taiwan by June 30, 2027? 4%. I did not find data on Taiwan Strait war-risk premiums, Taiwan sovereign CDS, equity outflows or Polymarket odds, so there is no evidence of a sharp move. This status reflects a gap in my searches.",
      "evidence": "Markets price the decision before governments announce it; they also panic for other reasons, so this confirms rather than triggers.",
      "source": "Yahoo Finance; Polymarket; web check",
-     "value": 7.5,
+     "value": 6.5,
      "subs": null,
      "url": "",
-     "checked": "2026-12-23",
+     "checked": "2026-12-24",
      "history": [
       {
        "date": "2026-09-25",
@@ -18114,6 +18335,11 @@
        "date": "2026-12-23",
        "status": "RED",
        "value": 7.5
+      },
+      {
+       "date": "2026-12-24",
+       "status": "RED",
+       "value": 6.5
       }
      ]
     }
@@ -18122,65 +18348,20 @@
     {
      "board": "taiwan",
      "label": "Taiwan",
-     "kind": "gate",
-     "name": "Gate",
-     "old": "No invasion condition present; 2 on watch",
-     "new": "No invasion condition present; 3 on watch",
-     "reading": ""
-    },
-    {
-     "board": "taiwan",
-     "label": "Taiwan",
      "kind": "status",
-     "name": "Beijing's language",
+     "name": "China's war chest",
      "old": "GREEN",
      "new": "AMBER",
-     "reading": "The China Coast Guard ran a new round of 'law enforcement patrols' east of Taiwan on 1 Dec 2026, after the elections. I found no dated report that Beijing dropped 'peaceful reunification', invoked the Anti-Secession Law "
-    },
-    {
-     "board": "taiwan",
-     "label": "Taiwan",
-     "kind": "status",
-     "name": "PLA readiness",
-     "old": "AMBER",
-     "new": "GREEN",
-     "reading": "Zhang Youxia and Liu Zhenli were removed in Jan 2026, after He Weidong in Oct 2025. Only Xi and Zhang Shengmin were left on the CMC, and a PLA Daily commentary called 2026 the 'year of decisive battle' against graft. The"
-    },
-    {
-     "board": "taiwan",
-     "label": "Taiwan",
-     "kind": "status",
-     "name": "Taiwan's will",
-     "old": "AMBER",
-     "new": "GREEN",
-     "reading": "I found no new poll on willingness to resist or trust in the U.S. in the last 30 days. No change is assumed, and the figure is unknown."
-    },
-    {
-     "board": "taiwan",
-     "label": "Taiwan",
-     "kind": "status",
-     "name": "From drills to inspections",
-     "old": "GREEN",
-     "new": "AMBER",
-     "reading": "On 22 Dec 2026 Taiwan's MND reported PLA sorties, with 11 of 14 aircraft crossing the median line or entering the ADIZ during joint air-sea training; one aggregator source. The China Coast Guard ran east-of-Taiwan patrol"
-    },
-    {
-     "board": "taiwan",
-     "label": "Taiwan",
-     "kind": "status",
-     "name": "Mobilization signs",
-     "old": "AMBER",
-     "new": "GREEN",
-     "reading": "I found no report in the last 30 days of RO-RO requisitions, reserve call-ups, leave cancellations, evacuation advisories or sanctions-proofing steps."
+     "reading": "China's Nov 2026 crude imports were about 12.24m bpd (50.31m tons), up 24% from October, and Kpler puts stocks at 1.146bn barrels as of 30 Nov, up about 27m barrels from a mid-October low. Analysts call this commercial r"
     },
     {
      "board": "taiwan",
      "label": "Taiwan",
      "kind": "value",
      "name": "Markets smell it",
-     "old": 6.5,
-     "new": 7.5,
-     "reading": "Taiwan dollar +0.6% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -31.9%. Prediction markets: Will China invade Taiwan by end of 2026? 0%; Will China blockade Taiwan by December 31, 2026?? 0%; Will China inva"
+     "old": 7.5,
+     "new": 6.5,
+     "reading": "Taiwan dollar +0.1% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -30.8%. Prediction markets: Will China invade Taiwan by end of 2026? 0%; Will China blockade Taiwan by December 31, 2026?? 0%; Will China inva"
     }
    ]
   },
@@ -18249,8 +18430,8 @@
      "evidence": "",
      "source": "Fiscal board",
      "url": "",
-     "checked": "2026-12-23",
-     "asof": "2026-12-23",
+     "checked": "2026-12-24",
+     "asof": "2026-12-24",
      "tag": "",
      "question": "",
      "basis": "mirror",
@@ -18478,16 +18659,16 @@
     }
    ],
    "balance": {
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "readings": {
-     "overall": 0.64,
+     "overall": 0.58,
      "sc_peace": -0.79,
      "sc_war": 0.46
     },
     "bands": {
      "overall": [
-      0.64,
-      0.64
+      0.58,
+      0.58
      ],
      "sc_peace": [
       -0.79,
@@ -18521,9 +18702,9 @@
     },
     "boards": {
      "A": 6.01,
-     "B": -2.2,
+     "B": -2.7,
      "C": 3.98,
-     "D": 0.16,
+     "D": 0.26,
      "E": -4.22,
      "F": 1.86,
      "G": 1.02,
@@ -19527,12 +19708,12 @@
       "name": "Taiwan board opening count",
       "short": "Taiwan opening",
       "kind": "mirror",
-      "value": 3,
-      "display": "3 of 6 opening tiles off green (k4, k7, k8)",
+      "value": 4,
+      "display": "4 of 6 opening tiles off green (k4, k6, k7, k8)",
       "unit": "tiles",
-      "score": -3.0,
-      "asof": "2026-12-23",
-      "checked": "2026-12-23",
+      "score": -4.5,
+      "asof": "2026-12-24",
+      "checked": "2026-12-24",
       "stale": false,
       "seed": false,
       "note": "seed (mirror)",
@@ -19561,8 +19742,8 @@
       "display": "10.0% — Will China blockade Taiwan by December 31, 2027?",
       "unit": "%",
       "score": -2.0,
-      "asof": "2026-12-23",
-      "checked": "2026-12-23",
+      "asof": "2026-12-24",
+      "checked": "2026-12-24",
       "stale": false,
       "seed": false,
       "note": "market will-china-blockade-taiwan-by-december-31-2027, resolves 2028-01-01",
@@ -19767,12 +19948,12 @@
       "name": "Brent crude",
       "short": "Brent",
       "kind": "hard",
-      "value": 83.33,
-      "display": "$83 (2026-12-15)",
+      "value": 93.05,
+      "display": "$93 (2026-12-22)",
       "unit": "$",
-      "score": 0.42,
-      "asof": "2026-12-15",
-      "checked": "2026-12-23",
+      "score": 0.9,
+      "asof": "2026-12-22",
+      "checked": "2026-12-24",
       "stale": false,
       "seed": false,
       "note": "",
@@ -20611,8 +20792,8 @@
       "display": "Fed on none of the four steps",
       "unit": "step",
       "score": 1.0,
-      "asof": "2026-12-23",
-      "checked": "2026-12-23",
+      "asof": "2026-12-24",
+      "checked": "2026-12-24",
       "stale": false,
       "seed": false,
       "note": "seed (mirror)",
@@ -20908,8 +21089,8 @@
       "evidence": "",
       "source": "Fiscal board",
       "url": "",
-      "checked": "2026-12-23",
-      "asof": "2026-12-23",
+      "checked": "2026-12-24",
+      "asof": "2026-12-24",
       "tag": "",
       "question": "",
       "basis": "mirror",
@@ -22141,6 +22322,88 @@
        "h4": 1.0,
        "s1": 2.3
       }
+     },
+     {
+      "date": "2026-12-24",
+      "overall": 0.58,
+      "sc_peace": -0.79,
+      "sc_war": 0.46,
+      "boards": {
+       "A": 6.01,
+       "B": -2.7,
+       "C": 3.98,
+       "D": 0.26,
+       "E": -4.22,
+       "F": 1.86,
+       "G": 1.02,
+       "H": -0.76,
+       "I": 1.61,
+       "J": 5.44,
+       "K": -0.12,
+       "S": 2.3
+      },
+      "band": [
+       0.58,
+       0.58
+      ],
+      "bands": {
+       "overall": [
+        0.58,
+        0.58
+       ],
+       "sc_peace": [
+        -0.79,
+        -0.79
+       ],
+       "sc_war": [
+        0.46,
+        0.46
+       ]
+      },
+      "scores": {
+       "c1": 7.77,
+       "c2": 8.46,
+       "c3": 5,
+       "c4": -3,
+       "t1": -4.5,
+       "t2": -2.0,
+       "t3": -4,
+       "t4": 0,
+       "n1": 3.98,
+       "e1": 5.0,
+       "e2": 3.4,
+       "e3": -7,
+       "e4": 0.9,
+       "m1": -4.22,
+       "m2": -8,
+       "m3": -2,
+       "m4": -5,
+       "m5": 1,
+       "m6": -1.0,
+       "m7": -7,
+       "f1": 5.68,
+       "f2": 2.72,
+       "f3": -1.06,
+       "f4": -1.24,
+       "f5": -0.27,
+       "a1": 2.75,
+       "a2": 0,
+       "a3": -1,
+       "a4": 2,
+       "g1": -2.04,
+       "g3": -2,
+       "d1": 0.53,
+       "d2": 2.09,
+       "d3": 3.08,
+       "d4": -1,
+       "k1": 1.6,
+       "k2": 8,
+       "h1": -2,
+       "h2": 0,
+       "h3": 0,
+       "h4": 1.0,
+       "s1": 2.3
+      }
      }
     ]
    },
@@ -22149,14 +22412,164 @@
      "board": "balance",
      "label": "Balance",
      "kind": "note",
-     "name": "Board B +0.9",
-     "text": "Balance: board B (The Taiwan theater) +0.9",
-     "reading": "Now -2.2, was -3.1."
+     "name": "Board B -0.5",
+     "text": "Balance: board B (The Taiwan theater) -0.5",
+     "reading": "Now -2.7, was -2.2."
     }
    ]
   }
  ],
  "changelog": [
+  {
+   "date": "2026-12-24",
+   "first_run": false,
+   "items": [
+    {
+     "board": "plumbing",
+     "label": "Plumbing",
+     "kind": "value",
+     "name": "SOFR against the Fed's rate",
+     "old": 2.0,
+     "new": 4.0,
+     "reading": "SOFR 4.19% on 2026-12-23, +4 bp against the rate on reserves (4.15%); ceiling 4.25%. Worst spread in the last five sessions +4 bp."
+    },
+    {
+     "board": "plumbing",
+     "label": "Plumbing",
+     "kind": "status",
+     "name": "Treasury market function",
+     "old": "GREEN",
+     "new": "AMBER",
+     "reading": "MOVE index 84. The $22bn 30-year bond reopening on Dec 10, 2026 cleared at 5.300% with a 2.57 bid-to-cover and an 8.1% dealer share, but tailed 1.1bp, the largest tail since June. The 10-year note on Dec 8 stopped throug"
+    },
+    {
+     "board": "plumbing",
+     "label": "Plumbing",
+     "kind": "status",
+     "name": "Bank stress",
+     "old": "GREEN",
+     "new": "AMBER",
+     "reading": "Discount-window primary credit $8.9 billion (week of 2026-12-16). I found no December 2026 data on bank CDS, discount-window borrowing or money-fund inflows. The only discount-window datapoint is the primary credit rate "
+    },
+    {
+     "board": "plumbing",
+     "label": "Plumbing",
+     "kind": "value",
+     "name": "The basis trade",
+     "old": 0.9,
+     "new": 1.2,
+     "reading": "Morgan Stanley estimates the hedge-fund Treasury basis trade has shrunk about 20% this year to roughly $1.2tn. That would be an orderly pullback, not a disorderly unwind, but the source is secondary and I found no Decemb"
+    },
+    {
+     "board": "plumbing",
+     "label": "Plumbing",
+     "kind": "status",
+     "name": "Private credit",
+     "old": "RED",
+     "new": "AMBER",
+     "reading": "I found no December 2026 reports on gating or BDC discounts. The latest data are from the first half of 2026: redemption requests at the 12 largest non-traded BDCs averaged 12.1% against a 5% cap in Q1, with only 53.4% h"
+    },
+    {
+     "board": "market",
+     "label": "Market",
+     "kind": "status",
+     "name": "Stocks yield no more than bonds",
+     "old": "AMBER",
+     "new": "GREEN",
+     "reading": "Forward P/E 16.6 → earnings yield 6.02% against a 10-year at 5.02%: premium +1.00 points."
+    },
+    {
+     "board": "market",
+     "label": "Market",
+     "kind": "status",
+     "name": "The average stock is already falling",
+     "old": "RED",
+     "new": "GREEN",
+     "reading": "S&P 500 7,413 vs 200-day 7,391 (0 closes below). 45% of 498 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.7%. The S&P 500 went back above its 200-day average (about 7,"
+    },
+    {
+     "board": "market",
+     "label": "Market",
+     "kind": "value",
+     "name": "Outside shock",
+     "old": 2,
+     "new": 3,
+     "reading": "0 red, 3 on watch, of five."
+    },
+    {
+     "board": "ai",
+     "label": "AI cycle",
+     "kind": "status",
+     "name": "Spending growth is slowing",
+     "old": "AMBER",
+     "new": "GREEN",
+     "reading": "Trailing-year capex growth: Microsoft +97% (was +80%); Amazon +79% (was +61%); Alphabet +105% (was +98%); Meta +66% (was +71%). Trackers show combined 2026 capex guidance of about $720-745B (Amazon about $220B reaffirmed"
+    },
+    {
+     "board": "ai",
+     "label": "AI cycle",
+     "kind": "status",
+     "name": "Chips are getting easier to get",
+     "old": "GREEN",
+     "new": "AMBER",
+     "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. On Dec 18, Crusoe and Nebius listed H100 at $4.50/hr on demand, and Lambda listed B200 at $7.69/hr. An October index put the medians a"
+    },
+    {
+     "board": "ai",
+     "label": "AI cycle",
+     "kind": "value",
+     "name": "The stock is acting wrong",
+     "old": 135.97,
+     "new": 142.7,
+     "reading": "$143 vs 200-day average $198; 36 closes below it; -18% over 30 sessions."
+    },
+    {
+     "board": "ai",
+     "label": "AI cycle",
+     "kind": "value",
+     "name": "Oil",
+     "old": 83.33,
+     "new": 93.05,
+     "reading": "Brent $93 on 2026-12-22."
+    },
+    {
+     "board": "fiscal",
+     "label": "Fiscal",
+     "kind": "status",
+     "name": "The Fed's own position",
+     "old": "GREEN",
+     "new": "AMBER",
+     "reading": "Warsh has launched a balance-sheet task force and is pushing to shrink the roughly $6.74tn balance sheet (late Nov 2026), but I could not find a current deferred-asset figure or any legislation aimed at the Fed in the la"
+    },
+    {
+     "board": "taiwan",
+     "label": "Taiwan",
+     "kind": "status",
+     "name": "China's war chest",
+     "old": "GREEN",
+     "new": "AMBER",
+     "reading": "China's Nov 2026 crude imports were about 12.24m bpd (50.31m tons), up 24% from October, and Kpler puts stocks at 1.146bn barrels as of 30 Nov, up about 27m barrels from a mid-October low. Analysts call this commercial r"
+    },
+    {
+     "board": "taiwan",
+     "label": "Taiwan",
+     "kind": "value",
+     "name": "Markets smell it",
+     "old": 7.5,
+     "new": 6.5,
+     "reading": "Taiwan dollar +0.1% vs USD in 30 days; Taiwan ETF vs S&P 500 over 60 sessions -30.8%. Prediction markets: Will China invade Taiwan by end of 2026? 0%; Will China blockade Taiwan by December 31, 2026?? 0%; Will China inva"
+    },
+    {
+     "board": "balance",
+     "label": "Balance",
+     "kind": "note",
+     "name": "Board B -0.5",
+     "text": "Balance: board B (The Taiwan theater) -0.5",
+     "reading": "Now -2.7, was -2.2."
+    }
+   ],
+   "summary": "9 status change(s), 0 gate change(s), 6 notable move(s). Balance: 1 entry."
+  },
   {
    "date": "2026-12-23",
    "first_run": false,
