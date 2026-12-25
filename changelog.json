@@ -6029,5 +6029,181 @@
    }
   ],
   "summary": "9 status change(s), 0 gate change(s), 6 notable move(s). Balance: 1 entry."
+ },
+ {
+  "date": "2026-12-25",
+  "first_run": false,
+  "items": [
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The Fed's repo window",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Fed overnight repo lending $0.0 billion on 2026-12-24; peak in the last ten sessions $0.0 billion. Banks drew about $65bn from the Fed's standing repo facility over Nov 27 and Nov 30, and a reported $34bn on Dec 1, which"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Treasury market function",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "MOVE index 83. The 30-year bond reopening on Dec 10, 2026 ($22bn) tailed 1.1bp with bid-to-cover 2.57x, up from 2.36x, and dealers took a smaller share. The 20-year reopening on Dec 22, 2026 ($13bn) tailed 0.1bp with bid"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "Bank stress",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Discount-window primary credit $8.9 billion (week of 2026-12-16). I found no reports of large-bank CDS spikes or large discount-window draws in the last 30 days. Money-market fund assets were near a record of about $7.9t"
+   },
+   {
+    "board": "plumbing",
+    "label": "Plumbing",
+    "kind": "status",
+    "name": "The basis trade",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "Morgan Stanley's September 2026 estimate put the leveraged Treasury basis trade at about $900bn, down from $1.26tn at the start of 2026. That is the latest figure I found, and hedge funds were reported scaling back as ar"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "status",
+    "name": "Stocks yield no more than bonds",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Forward P/E 16.9 → earnings yield 5.92% against a 10-year at 5.02%: premium +0.90 points."
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "The average stock is already falling",
+    "old": 45.0,
+    "new": 42.0,
+    "reading": "S&P 500 7,431 vs 200-day 7,391 (0 closes below). 42% of 500 members below their own 200-day average (counted). Equal-weight vs cap-weight over 60 sessions: +7.9%. In early December 2026, the share of NYSE and Nasdaq stoc"
+   },
+   {
+    "board": "market",
+    "label": "Market",
+    "kind": "value",
+    "name": "Outside shock",
+    "old": 3,
+    "new": 1,
+    "reading": "0 red, 1 on watch, of five."
+   },
+   {
+    "board": "ai",
+    "label": "AI cycle",
+    "kind": "value",
+    "name": "Chips are getting easier to get",
+    "old": 3.8,
+    "new": 3.97,
+    "reading": "Nvidia inventory +101% vs sales +103% (quarter ended 2026-10-25); inventory days 124. On Dec 1, 2026 the median on-demand list price was about $3.97/hr for an H100 and $7.99/hr for a B200 (American Compute). Index and sp"
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "The Fed has taken none of the four steps",
+    "new": "The Fed has taken step three of four",
+    "reading": ""
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Reserve purchases outgrow reserves",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "Fed total assets $6,750 billion, +3 billion over 13 weeks; bank reserves -18 billion over the same period. On Dec 11, 2026 the NY Fed restarted Treasury bill reserve management purchases of about $10bn for Dec 14 to Jan "
+   },
+   {
+    "board": "fiscal",
+    "label": "Fiscal",
+    "kind": "status",
+    "name": "Political pressure to hold yields down",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Around Dec 18, 2026 Trump said he was 'disappointed so far' in Fed Chair Warsh, a week after the Fed's 12-0 rate hike. He dismissed inflation worries as 'the yips'. The 10-year yield was 4.99% on Dec 10 and the 30-year w"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "gate",
+    "name": "Gate",
+    "old": "No invasion condition present; 3 on watch",
+    "new": "No invasion condition present; 2 on watch",
+    "reading": ""
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Beijing's language",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "I found no report of Beijing dropping 'peaceful reunification', invoking the Anti-Secession Law, or changing Xi's timeline in the last 30 days. This is a gap in my search coverage, not a confirmed absence."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "PLA readiness",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "I found nothing on PLA purges, the 2027 benchmark or RO-RO capacity in the last 30 days. The last large named exercise I found was Justice Mission-2025 (29–31 Dec 2025), and Taiwan's MND was watching for another large dr"
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "China's war chest",
+    "old": "AMBER",
+    "new": "GREEN",
+    "reading": "I found no current data on China's crude stockpile, grain, gold buying or Treasury selling for the last 30 days, so I am making no change. stockpile_barrels_bn is unknown."
+   },
+   {
+    "board": "taiwan",
+    "label": "Taiwan",
+    "kind": "status",
+    "name": "Taiwan's will",
+    "old": "GREEN",
+    "new": "AMBER",
+    "reading": "A survey fielded in Jan 2026 and released in March found 34.8% would not fight; trust in the US as a credible country fell from 45% (2021) to about 34%, and 57% in another poll doubt the US would send troops. I found no "
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Board B -0.5",
+    "text": "Balance: board B (The Taiwan theater) -0.5",
+    "reading": "Now -3.2, was -2.7."
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "note",
+    "name": "Board K -1.3",
+    "text": "Balance: board K (Domestic health and institutions) -1.3",
+    "reading": "Now -1.4, was -0.1."
+   },
+   {
+    "board": "balance",
+    "label": "Balance",
+    "kind": "status",
+    "name": "Blow: US fiscal event",
+    "old": "AMBER",
+    "new": "RED",
+    "reading": "Mirror of the Fiscal board: political pressure Red, stated ceiling Green."
+   }
+  ],
+  "summary": "11 status change(s), 2 gate change(s), 3 notable move(s). Balance: 3 entries."
  }
 ]
